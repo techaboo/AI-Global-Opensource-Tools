@@ -1030,5 +1030,205 @@
   "starcoder2": {
     "reviewedAt": "2026-11-23T07:36:25.395Z",
     "flagged": false
+  },
+  "autogpt": {
+    "reviewedAt": "2026-11-30T07:39:14.315Z",
+    "flagged": true
+  },
+  "babyagi": {
+    "reviewedAt": "2026-11-30T07:39:14.371Z",
+    "flagged": false
+  },
+  "open-interpreter": {
+    "reviewedAt": "2026-11-30T07:39:14.444Z",
+    "flagged": false
+  },
+  "dspy": {
+    "reviewedAt": "2026-11-30T07:39:14.489Z",
+    "flagged": false
+  },
+  "guidance": {
+    "reviewedAt": "2026-11-30T07:39:14.533Z",
+    "flagged": false
+  },
+  "langextract": {
+    "reviewedAt": "2026-11-30T07:39:14.577Z",
+    "flagged": false
+  },
+  "instructor": {
+    "reviewedAt": "2026-11-30T07:39:14.631Z",
+    "flagged": false
+  },
+  "outlines": {
+    "reviewedAt": "2026-11-30T07:39:14.673Z",
+    "flagged": false
+  },
+  "gpt-sovits": {
+    "reviewedAt": "2026-11-30T07:39:14.718Z",
+    "flagged": true
+  },
+  "ace-step": {
+    "reviewedAt": "2026-11-30T07:39:14.764Z",
+    "flagged": false
+  },
+  "moshi": {
+    "reviewedAt": "2026-11-30T07:39:14.809Z",
+    "flagged": false
+  },
+  "yue": {
+    "reviewedAt": "2026-11-30T07:39:14.854Z",
+    "flagged": false
+  },
+  "stable-audio": {
+    "reviewedAt": "2026-11-30T07:39:14.899Z",
+    "flagged": false
+  },
+  "fastchat": {
+    "reviewedAt": "2026-11-30T07:39:14.955Z",
+    "flagged": false
+  },
+  "opencompass": {
+    "reviewedAt": "2026-11-30T07:39:14.999Z",
+    "flagged": false
+  },
+  "helm": {
+    "reviewedAt": "2026-11-30T07:39:15.047Z",
+    "flagged": false
+  },
+  "dynamo": {
+    "reviewedAt": "2026-11-30T07:39:15.096Z",
+    "flagged": true
+  },
+  "dstack": {
+    "reviewedAt": "2026-11-30T07:39:15.153Z",
+    "flagged": false
+  },
+  "lmcache": {
+    "reviewedAt": "2026-11-30T07:39:15.204Z",
+    "flagged": true
+  },
+  "kaito": {
+    "reviewedAt": "2026-11-30T07:39:15.246Z",
+    "flagged": false
+  },
+  "olmocr": {
+    "reviewedAt": "2026-11-30T07:39:15.306Z",
+    "flagged": false
+  },
+  "fastgpt": {
+    "reviewedAt": "2026-11-30T07:39:15.356Z",
+    "flagged": false
+  },
+  "mindsearch": {
+    "reviewedAt": "2026-11-30T07:39:15.398Z",
+    "flagged": false
+  },
+  "r2r": {
+    "reviewedAt": "2026-11-30T07:39:15.442Z",
+    "flagged": false
+  },
+  "supervision": {
+    "reviewedAt": "2026-11-30T07:39:15.487Z",
+    "flagged": false
+  },
+  "depth-anything": {
+    "reviewedAt": "2026-11-30T07:39:15.537Z",
+    "flagged": false
+  },
+  "grok-1": {
+    "reviewedAt": "2026-11-30T07:39:15.582Z",
+    "flagged": false
+  },
+  "yi": {
+    "reviewedAt": "2026-11-30T07:39:15.658Z",
+    "flagged": false
+  },
+  "internlm": {
+    "reviewedAt": "2026-11-30T07:39:15.706Z",
+    "flagged": false
+  },
+  "rwkv": {
+    "reviewedAt": "2026-11-30T07:39:15.771Z",
+    "flagged": false
+  },
+  "mamba": {
+    "reviewedAt": "2026-11-30T07:39:15.818Z",
+    "flagged": false
+  },
+  "alpaca": {
+    "reviewedAt": "2026-11-30T07:39:15.871Z",
+    "flagged": true
+  },
+  "baichuan2": {
+    "reviewedAt": "2026-11-30T07:39:15.926Z",
+    "flagged": false
+  },
+  "clip": {
+    "reviewedAt": "2026-11-30T07:39:15.967Z",
+    "flagged": false
+  },
+  "qwen25-omni": {
+    "reviewedAt": "2026-11-30T07:39:16.011Z",
+    "flagged": false
+  },
+  "exo": {
+    "reviewedAt": "2026-11-30T07:39:16.064Z",
+    "flagged": false
+  },
+  "bitnet": {
+    "reviewedAt": "2026-11-30T07:39:16.108Z",
+    "flagged": false
+  },
+  "flash-attention": {
+    "reviewedAt": "2026-11-30T07:39:16.167Z",
+    "flagged": true
+  },
+  "ggml": {
+    "reviewedAt": "2026-11-30T07:39:16.211Z",
+    "flagged": true
+  },
+  "openvino": {
+    "reviewedAt": "2026-11-30T07:39:16.257Z",
+    "flagged": false
+  },
+  "lmdeploy": {
+    "reviewedAt": "2026-11-30T07:39:16.306Z",
+    "flagged": false
+  },
+  "powerinfer": {
+    "reviewedAt": "2026-11-30T07:39:16.356Z",
+    "flagged": false
+  },
+  "openllm": {
+    "reviewedAt": "2026-11-30T07:39:16.440Z",
+    "flagged": false
+  },
+  "mlx-lm": {
+    "reviewedAt": "2026-11-30T07:39:16.481Z",
+    "flagged": false
+  },
+  "text-embeddings-inference": {
+    "reviewedAt": "2026-11-30T07:39:16.527Z",
+    "flagged": true
+  },
+  "nextchat": {
+    "reviewedAt": "2026-11-30T07:39:16.577Z",
+    "flagged": false
+  },
+  "cherry-studio": {
+    "reviewedAt": "2026-11-30T07:39:16.623Z",
+    "flagged": false
+  },
+  "chatbox": {
+    "reviewedAt": "2026-11-30T07:39:16.674Z",
+    "flagged": false
+  },
+  "huggingchat": {
+    "reviewedAt": "2026-11-30T07:39:16.733Z",
+    "flagged": false
+  },
+  "openmanus": {
+    "reviewedAt": "2026-11-30T07:39:16.785Z",
+    "flagged": true
   }
 }
