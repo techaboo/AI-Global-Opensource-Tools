@@ -287,10 +287,10 @@
   "codexu/note-gen": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.38,
-    "stars": 13030,
-    "rejectedAt": "2026-11-18",
-    "retryAfter": "2026-12-02"
+    "score": 0.42,
+    "stars": 13087,
+    "rejectedAt": "2026-12-02",
+    "retryAfter": "2026-12-16"
   },
   "conductor-oss/conductor": {
     "kind": "category",
@@ -797,10 +797,10 @@
   "kkkkhazix/agent-autoloop": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.42,
-    "stars": 5864,
-    "rejectedAt": "2026-11-18",
-    "retryAfter": "2026-12-02"
+    "score": 0.44,
+    "stars": 7017,
+    "rejectedAt": "2026-12-02",
+    "retryAfter": "2026-12-16"
   },
   "koharu-rs/koharu": {
     "kind": "category",
@@ -813,10 +813,17 @@
   "kornia/kornia": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.51,
-    "stars": 12394,
-    "rejectedAt": "2026-11-18",
-    "retryAfter": "2026-12-02"
+    "score": 0.49,
+    "stars": 12498,
+    "rejectedAt": "2026-12-02",
+    "retryAfter": "2026-12-16"
+  },
+  "kyegomez/bitnet": {
+    "kind": "name",
+    "reason": "shares a name with an existing entry",
+    "stars": 1952,
+    "rejectedAt": "2026-12-02",
+    "retryAfter": "2027-01-01"
   },
   "labmlai/annotated_deep_learning_paper_implementations": {
     "kind": "category",
@@ -993,6 +1000,14 @@
     "stars": 1727,
     "rejectedAt": "2026-12-01",
     "retryAfter": "2026-12-15"
+  },
+  "mgonzs13/yolo_ros": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.54,
+    "stars": 1168,
+    "rejectedAt": "2026-12-02",
+    "retryAfter": "2026-12-16"
   },
   "microsoft/agent-lightning": {
     "kind": "category",
@@ -1337,6 +1352,14 @@
     "rejectedAt": "2026-11-29",
     "retryAfter": "2026-12-13"
   },
+  "pixeltable/pixeltable": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.39,
+    "stars": 1669,
+    "rejectedAt": "2026-12-02",
+    "retryAfter": "2026-12-16"
+  },
   "prefecthq/fastmcp": {
     "kind": "duplicate",
     "reason": "duplicate of fastmcp",
@@ -1360,6 +1383,14 @@
     "stars": 3314,
     "rejectedAt": "2026-11-28",
     "retryAfter": "2026-12-12"
+  },
+  "qianyiai/kurocat": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.32,
+    "stars": 2516,
+    "rejectedAt": "2026-12-02",
+    "retryAfter": "2026-12-16"
   },
   "qingyuna/answer-me-with-html": {
     "kind": "category",
@@ -1440,6 +1471,14 @@
     "stars": 1082,
     "rejectedAt": "2026-12-01",
     "retryAfter": "2026-12-15"
+  },
+  "sgl-project/sglang-omni": {
+    "kind": "duplicate",
+    "reason": "duplicate of sglang",
+    "score": 0.5,
+    "stars": 1996,
+    "rejectedAt": "2026-12-02",
+    "retryAfter": "2027-01-01"
   },
   "sharex/sharex": {
     "kind": "category",
