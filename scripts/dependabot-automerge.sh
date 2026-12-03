@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+# Merges a Dependabot PR after CI has passed on it, but only when every bumped
+# dependency is a patch or minor update. Major bumps, and commits whose Dependabot
+# metadata cannot be read (a grouped PR without update types, or a human commit on
+# top), wait for a human.
+#
+# Run by dependabot-automerge.yml on `workflow_run` after CI succeeds. It never
+# checks out or runs PR code. GitHub blocks `pull_request_target` in public
+# repositories by default from 2026-12-02, which is why this is not triggered by it.
+#
+# Env: HEAD_SHA (commit CI passed on), GITHUB_REPOSITORY, PAT (may be empty or
+# expired), FALLBACK (built-in token). A merge made with the built-in token triggers
+# no workflows, so the script then starts the Pages deploy itself.
+set -euo pipefail
+sha="${HEAD_SHA:?HEAD_SHA is required}"
+repo="${GITHUB_REPOSITORY:?GITHUB_REPOSITORY is required}"
+if ! [[ "$sha" =~ ^[0-9a-f]{40}$ ]]; then
+  echo "::error::HEAD_SHA is not a commit SHA."; exit 1
+fi
+
+# Read-only lookups work with either token.
+export GH_TOKEN="${FALLBACK:?FALLBACK is required}"
+
+pr="$(gh api "repos/$repo/commits/$sha/pulls" \
+  --jq "[.[] | select(.state == \"open\" and .user.login == \"dependabot[bot]\" and .head.sha == \"$sha\") | .number] | first // empty")"
+if [ -z "$pr" ]; then
+  echo "No open Dependabot PR has $sha as its head; nothing to do."
+  exit 0
+fi
+
+message="$(gh api "repos/$repo/commits/$sha" --jq .commit.message)"
+types="$(grep -oE 'update-type: *version-update:semver-[a-z]+' <<<"$message" | sed 's/.*semver-//' | sort -u || true)"
+if [ -z "$types" ]; then
+  echo "PR #$pr: no update types in the commit metadata; leaving it for review."
+  exit 0
+fi
+if grep -qvxE 'patch|minor' <<<"$types"; then
+  echo "PR #$pr: update types are $(tr '\n' ' ' <<<"$types")- not all patch/minor; leaving it for review."
+  exit 0
+fi
+
+# CI has already passed on this exact commit and both required checks come from
+# CI, so merge directly. --match-head-commit refuses if a new commit was pushed.
+merge() { gh pr merge "$pr" --repo "$repo" --squash --match-head-commit "$sha"; }
+
+if [ -n "${PAT:-}" ] && GH_TOKEN="$PAT" merge; then
+  echo "PR #$pr merged with the PAT (CI and the deploy run on main by themselves)."
+  exit 0
+fi
+echo "PAT missing or rejected; merging with the built-in token."
+merge
+# The built-in token's merge triggers no push workflows: start the deploy here.
+gh workflow run deploy-pages.yml --repo "$repo" --ref main
+echo "PR #$pr merged; Pages deploy started."

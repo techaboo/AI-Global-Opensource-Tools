@@ -4,6 +4,13 @@ Verified problems found in this repository and the guard that now exists. Add an
 entry when a defect reaches `main` or a session is misled. Newest first. Record
 only what was observed; mark anything else as unconfirmed.
 
+## 2026-12-03: CI audit and Dependabot auto-merge
+
+| Observed | Cause | Guard |
+| --- | --- | --- |
+| Every PR failed CI at `npm audit --audit-level=high`, so bot PRs #108 and #109 never auto-merged | New critical advisory GHSA-ghv9-86vm-4v8m for `cross-spawn` 7.0.6 (dev dependency through `eslint`) | Lockfile bumped to 7.1.2; the audit step stays |
+| Dependabot auto-merge ended in `startup_failure` on every PR from 2026-12-02 23:08 UTC | GitHub blocks `pull_request_target` in public repositories by default from 2026-12-02 | `workflow_run` after CI, `scripts/dependabot-automerge.sh`; `workflows.test.mjs` forbids `pull_request_target` |
+
 ## 2026-11-25: end-to-end audit
 
 | Observed | Cause | Guard |
