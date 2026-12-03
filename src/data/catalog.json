@@ -11716,7 +11716,7 @@
       "license": "MIT",
       "lang": "Python",
       "stars": 63347,
-      "repo": "vectorize-io/hindsight",
+      "repo": "hindsightai/hindsight",
       "tags": [
         "agentic-ai",
         "agents",
@@ -15004,7 +15004,7 @@
       "license": "MIT",
       "lang": "Shell",
       "stars": 10667,
-      "repo": "Ryze-AI-Adgent/open-seo-mcp-skills",
+      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
       "tags": [
         "ai-seo",
         "ai-visibility",
