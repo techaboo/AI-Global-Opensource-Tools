@@ -71,6 +71,27 @@ describe('GitHub workflow files', () => {
     });
   }
 
+  // GitHub blocks pull_request_target in public repositories by default from
+  // 2026-12-02: every Dependabot auto-merge run then ended in startup_failure.
+  it('uses no pull_request_target trigger', () => {
+    for (const file of readdirSync(dir)) {
+      const on = parseDocument(readFileSync(join(dir, file), 'utf8')).toJS().on;
+      expect(Object.keys(on ?? {}), file).not.toContain('pull_request_target');
+    }
+  });
+
+  it('auto-merges Dependabot PRs only after a successful CI pull_request run, without PR code', () => {
+    const wf = parseDocument(readFileSync(join(dir, 'dependabot-automerge.yml'), 'utf8')).toJS();
+    expect(wf.on.workflow_run).toEqual({ workflows: ['CI'], types: ['completed'] });
+    const job = wf.jobs.automerge;
+    expect(job.if).toContain("github.event.workflow_run.conclusion == 'success'");
+    expect(job.if).toContain("github.event.workflow_run.event == 'pull_request'");
+    const [checkout, merge] = job.steps;
+    expect(checkout.with.ref).toBe('${{ github.event.repository.default_branch }}');
+    expect(checkout.with['persist-credentials']).toBe(false);
+    expect(merge.run).toBe('bash scripts/dependabot-automerge.sh');
+  });
+
   it('lets the bot start CI, whose checks branch protection requires', () => {
     const wf = parseDocument(readFileSync(join(dir, 'ci.yml'), 'utf8')).toJS();
     expect(Object.keys(wf.on)).toContain('workflow_dispatch');
@@ -135,5 +156,86 @@ describe('open-bot-pr.sh', () => {
     expect(status, output).toBe(0);
     expect(calls).toContain('gh pr create --base main --head bot/test');
     expect(calls).not.toContain('gh workflow run');
+  });
+});
+
+// Runs dependabot-automerge.sh against a stub gh that answers from env vars.
+function runAutomerge({ pr = '7', message = '', patOk = '1', pat = 'pat-token' } = {}) {
+  const bin = mkdtempSync(join(tmpdir(), 'automerge-'));
+  const log = join(bin, 'calls.log');
+  writeFileSync(join(bin, 'gh'), `#!/usr/bin/env bash
+echo "gh[$GH_TOKEN] $*" >> "$STUB_LOG"
+case "$*" in
+  *"/pulls --jq"*) echo "$STUB_PR" ;;
+  *"--jq .commit.message"*) printf '%s\\n' "$STUB_MESSAGE" ;;
+  "pr merge"*) [ "$GH_TOKEN" = fallback-token ] || [ "$STUB_PAT_OK" = 1 ] || exit 1 ;;
+esac
+exit 0
+`);
+  chmodSync(join(bin, 'gh'), 0o755);
+  try {
+    const script = 'stubs="$(cygpath -u "$STUBS" 2>/dev/null || echo "$STUBS")"; export STUB_LOG="$stubs/calls.log"; '
+      + 'PATH="$stubs:$PATH" bash scripts/dependabot-automerge.sh';
+    const result = spawnSync('bash', ['-c', script], {
+      cwd: ROOT, encoding: 'utf8',
+      env: { ...process.env, STUBS: bin, HEAD_SHA: 'a'.repeat(40), GITHUB_REPOSITORY: 'o/r', PAT: pat, FALLBACK: 'fallback-token',
+        STUB_PR: pr, STUB_MESSAGE: message, STUB_PAT_OK: patOk },
+    });
+    let calls = '';
+    try { calls = readFileSync(log, 'utf8'); } catch { /* no calls */ }
+    return { status: result.status, output: result.stdout + result.stderr, calls };
+  } finally {
+    rmSync(bin, { recursive: true, force: true });
+  }
+}
+
+const meta = (...types) => `deps: bump x\n\n---\nupdated-dependencies:\n${types.map(t => `- dependency-name: x\n  update-type: version-update:semver-${t}`).join('\n')}\n...\n`;
+
+describe('dependabot-automerge.sh', () => {
+  it('merges a patch or minor bump with the PAT, pinned to the commit CI passed on', () => {
+    const { status, output, calls } = runAutomerge({ message: meta('minor', 'patch') });
+    expect(status, output).toBe(0);
+    expect(calls).toContain(`gh[pat-token] pr merge 7 --repo o/r --squash --match-head-commit ${'a'.repeat(40)}`);
+    expect(calls).not.toContain('workflow run');
+  });
+
+  it('falls back to the built-in token and starts the deploy when the PAT is rejected', () => {
+    const { status, output, calls } = runAutomerge({ message: meta('patch'), patOk: '0' });
+    expect(status, output).toBe(0);
+    expect(calls).toContain('gh[fallback-token] pr merge 7');
+    expect(calls).toContain('gh[fallback-token] workflow run deploy-pages.yml --repo o/r --ref main');
+  });
+
+  it('falls back when no PAT is set', () => {
+    const { status, output, calls } = runAutomerge({ message: meta('patch'), pat: '' });
+    expect(status, output).toBe(0);
+    expect(calls).not.toContain('gh[] pr merge');
+    expect(calls).toContain('gh[fallback-token] pr merge 7');
+  });
+
+  for (const [name, message] of [
+    ['a major bump', meta('major')],
+    ['a group with one major bump', meta('minor', 'major')],
+    ['a commit without update types', 'deps: bump a group\n'],
+  ]) {
+    it(`leaves ${name} for review`, () => {
+      const { status, output, calls } = runAutomerge({ message });
+      expect(status, output).toBe(0);
+      expect(output).toContain('leaving it for review');
+      expect(calls).not.toContain('pr merge');
+    });
+  }
+
+  it('does nothing when no open Dependabot PR has the commit as head', () => {
+    const { status, output, calls } = runAutomerge({ pr: '', message: meta('patch') });
+    expect(status, output).toBe(0);
+    expect(calls).not.toContain('pr merge');
+  });
+
+  it('rejects a HEAD_SHA that is not a commit SHA', () => {
+    const r = spawnSync('bash', ['scripts/dependabot-automerge.sh'], {
+      cwd: ROOT, encoding: 'utf8', env: { ...process.env, HEAD_SHA: 'main; rm -rf /', GITHUB_REPOSITORY: 'o/r', FALLBACK: 'x' },
+    });
+    expect(r.status).toBe(1);
   });
 });
