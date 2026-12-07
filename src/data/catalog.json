@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-06",
+  "snapshotDate": "2026-12-07",
   "categories": [
     {
       "id": "models",
@@ -10299,26 +10299,6 @@
       "hot": true,
       "status": "active",
       "year": 2025
-    },
-    {
-      "id": "openfang",
-      "name": "OpenFang",
-      "org": "RightNow AI",
-      "cat": "agents",
-      "tagline": "Agent operating system in a 32MB Rust binary",
-      "desc": "Open-source agent operating system built in Rust — seven autonomous execution Hands, sixteen built-in security layers and a single 32MB binary, positioned as an opinionated runtime for running autonomous agents with MCP support out of the box.",
-      "license": "Apache-2.0",
-      "lang": "Rust",
-      "stars": 18278,
-      "repo": "RightNow-AI/openfang",
-      "tags": [
-        "agent-os",
-        "rust",
-        "autonomous"
-      ],
-      "hot": true,
-      "status": "archived",
-      "year": 2026
     },
     {
       "id": "ax",
@@ -26252,6 +26232,948 @@
       ],
       "status": "active",
       "year": 2025
+    },
+    {
+      "id": "tensorsharp",
+      "name": "TensorSharp",
+      "org": "zhongkaifu",
+      "cat": "inference",
+      "tagline": "A native .NET LLM inference engine and agent runtime for GGUF models. TensorS...",
+      "desc": "A native .NET LLM inference engine and agent runtime for GGUF models. TensorSharp provides a console application, a web-based chatbot interface, iPhone App, and Ollama/OpenAI-compatible HTTP APIs for programmatic access. It supports Windows/MacOS/iOS/Linux with full GPU capability",
+      "license": "BSD-3-Clause",
+      "lang": "C#",
+      "stars": 690,
+      "repo": "zhongkaifu/TensorSharp",
+      "tags": [
+        "ai",
+        "csharp",
+        "cuda",
+        "deepseek",
+        "dotnet"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "coi",
+      "name": "coi",
+      "org": "coipond",
+      "cat": "agents",
+      "tagline": "Give the agent a machine. Just not yours. Each AI coding agent gets its own i...",
+      "desc": "Give the agent a machine. Just not yours. Each AI coding agent gets its own isolated machine with root, Docker, and systemd - active defense detects and stops threats automatically.",
+      "license": "MIT",
+      "lang": "Go",
+      "stars": 808,
+      "repo": "coipond/coi",
+      "tags": [
+        "agentic-ai",
+        "ai-tools",
+        "anthropic",
+        "claude",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "daily-stock-analysis",
+      "name": "daily_stock_analysis",
+      "org": "ZhuLinsen",
+      "cat": "assistants",
+      "tagline": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market s...",
+      "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 76541,
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "tags": [
+        "a-stock",
+        "ai-agent",
+        "aigc",
+        "llm",
+        "quant"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "mrpt",
+      "name": "mrpt",
+      "org": "MRPT",
+      "cat": "robotics",
+      "tagline": ":zap: The Mobile Robot Programming Toolkit (MRPT)",
+      "desc": ":zap: The Mobile Robot Programming Toolkit (MRPT)",
+      "license": "BSD-3-Clause",
+      "lang": "C++",
+      "stars": 2179,
+      "repo": "MRPT/mrpt",
+      "tags": [
+        "autonomous-driving",
+        "c-plus-plus",
+        "computer-vision",
+        "maps",
+        "mobile-robotics"
+      ],
+      "status": "active",
+      "year": 2013
+    },
+    {
+      "id": "moltis",
+      "name": "moltis",
+      "org": "moltis-org",
+      "cat": "assistants",
+      "tagline": "A secure persistent personal agent server in Rust. One binary, sandboxed exec...",
+      "desc": "A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on your hardware.",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 2998,
+      "repo": "moltis-org/moltis",
+      "tags": [
+        "ai-agent",
+        "ai-assistant",
+        "clawdbot",
+        "llm",
+        "mcp"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "openreality",
+      "name": "openreality",
+      "org": "reality-opened",
+      "cat": "threed",
+      "tagline": "Open Reality: phone video to AI-queryable 3D scenes. MCP tools for Claude/Cod...",
+      "desc": "Open Reality: phone video to AI-queryable 3D scenes. MCP tools for Claude/Codex/Cursor (npm openreality-mcp), the self-hostable broker, and the VGGT-SLAM library, in one repo. BSD-2-Clause.",
+      "license": "BSD-2-Clause",
+      "lang": "Python",
+      "stars": 702,
+      "repo": "reality-opened/openreality",
+      "tags": [
+        "3d",
+        "3d-reconstruction",
+        "claude",
+        "claude-code",
+        "codex"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "overmind",
+      "name": "overmind",
+      "org": "overmind-core",
+      "cat": "agents",
+      "tagline": "The platform for continuously improving AI agents.",
+      "desc": "The platform for continuously improving AI agents.",
+      "license": "AGPL-3.0",
+      "lang": "Python",
+      "stars": 805,
+      "repo": "overmind-core/overmind",
+      "tags": [
+        "ai-agents",
+        "evals",
+        "fine-tuning",
+        "llm",
+        "llm-evaluation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "stable-fast",
+      "name": "stable-fast",
+      "org": "chengzeyi",
+      "cat": "inference",
+      "tagline": "https://wavespeed.ai/ Best inference performance optimization framework for H...",
+      "desc": "https://wavespeed.ai/ Best inference performance optimization framework for HuggingFace Diffusers on NVIDIA GPUs.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 1304,
+      "repo": "chengzeyi/stable-fast",
+      "tags": [
+        "cuda",
+        "deeplearnng",
+        "diffusers",
+        "inference-engines",
+        "openai-triton"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "indra",
+      "name": "indra",
+      "org": "datalab-to",
+      "cat": "docs",
+      "tagline": "1M param OCR model - runs on CPU, 15x faster than tesseract, close to 1B+ par...",
+      "desc": "1M param OCR model - runs on CPU, 15x faster than tesseract, close to 1B+ param models in accuracy",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 2099,
+      "repo": "datalab-to/indra",
+      "tags": [
+        "ai",
+        "cpu",
+        "document-parsing",
+        "ocr",
+        "onnx"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "movie-narrator",
+      "name": "movie-narrator",
+      "org": "zcbacxc",
+      "cat": "video",
+      "tagline": "🎬 Generate narrated movie recap videos from a single prompt.",
+      "desc": "🎬 Generate narrated movie recap videos from a single prompt.",
+      "license": "AGPL-3.0",
+      "lang": "Python",
+      "stars": 1158,
+      "repo": "zcbacxc/movie-narrator",
+      "tags": [
+        "automation",
+        "ffmpeg",
+        "llm",
+        "movie-recap",
+        "narration"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "whisper-ctranslate2",
+      "name": "whisper-ctranslate2",
+      "org": "Softcatala",
+      "cat": "audio",
+      "tagline": "Whisper command line client compatible with original OpenAI client based on C...",
+      "desc": "Whisper command line client compatible with original OpenAI client based on CTranslate2.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 1379,
+      "repo": "Softcatala/whisper-ctranslate2",
+      "tags": [
+        "openai-",
+        "openai-whisper",
+        "speech-recognition",
+        "speech-to-text",
+        "whisper"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "gamescaling",
+      "name": "GameScaling",
+      "org": "THUSI-Lab",
+      "cat": "robotics",
+      "tagline": "Scaling in Games: Continued Pre-Training for Embodied Agents in Diverse Virtu...",
+      "desc": "Scaling in Games: Continued Pre-Training for Embodied Agents in Diverse Virtual Worlds. Weights on Hugging Face.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 630,
+      "repo": "THUSI-Lab/GameScaling",
+      "tags": [
+        "embodied-agent",
+        "game-agent",
+        "game-ai",
+        "mihoyo",
+        "scaling-laws"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "supersplat-viewer",
+      "name": "supersplat-viewer",
+      "org": "playcanvas",
+      "cat": "threed",
+      "tagline": "User-friendly, high-performance viewer for 3D Gaussian splats",
+      "desc": "User-friendly, high-performance viewer for 3D Gaussian splats",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 645,
+      "repo": "playcanvas/supersplat-viewer",
+      "tags": [
+        "3d-gaussian-splatting",
+        "gaussian-splatting",
+        "playcanvas",
+        "webgl",
+        "webxr"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "raft",
+      "name": "raft",
+      "org": "NVIDIA",
+      "cat": "frameworks",
+      "tagline": "RAFT contains fundamental widely-used algorithms and primitives for machine l...",
+      "desc": "RAFT contains fundamental widely-used algorithms and primitives for machine learning and information retrieval. The algorithms are CUDA-accelerated and form building blocks for more easily writing high performance applications.",
+      "license": "Apache-2.0",
+      "lang": "Cuda",
+      "stars": 1058,
+      "repo": "NVIDIA/raft",
+      "tags": [
+        "anns",
+        "building-blocks",
+        "clustering",
+        "cuda",
+        "distance"
+      ],
+      "status": "active",
+      "year": 2019
+    },
+    {
+      "id": "modal-examples",
+      "name": "modal-examples",
+      "org": "modal-labs",
+      "cat": "mlops",
+      "tagline": "Examples of programs built using Modal",
+      "desc": "Examples of programs built using Modal",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 1299,
+      "repo": "modal-labs/modal-examples",
+      "tags": [
+        "cloud",
+        "distributed",
+        "gpu",
+        "machine-learning",
+        "modal"
+      ],
+      "status": "active",
+      "year": 2022
+    },
+    {
+      "id": "openocr",
+      "name": "OpenOCR",
+      "org": "Topdu",
+      "cat": "docs",
+      "tagline": "OpenOCR: An Open-Source Toolkit for General-OCR Research and Applications, in...",
+      "desc": "OpenOCR: An Open-Source Toolkit for General-OCR Research and Applications, integrates a unified training and evaluation benchmark, commercial-grade OCR and Document Parsing systems, and faithful reproductions of the core implementations from a wide range of academic papers.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1504,
+      "repo": "Topdu/OpenOCR",
+      "tags": [
+        "chineseocr",
+        "document-analysis",
+        "document-parsing",
+        "document-processing",
+        "ocr"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "weworker",
+      "name": "WeWorker",
+      "org": "WeWorker",
+      "cat": "browseruse",
+      "tagline": "Open-source desktop AI agent that takes real actions on websites — 33 adapter...",
+      "desc": "Open-source desktop AI agent that takes real actions on websites — 33 adapters for mail, shopping, social, and more.",
+      "license": "Apache-2.0",
+      "lang": "JavaScript",
+      "stars": 1157,
+      "repo": "WeWorker/WeWorker",
+      "tags": [
+        "adapter",
+        "ai-agent",
+        "ai-automation",
+        "browser-agent",
+        "browser-automation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ruview",
+      "name": "RuView",
+      "org": "ruvnet",
+      "cat": "vision",
+      "tagline": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vi...",
+      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 106381,
+      "repo": "ruvnet/RuView",
+      "tags": [
+        "claude",
+        "claude-code",
+        "esp32",
+        "firmware",
+        "home-assistant"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "katib",
+      "name": "katib",
+      "org": "kubeflow",
+      "cat": "mlops",
+      "tagline": "WARNING: Katib project is DEPRECATED, users should migrate to OptimizationJob...",
+      "desc": "WARNING: Katib project is DEPRECATED, users should migrate to OptimizationJob and Kubeflow Trainer",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1706,
+      "repo": "kubeflow/katib",
+      "tags": [
+        "ai",
+        "automl",
+        "huggingface",
+        "hyperparameter-tuning",
+        "jax"
+      ],
+      "status": "active",
+      "year": 2018
+    },
+    {
+      "id": "heard",
+      "name": "heard",
+      "org": "heardlabs",
+      "cat": "audio",
+      "tagline": "Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that r...",
+      "desc": "Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent's progress aloud as spoken notifications. The voice runs locally with Kokoro, no account needed, or bring your own ElevenLabs or Speechify key. Hear a short spoken summary when your agent finishes, fails or needs approval.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1351,
+      "repo": "heardlabs/heard",
+      "tags": [
+        "agent-notifications",
+        "ai-agents",
+        "claude-code",
+        "claude-code-hooks",
+        "codex"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "game-anything",
+      "name": "Game-Anything",
+      "org": "HKUDS",
+      "cat": "prompts",
+      "tagline": "Game-Anything: Play Games. Learn Anything",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 1584,
+      "repo": "HKUDS/Game-Anything",
+      "tags": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "rag-fusion",
+      "name": "rag-fusion",
+      "org": "Raudaschl",
+      "cat": "rag",
+      "tagline": "RAG-Fusion: multi-query generation + Reciprocal Rank Fusion for better retrie...",
+      "desc": "RAG-Fusion: multi-query generation + Reciprocal Rank Fusion for better retrieval-augmented generation. Includes evaluation harness with NFCorpus/BEIR.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 960,
+      "repo": "Raudaschl/rag-fusion",
+      "tags": [
+        "chromadb",
+        "information-retrieval",
+        "openai",
+        "python",
+        "rag"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "ultraeval-audio",
+      "name": "UltraEval-Audio",
+      "org": "OpenBMB",
+      "cat": "eval",
+      "tagline": "Your faithful, impartial partner for audio evaluation — know yourself, know y...",
+      "desc": "Your faithful, impartial partner for audio evaluation — know yourself, know your rivals. 真实评测，知己知彼。A unified benchmark framework for ASR/TTS/Audio Codec/audio LLM evaluation",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 334,
+      "repo": "OpenBMB/UltraEval-Audio",
+      "tags": [
+        "asr",
+        "audio-codec",
+        "benchmark",
+        "evaluation",
+        "llm-evaluation"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "construction-hazard-detection",
+      "name": "Construction-Hazard-Detection",
+      "org": "yihong1120",
+      "cat": "vision",
+      "tagline": "Enhances construction site safety using YOLO for object detection, identifyin...",
+      "desc": "Enhances construction site safety using YOLO for object detection, identifying hazards like workers without helmets or safety vests, and proximity to machinery or vehicles. HDBSCAN clusters safety cone coordinates to create monitored zones. Post-processing algorithms improve detection accuracy.",
+      "license": "AGPL-3.0",
+      "lang": "Python",
+      "stars": 351,
+      "repo": "yihong1120/Construction-Hazard-Detection",
+      "tags": [
+        "alert-system",
+        "apis",
+        "artificial-intelligence",
+        "clustering",
+        "computer-vision"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "typesafe-computer-use",
+      "name": "typesafe-computer-use",
+      "org": "awlevin",
+      "cat": "browseruse",
+      "tagline": "Computer use for about $0.0002 a step: OCR the screen, classify the next acti...",
+      "desc": "Computer use for about $0.0002 a step: OCR the screen, classify the next action with TypeSafe, click. macOS.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 1324,
+      "repo": "awlevin/typesafe-computer-use",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "computer-use",
+        "macos",
+        "ocr"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "vibe-knowledge",
+      "name": "vibe-knowledge",
+      "org": "andyhuo520",
+      "cat": "video",
+      "tagline": "Vibe 知识大赏：一个知识点 → 一条有旁白、每句有出处的精品知识短片（Claude Code skill · 44 套风格 · 代码逐帧成片）",
+      "desc": "Vibe 知识大赏：一个知识点 → 一条有旁白、每句有出处的精品知识短片（Claude Code skill · 44 套风格 · 代码逐帧成片）",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 1079,
+      "repo": "andyhuo520/vibe-knowledge",
+      "tags": [
+        "chinese",
+        "claude-code",
+        "claude-skills",
+        "explainer-video",
+        "text-to-video"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "datakeel",
+      "name": "datakeel",
+      "org": "chaw1",
+      "cat": "data",
+      "tagline": "Local-first workbench for auditable AI datasets, traceable business metrics, ...",
+      "desc": "Local-first workbench for auditable AI datasets, traceable business metrics, and human-approved MCP agents.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 562,
+      "repo": "chaw1/datakeel",
+      "tags": [
+        "ai-datasets",
+        "data-catalog",
+        "data-governance",
+        "data-labeling",
+        "data-lineage"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "nornicdb",
+      "name": "NornicDB",
+      "org": "orneryd",
+      "cat": "vectordb",
+      "tagline": "Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all s...",
+      "desc": "Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all sub-ms HNSW search, graph traversal, and writes. Using Neo4j Bolt/Cypher and qdrant's gRPC means you can switch with no changes while adding intelligent features like schemas, managed embeddings, reranking+llm, GPU accel, Auto-TLP, Policy-based Memory Decay, and MCP server.",
+      "license": "MIT",
+      "lang": "Go",
+      "stars": 936,
+      "repo": "orneryd/NornicDB",
+      "tags": [
+        "bolt",
+        "cypher",
+        "database",
+        "enterprise-solutions",
+        "golang"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "ai-all-round-bench",
+      "name": "AI-All-Round-Bench",
+      "org": "Wendystar0628",
+      "cat": "eval",
+      "tagline": "AI全能测评 | AI All-Round Bench: timed challenge benchmarks for AI coding agents,...",
+      "desc": "AI全能测评 | AI All-Round Bench: timed challenge benchmarks for AI coding agents, organized into topics. Live: AI Decathlon — 13 tasks across 10 categories (Lean proofs, competition math, CUDA/CPU optimization, game AI, 3D/web apps, nested OS), 60–100 min each, no human help. Coming: AI Aesthetics.",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 294,
+      "repo": "Wendystar0628/AI-All-Round-Bench",
+      "tags": [
+        "agentic-coding",
+        "ai-agents",
+        "ai-benchmark",
+        "benchmark",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "comfyui-mcp",
+      "name": "comfyui-mcp",
+      "org": "artokun",
+      "cat": "mcp",
+      "tagline": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar ag...",
+      "desc": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 38 MCP tools, 42 AI skills, 56 installer packs. Local, LAN, VPS, or Comfy Cloud.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 984,
+      "repo": "artokun/comfyui-mcp",
+      "tags": [
+        "agent-skills",
+        "ai-agent",
+        "claude-code",
+        "claude-plugin",
+        "comfyui"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "mouse-mcp",
+      "name": "mouse-mcp",
+      "org": "SonicloudTech",
+      "cat": "mcp",
+      "tagline": "Hardware mouse MCP server for AI agents on Windows x64. USB HID control and v...",
+      "desc": "Hardware mouse MCP server for AI agents on Windows x64. USB HID control and voice dictation; requires compatible uMouse hardware and firmware. 面向 AI 智能体的硬件鼠标 MCP：USB HID 控制与语音听写，需要兼容的 uMouse 设备与固件。",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 1079,
+      "repo": "SonicloudTech/mouse-mcp",
+      "tags": [
+        "ai-agents",
+        "computer-use",
+        "desktop-automation",
+        "hardware",
+        "hid"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "rag-api",
+      "name": "rag-api",
+      "org": "LibreChat-AI",
+      "cat": "rag",
+      "tagline": "ID-based RAG FastAPI: Integration with Langchain and PostgreSQL/pgvector",
+      "desc": "ID-based RAG FastAPI: Integration with Langchain and PostgreSQL/pgvector",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 928,
+      "repo": "LibreChat-AI/rag-api",
+      "tags": [
+        "api",
+        "api-rest",
+        "embeddings",
+        "fastapi",
+        "langchain"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "ai-visual-prompt-cookbook",
+      "name": "AI-Visual-Prompt-Cookbook",
+      "org": "VigoZhao",
+      "cat": "prompts",
+      "tagline": "Plug-and-play JSON style prompts for GPT Image 2 (ChatGPT Images 2.0) & Nano ...",
+      "desc": "Plug-and-play JSON style prompts for GPT Image 2 (ChatGPT Images 2.0) & Nano Banana Pro (Gemini 3 Pro Image), with text prompts for Midjourney. Copy one style.json, get a consistent look. New styles every week.",
+      "license": "MIT",
+      "lang": "HTML",
+      "stars": 956,
+      "repo": "VigoZhao/AI-Visual-Prompt-Cookbook",
+      "tags": [
+        "ai-art",
+        "ai-prompts",
+        "design-resources",
+        "gemini",
+        "generative-ai"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ima2-gen",
+      "name": "ima2-gen",
+      "org": "lidge-ai",
+      "cat": "image",
+      "tagline": "Local-first visual generation runtime and studio for people and coding agents...",
+      "desc": "Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 937,
+      "repo": "lidge-ai/ima2-gen",
+      "tags": [
+        "ai-agent",
+        "gemini",
+        "grok",
+        "image-generation",
+        "local-first"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "lhotse",
+      "name": "lhotse",
+      "org": "lhotse-speech",
+      "cat": "data",
+      "tagline": "Tools for handling multimodal data in machine learning projects.",
+      "desc": "Tools for handling multimodal data in machine learning projects.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1165,
+      "repo": "lhotse-speech/lhotse",
+      "tags": [
+        "ai",
+        "audio",
+        "data",
+        "deep-learning",
+        "kaldi"
+      ],
+      "status": "active",
+      "year": 2020
+    },
+    {
+      "id": "groundingpi",
+      "name": "GroundingPI",
+      "org": "groundingpi",
+      "cat": "multimodal",
+      "tagline": "A 4B grounding foundation model for physical intelligence. Unifies detection,...",
+      "desc": "A 4B grounding foundation model for physical intelligence. Unifies detection, referring, pointing, OCR, GUI, and layout grounding, achieving SOTA overall across 34 benchmarks and improving robot generalization and data efficiency in controlled evaluations.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 456,
+      "repo": "groundingpi/GroundingPI",
+      "tags": [
+        "embodied-ai",
+        "gui-grounding",
+        "object-detection",
+        "ocr",
+        "physical-intelligence"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "adrian-oss",
+      "name": "Adrian-OSS",
+      "org": "secureagentics",
+      "cat": "guardrails",
+      "tagline": "Open-source runtime AI agent security tool - monitors and controls AI agents,...",
+      "desc": "Open-source runtime AI agent security tool - monitors and controls AI agents, catching malicious tool use, prompt injection, and policy drift in real time, before the agent acts.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 603,
+      "repo": "secureagentics/Adrian-OSS",
+      "tags": [
+        "aarm",
+        "agent-security",
+        "agentic-ai",
+        "agentic-security",
+        "agents"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "index-translate",
+      "name": "Index-Translate",
+      "org": "bilibili",
+      "cat": "multimodal",
+      "tagline": "A Multilingual, Multimodal Translation Model Family",
+      "desc": "A Multilingual, Multimodal Translation Model Family",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 2286,
+      "repo": "bilibili/Index-Translate",
+      "tags": [
+        "llm",
+        "machine-translation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "tinybrain",
+      "name": "tinybrain",
+      "org": "logitcai",
+      "cat": "models",
+      "tagline": "A Chinese-first small language model built from scratch: open 60B-token datas...",
+      "desc": "A Chinese-first small language model built from scratch: open 60B-token dataset, tokenizer, mHC + Engram + MoE model, pretraining through RL, all in PyTorch. 从零做中文小模型，数据和代码全部开源",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 620,
+      "repo": "logitcai/tinybrain",
+      "tags": [
+        "chinese",
+        "dataset",
+        "from-scratch",
+        "language-model",
+        "llm"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "cuvs",
+      "name": "cuvs",
+      "org": "NVIDIA",
+      "cat": "vectordb",
+      "tagline": "cuVS - a library for vector search and clustering on the GPU",
+      "desc": "cuVS - a library for vector search and clustering on the GPU",
+      "license": "Apache-2.0",
+      "lang": "Cuda",
+      "stars": 913,
+      "repo": "NVIDIA/cuvs",
+      "tags": [
+        "anns",
+        "clustering",
+        "cuda",
+        "distance",
+        "gpu"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "amc-webui",
+      "name": "AMC-WebUI",
+      "org": "yeahhe365",
+      "cat": "chatui",
+      "tagline": "面向 Gemini 的 Local-First AI 工作流 WebUI，集成多模态聊天、Canvas、文件处理、实时搜索、代码执行与高级推理。",
+      "desc": "面向 Gemini 的 Local-First AI 工作流 WebUI，集成多模态聊天、Canvas、文件处理、实时搜索、代码执行与高级推理。",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 926,
+      "repo": "yeahhe365/AMC-WebUI",
+      "tags": [
+        "ai",
+        "chatbot",
+        "gemini",
+        "gemini-api",
+        "google"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "desktop-cc-gui",
+      "name": "desktop-cc-gui",
+      "org": "zhukunpenglinyutong",
+      "cat": "coding",
+      "tagline": "Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, Op...",
+      "desc": "Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 4657,
+      "repo": "zhukunpenglinyutong/desktop-cc-gui",
+      "tags": [
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "desktop-app"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "skforecast",
+      "name": "skforecast",
+      "org": "skforecast",
+      "cat": "frameworks",
+      "tagline": "Python library for time series forecasting using scikit-learn compatible mode...",
+      "desc": "Python library for time series forecasting using scikit-learn compatible models, statistical methods, and foundation models",
+      "license": "BSD-3-Clause",
+      "lang": "Python",
+      "stars": 1554,
+      "repo": "skforecast/skforecast",
+      "tags": [
+        "arima",
+        "backtesting-forecasters",
+        "catboost",
+        "data-science",
+        "deep-learning"
+      ],
+      "status": "active",
+      "year": 2021
+    },
+    {
+      "id": "hob",
+      "name": "hob",
+      "org": "FrigadeHQ",
+      "cat": "chatui",
+      "tagline": "An easier way to use AI on your own computer. A free, open-source alternative...",
+      "desc": "An easier way to use AI on your own computer. A free, open-source alternative to Claude and ChatGPT that runs open-weight models like Gemma and gpt-oss locally on Mac, Windows and Linux. Private, and works offline.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 662,
+      "repo": "FrigadeHQ/hob",
+      "tags": [
+        "ai-agent",
+        "ai-assistant",
+        "chatgpt-alternative",
+        "claude-alternative",
+        "desktop-app"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "sheprd",
+      "name": "sheprd",
+      "org": "sheprd-labs",
+      "cat": "coding",
+      "tagline": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPU...",
+      "desc": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 2415,
+      "repo": "sheprd-labs/sheprd",
+      "tags": [
+        "ai-agents",
+        "desktop-app",
+        "developer-tools",
+        "git-worktrees",
+        "gpui"
+      ],
+      "status": "active",
+      "year": 2026
     }
   ]
 }
