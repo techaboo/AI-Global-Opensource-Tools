@@ -1,36 +1,32 @@
 # TypeSafe catalog audit
 
-Last run: 2026-11-30T07:39:16.786Z
+Last run: 2026-12-07T07:38:38.812Z
 Reviewed this run: 50 / 50 requested (batch size 50)
-Catalog coverage: 279 / 1039 tools have been reviewed at least once
+Catalog coverage: 330 / 1309 tools have been reviewed at least once
 
-## 9 tool(s) flagged this run
+## 8 tool(s) flagged this run
 
-### AutoGPT (`autogpt`)
-- tagline may not reflect the description (noul 0.39)
+### Swarm (`openai-swarm`)
+- tagline may not reflect the description (noul 0.37)
 
-### GPT-SoVITS (`gpt-sovits`)
-- tagline may not reflect the description (noul 0.48)
+### PrivateGPT (`private-gpt`)
+- category mismatch: catalog says `assistants`, model suggests `rag` (confidence 0.97)
 
-### NVIDIA Dynamo (`dynamo`)
-- category mismatch: catalog says `mlops`, model suggests `inference` (confidence 0.92)
+### Graphiti (`graphiti`)
+- possible duplicate of **Zep** (`zep`) — noul 0.53
 
-### LMCache (`lmcache`)
-- category mismatch: catalog says `mlops`, model suggests `inference` (confidence 0.91)
+### Unstructured (`unstructured`)
+- category mismatch: catalog says `rag`, model suggests `docs` (confidence 0.88)
 
-### Stanford Alpaca (`alpaca`)
-- tagline may not reflect the description (noul 0.48)
+### PaperQA (`paper-qa`)
+- tagline may not reflect the description (noul 0.42)
 
-### FlashAttention (`flash-attention`)
-- category mismatch: catalog says `inference`, model suggests `frameworks` (confidence 0.78)
+### Kestra (`kestra`)
+- category mismatch: catalog says `workflow`, model suggests `mlops` (confidence 0.89)
 
-### ggml (`ggml`)
-- category mismatch: catalog says `inference`, model suggests `frameworks` (confidence 0.99)
+### WhisperX (`whisperx`)
+- tagline may not reflect the description (noul 0.44)
 
-### Text Embeddings Inference (`text-embeddings-inference`)
-- tagline may not reflect the description (noul 0.33)
-
-### OpenManus (`openmanus`)
-- category mismatch: catalog says `agents`, model suggests `assistants` (confidence 0.75)
-- tagline may not reflect the description (noul 0.33)
+### spaCy (`spacy`)
+- tagline may not reflect the description (noul 0.49)
 

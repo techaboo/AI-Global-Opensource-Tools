@@ -1230,5 +1230,205 @@
   "openmanus": {
     "reviewedAt": "2026-11-30T07:39:16.785Z",
     "flagged": true
+  },
+  "chatdev": {
+    "reviewedAt": "2026-12-07T07:38:34.552Z",
+    "flagged": false
+  },
+  "composio": {
+    "reviewedAt": "2026-12-07T07:38:34.630Z",
+    "flagged": false
+  },
+  "openai-swarm": {
+    "reviewedAt": "2026-12-07T07:38:34.718Z",
+    "flagged": true
+  },
+  "elizaos": {
+    "reviewedAt": "2026-12-07T07:38:34.839Z",
+    "flagged": false
+  },
+  "e2b": {
+    "reviewedAt": "2026-12-07T07:38:34.920Z",
+    "flagged": false
+  },
+  "livekit-agents": {
+    "reviewedAt": "2026-12-07T07:38:35.004Z",
+    "flagged": false
+  },
+  "pipecat": {
+    "reviewedAt": "2026-12-07T07:38:35.082Z",
+    "flagged": false
+  },
+  "voltagent": {
+    "reviewedAt": "2026-12-07T07:38:35.158Z",
+    "flagged": false
+  },
+  "bolt-diy": {
+    "reviewedAt": "2026-12-07T07:38:35.249Z",
+    "flagged": false
+  },
+  "swe-agent": {
+    "reviewedAt": "2026-12-07T07:38:35.337Z",
+    "flagged": false
+  },
+  "pr-agent": {
+    "reviewedAt": "2026-12-07T07:38:35.419Z",
+    "flagged": false
+  },
+  "devika": {
+    "reviewedAt": "2026-12-07T07:38:35.497Z",
+    "flagged": false
+  },
+  "private-gpt": {
+    "reviewedAt": "2026-12-07T07:38:35.586Z",
+    "flagged": true
+  },
+  "omniparser": {
+    "reviewedAt": "2026-12-07T07:38:35.668Z",
+    "flagged": false
+  },
+  "agent-s": {
+    "reviewedAt": "2026-12-07T07:38:35.775Z",
+    "flagged": false
+  },
+  "nanobrowser": {
+    "reviewedAt": "2026-12-07T07:38:35.864Z",
+    "flagged": false
+  },
+  "self-operating-computer": {
+    "reviewedAt": "2026-12-07T07:38:35.951Z",
+    "flagged": false
+  },
+  "graphiti": {
+    "reviewedAt": "2026-12-07T07:38:36.027Z",
+    "flagged": true
+  },
+  "storm": {
+    "reviewedAt": "2026-12-07T07:38:36.118Z",
+    "flagged": false
+  },
+  "claude-mem": {
+    "reviewedAt": "2026-12-07T07:38:36.191Z",
+    "flagged": false
+  },
+  "graphify": {
+    "reviewedAt": "2026-12-07T07:38:36.283Z",
+    "flagged": false
+  },
+  "unstructured": {
+    "reviewedAt": "2026-12-07T07:38:36.376Z",
+    "flagged": true
+  },
+  "paper-qa": {
+    "reviewedAt": "2026-12-07T07:38:36.457Z",
+    "flagged": true
+  },
+  "chonkie": {
+    "reviewedAt": "2026-12-07T07:38:36.541Z",
+    "flagged": false
+  },
+  "scrapling": {
+    "reviewedAt": "2026-12-07T07:38:36.624Z",
+    "flagged": false
+  },
+  "crawlee": {
+    "reviewedAt": "2026-12-07T07:38:36.700Z",
+    "flagged": false
+  },
+  "annoy": {
+    "reviewedAt": "2026-12-07T07:38:36.778Z",
+    "flagged": false
+  },
+  "hnswlib": {
+    "reviewedAt": "2026-12-07T07:38:36.871Z",
+    "flagged": false
+  },
+  "gradio": {
+    "reviewedAt": "2026-12-07T07:38:36.978Z",
+    "flagged": false
+  },
+  "streamlit": {
+    "reviewedAt": "2026-12-07T07:38:37.076Z",
+    "flagged": false
+  },
+  "kestra": {
+    "reviewedAt": "2026-12-07T07:38:37.169Z",
+    "flagged": true
+  },
+  "prefect": {
+    "reviewedAt": "2026-12-07T07:38:37.249Z",
+    "flagged": false
+  },
+  "upscayl": {
+    "reviewedAt": "2026-12-07T07:38:37.331Z",
+    "flagged": false
+  },
+  "sd-generative-models": {
+    "reviewedAt": "2026-12-07T07:38:37.424Z",
+    "flagged": false
+  },
+  "money-printer-turbo": {
+    "reviewedAt": "2026-12-07T07:38:37.507Z",
+    "flagged": false
+  },
+  "open-sora-plan": {
+    "reviewedAt": "2026-12-07T07:38:37.596Z",
+    "flagged": false
+  },
+  "supersplat": {
+    "reviewedAt": "2026-12-07T07:38:37.667Z",
+    "flagged": false
+  },
+  "whisperx": {
+    "reviewedAt": "2026-12-07T07:38:37.758Z",
+    "flagged": true
+  },
+  "rvc-webui": {
+    "reviewedAt": "2026-12-07T07:38:37.842Z",
+    "flagged": false
+  },
+  "speechbrain": {
+    "reviewedAt": "2026-12-07T07:38:37.943Z",
+    "flagged": false
+  },
+  "pyannote-audio": {
+    "reviewedAt": "2026-12-07T07:38:38.015Z",
+    "flagged": false
+  },
+  "nanogpt": {
+    "reviewedAt": "2026-12-07T07:38:38.092Z",
+    "flagged": false
+  },
+  "minimind": {
+    "reviewedAt": "2026-12-07T07:38:38.184Z",
+    "flagged": false
+  },
+  "colossalai": {
+    "reviewedAt": "2026-12-07T07:38:38.259Z",
+    "flagged": false
+  },
+  "verl": {
+    "reviewedAt": "2026-12-07T07:38:38.355Z",
+    "flagged": false
+  },
+  "llmc": {
+    "reviewedAt": "2026-12-07T07:38:38.454Z",
+    "flagged": false
+  },
+  "openrlhf": {
+    "reviewedAt": "2026-12-07T07:38:38.558Z",
+    "flagged": false
+  },
+  "scikit-learn": {
+    "reviewedAt": "2026-12-07T07:38:38.647Z",
+    "flagged": false
+  },
+  "spacy": {
+    "reviewedAt": "2026-12-07T07:38:38.733Z",
+    "flagged": true
+  },
+  "paddlepaddle": {
+    "reviewedAt": "2026-12-07T07:38:38.812Z",
+    "flagged": false
   }
 }
