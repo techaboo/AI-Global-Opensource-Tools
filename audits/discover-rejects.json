@@ -1130,6 +1130,14 @@
     "rejectedAt": "2026-12-09",
     "retryAfter": "2026-12-23"
   },
+  "jamesdimachkie/make-the-film": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.57,
+    "stars": 739,
+    "rejectedAt": "2026-12-09",
+    "retryAfter": "2026-12-23"
+  },
   "jcodesmore/ai-website-cloner-template": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -2541,6 +2549,14 @@
     "rejectedAt": "2026-11-29",
     "retryAfter": "2026-12-13"
   },
+  "trackersnailgrip/ai--manus2.0": {
+    "kind": "duplicate",
+    "reason": "duplicate of ai-manus2-0",
+    "score": 0.83,
+    "stars": 212,
+    "rejectedAt": "2026-12-09",
+    "retryAfter": "2027-01-08"
+  },
   "treeverse/dvc": {
     "kind": "duplicate",
     "reason": "duplicate of dvc",
@@ -2602,6 +2618,14 @@
     "reason": "category confidence below threshold",
     "score": 0.58,
     "stars": 405,
+    "rejectedAt": "2026-12-09",
+    "retryAfter": "2026-12-23"
+  },
+  "ultralytics/yolo-flutter-app": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.55,
+    "stars": 525,
     "rejectedAt": "2026-12-09",
     "retryAfter": "2026-12-23"
   },
@@ -2948,6 +2972,14 @@
     "rejectedAt": "2026-11-27",
     "retryAfter": "2026-12-11"
   },
+  "xiaomi-research/xiaomi-lens-0": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.59,
+    "stars": 258,
+    "rejectedAt": "2026-12-09",
+    "retryAfter": "2026-12-23"
+  },
   "xiaoshe1337-star/xsdsh-purge": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -3003,6 +3035,14 @@
     "stars": 124,
     "rejectedAt": "2026-12-08",
     "retryAfter": "2026-12-22"
+  },
+  "yanwenkun/comfyui-windows-portable": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.59,
+    "stars": 639,
+    "rejectedAt": "2026-12-09",
+    "retryAfter": "2026-12-23"
   },
   "yaofanguk/video-subtitle-extractor": {
     "kind": "category",
