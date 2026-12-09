@@ -46,6 +46,7 @@ export function Header({ dark, onToggleDark, search, onSearch, syncing, progress
   };
 
   const save = () => {
+    if (!draft.trim()) return; // Enter bypasses the disabled Save button; an empty save would delete the stored token
     onSetToken(draft.trim());
     setDraft('');
     setSaved(true);
