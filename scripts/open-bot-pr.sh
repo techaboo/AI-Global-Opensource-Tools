@@ -6,8 +6,8 @@
 #
 # BOT_TOKEN_KIND=github means GH_TOKEN is the built-in Actions token, whose pushes,
 # PRs and merges trigger no workflows. The script then starts CI on the branch
-# (its checks land on the PR head commit and satisfy branch protection) and, after
-# the merge, the Pages deploy, unless SKIP_DEPLOY_DISPATCH=1 (the caller deploys).
+# (its checks land on the PR head commit and satisfy branch protection). After the
+# merge it always starts the Pages deploy, unless SKIP_DEPLOY_DISPATCH=1 (the caller deploys).
 # Usage: scripts/open-bot-pr.sh <branch> <title>
 set -euo pipefail
 branch="$1"; title="$2"
@@ -64,8 +64,9 @@ while [ "$SECONDS" -lt "$deadline" ]; do
   case "$state" in
     MERGED)
       echo "Merged into main."
-      if builtin_token && [ "${SKIP_DEPLOY_DISPATCH:-0}" != 1 ]; then
-        echo "Starting the Pages deploy (a merge by the built-in token triggers none)."
+      # Always: an auto-merge armed by an earlier built-in-token run merges as github-actions even when this run has the PAT.
+      if [ "${SKIP_DEPLOY_DISPATCH:-0}" != 1 ]; then
+        echo "Starting the Pages deploy (the merge may have been made by the built-in token, which triggers none)."
         retry gh workflow run deploy-pages.yml --ref main
       fi
       exit 0 ;;

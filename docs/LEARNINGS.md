@@ -4,6 +4,13 @@ Verified problems found in this repository and the guard that now exists. Add an
 entry when a defect reaches `main` or a session is misled. Newest first. Record
 only what was observed; mark anything else as unconfirmed.
 
+## 2026-12-09: token in the wrong scope, merge without deploy
+
+| Observed | Cause | Guard |
+| --- | --- | --- |
+| A renewed `KIMI_GITHUB_API` token was never used; the bot ran on the built-in token and PR #121 timed out | Saved as an environment secret (`GITHUB_API`), while workflows read the repository secret and declare no environment | Repository secret updated; check `gh api repos/<repo>/actions/secrets` timestamps after a rotation |
+| PR #121 merged, but no CI or Pages deploy ran for `5dd5028` and the live site stayed on the old catalog | Its auto-merge was armed by the earlier built-in-token run, so it merged as `github-actions`; `open-bot-pr.sh` only dispatched the deploy when its own run used the built-in token | Deploy dispatched after every merge; `workflows.test.mjs` covers the PAT path |
+
 ## 2026-12-03: CI audit and Dependabot auto-merge
 
 | Observed | Cause | Guard |
