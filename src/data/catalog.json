@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-09",
+  "snapshotDate": "2026-12-10",
   "categories": [
     {
       "id": "models",
@@ -1219,24 +1219,6 @@
       ],
       "status": "active",
       "year": 2024
-    },
-    {
-      "id": "tabby",
-      "name": "Tabby",
-      "org": "TabbyML",
-      "cat": "coding",
-      "tagline": "Self-hosted Copilot alternative",
-      "desc": "Self-hosted completion and chat with zero external dependencies.",
-      "license": "Apache-2.0",
-      "lang": "Rust",
-      "stars": 33937,
-      "repo": "TabbyML/tabby",
-      "tags": [
-        "self-hosted",
-        "completion"
-      ],
-      "status": "archived",
-      "year": 2023
     },
     {
       "id": "continue",
@@ -29058,6 +29040,950 @@
       ],
       "status": "active",
       "year": 2026
+    },
+    {
+      "id": "pyrua-lean",
+      "name": "PyRUA-Lean",
+      "org": "DAGroup-PKU",
+      "cat": "robotics",
+      "tagline": "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success...",
+      "desc": "Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 367,
+      "repo": "DAGroup-PKU/PyRUA-Lean",
+      "tags": [
+        "computer-use-agent",
+        "gpt-6-astra",
+        "post-training",
+        "recursive-self-improvement",
+        "robocoliseum"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "sapper-v2",
+      "name": "sapper-v2",
+      "org": "N1nEmAn",
+      "cat": "agents",
+      "tagline": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team ...",
+      "desc": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation (Create/Language/History).",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 2991,
+      "repo": "N1nEmAn/sapper-v2",
+      "tags": [
+        "agentic-workflows",
+        "ai-agents",
+        "ai-security",
+        "autonomous-agents",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "chainloop",
+      "name": "chainloop",
+      "org": "chainloop-dev",
+      "cat": "mlops",
+      "tagline": "Agentic SDLC infrastructure. Define guardrails. Collect signals. Enforce cont...",
+      "desc": "Agentic SDLC infrastructure. Define guardrails. Collect signals. Enforce continuously. Signed records of what your AI coding agents and CI/CD pipelines did, checked against policies as code, with the loop closed in CI/CD. AI sessions, SBOMs, VEX, SARIF and SLSA provenance, built on Sigstore and in-toto. Apache 2.0.",
+      "license": "Apache-2.0",
+      "lang": "Go",
+      "stars": 623,
+      "repo": "chainloop-dev/chainloop",
+      "tags": [
+        "agentic-sdlc",
+        "ai-agents",
+        "ai-governance",
+        "ai-sessions",
+        "attestation"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "zeroclaw",
+      "name": "zeroclaw",
+      "org": "zeroclaw-labs",
+      "cat": "assistants",
+      "tagline": "Fast, small, and fully autonomous AI personal assistant infrastructure, any O...",
+      "desc": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 33731,
+      "repo": "zeroclaw-labs/zeroclaw",
+      "tags": [
+        "agent",
+        "agentic",
+        "ai",
+        "ai-assistant",
+        "hermes-agent"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "trellis-studio",
+      "name": "TRELLIS-Studio",
+      "org": "yoslo59",
+      "cat": "threed",
+      "tagline": "Local 3D asset studio powered by TRELLIS.2 and UniRig: image-to-3D, rigging, ...",
+      "desc": "Local 3D asset studio powered by TRELLIS.2 and UniRig: image-to-3D, rigging, animation, PBR exports, game preparation, REST API and MCP.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 405,
+      "repo": "yoslo59/TRELLIS-Studio",
+      "tags": [
+        "3d-assets",
+        "3d-generation",
+        "3d-printing",
+        "animation",
+        "blender"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "automem",
+      "name": "automem",
+      "org": "verygoodplugins",
+      "cat": "rag",
+      "tagline": "Long-term memory for AI assistants. Graph + vector store that recalls decisio...",
+      "desc": "Long-term memory for AI assistants. Graph + vector store that recalls decisions, relationships, and context across sessions.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 834,
+      "repo": "verygoodplugins/automem",
+      "tags": [
+        "ai",
+        "ai-memory",
+        "anthropic",
+        "automem",
+        "falkordb"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "patchmind-free-api-for-blender",
+      "name": "patchmind-free-api-for-blender",
+      "org": "onuncapca1973",
+      "cat": "threed",
+      "tagline": "Free AI for Blender that edits only what you select: draw a region, pick face...",
+      "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "license": "GPL-3.0",
+      "lang": "Unknown",
+      "stars": 714,
+      "repo": "onuncapca1973/patchmind-free-api-for-blender",
+      "tags": [
+        "3d-modeling",
+        "3d-sculpting",
+        "ai",
+        "ai-materials",
+        "ai-texturing"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ai-devkit",
+      "name": "ai-devkit",
+      "org": "codeaholicguy",
+      "cat": "agents",
+      "tagline": "The control plane for AI coding agents.",
+      "desc": "The control plane for AI coding agents.",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 1677,
+      "repo": "codeaholicguy/ai-devkit",
+      "tags": [
+        "agent-framework",
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-coding"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "docstrange",
+      "name": "docstrange",
+      "org": "NanoNets",
+      "cat": "docs",
+      "tagline": "Extract and convert data from any document, images, pdfs, word doc, ppt or UR...",
+      "desc": "Extract and convert data from any document, images, pdfs, word doc, ppt or URL into multiple formats (Markdown, JSON, CSV, HTML) with intelligent structured data extraction and advanced OCR.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 1592,
+      "repo": "NanoNets/docstrange",
+      "tags": [
+        "ai",
+        "document-parser",
+        "document-parsing",
+        "image-to-markdown",
+        "llm"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "surogate",
+      "name": "surogate",
+      "org": "invergent-ai",
+      "cat": "inference",
+      "tagline": "Train and serve LLMs at extreme speed and massive throughput.",
+      "desc": "Train and serve LLMs at extreme speed and massive throughput.",
+      "license": "Apache-2.0",
+      "lang": "C++",
+      "stars": 900,
+      "repo": "invergent-ai/surogate",
+      "tags": [
+        "cuda",
+        "deep-learning",
+        "fine-tuning",
+        "generative-ai",
+        "llama"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "happywan-api",
+      "name": "HappyWan-API",
+      "org": "Anil-matcha",
+      "cat": "video",
+      "tagline": "HappyWan 1.0 API (Happy-Wan 1.0 API), Uncensored HappyWan API & Spicy Happy-W...",
+      "desc": "HappyWan 1.0 API (Happy-Wan 1.0 API), Uncensored HappyWan API & Spicy Happy-Wan API: Python client + Wan 3 / HappyHorse 1.1 / Wan 3.0 Spicy reference-to-video examples via MuAPI",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 869,
+      "repo": "Anil-matcha/HappyWan-API",
+      "tags": [
+        "ai-video-generation",
+        "api-examples",
+        "happy-wan",
+        "happyhorse",
+        "happyhorse-1-1"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "anthropic-cybersecurity-skills",
+      "name": "Anthropic-Cybersecurity-Skills",
+      "org": "mukul975",
+      "cat": "prompts",
+      "tagline": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: M...",
+      "desc": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 37356,
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "cloud-security",
+        "cybersecurity",
+        "devsecops"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "spiceai",
+      "name": "spiceai",
+      "org": "spiceai",
+      "cat": "inference",
+      "tagline": "Add a real-time analytics node to your operational database. Spice is a porta...",
+      "desc": "Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 3144,
+      "repo": "spiceai/spiceai",
+      "tags": [
+        "artificial-intelligence",
+        "data",
+        "data-federation",
+        "developers",
+        "full-text-search"
+      ],
+      "status": "active",
+      "year": 2021
+    },
+    {
+      "id": "vocalinux",
+      "name": "vocalinux",
+      "org": "VocaHQ",
+      "cat": "audio",
+      "tagline": "Free, open-source, 100% offline voice dictation for Linux. Speak and type any...",
+      "desc": "Free, open-source, 100% offline voice dictation for Linux. Speak and type anywhere via whisper.cpp, Whisper & VOSK engines, GPU-accelerated, works on X11 + Wayland!",
+      "license": "AGPL-3.0",
+      "lang": "Python",
+      "stars": 1071,
+      "repo": "VocaHQ/vocalinux",
+      "tags": [
+        "accessibility",
+        "dictation",
+        "gpu-acceleration",
+        "linux",
+        "offline-first"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "wechat-ai-autoreply",
+      "name": "WeChat-AI-AutoReply",
+      "org": "Luofeng-Cloud",
+      "cat": "browseruse",
+      "tagline": "基于视觉感知与 Win32 无痕挂载的 PC 微信 AI 自动回复 —— 100% 鼠标 0 移动、虚拟离屏隐形、毫秒级响应与白名单硬核防火墙 (Zero...",
+      "desc": "基于视觉感知与 Win32 无痕挂载的 PC 微信 AI 自动回复 —— 100% 鼠标 0 移动、虚拟离屏隐形、毫秒级响应与白名单硬核防火墙 (Zero-Mouse, Virtual Off-Screen AI Auto-Reply Assistant for WeChat PC)",
+      "license": "AGPL-3.0",
+      "lang": "Python",
+      "stars": 309,
+      "repo": "Luofeng-Cloud/WeChat-AI-AutoReply",
+      "tags": [
+        "ai-assistant",
+        "automation",
+        "multimodal",
+        "ocr",
+        "pyside6"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "robot-weight-debugging",
+      "name": "robot-weight-debugging",
+      "org": "jushengzhang",
+      "cat": "robotics",
+      "tagline": "First release for Can LLMs Debug Robots by Editing Their Weights? Code, 65-ro...",
+      "desc": "First release for Can LLMs Debug Robots by Editing Their Weights? Code, 65-row edit, 16 experiment logs and evidence. V2 and real-robot experiments in progress.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 791,
+      "repo": "jushengzhang/robot-weight-debugging",
+      "tags": [
+        "model-editing",
+        "robotics",
+        "vision-language-action",
+        "weight-space-programming"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "skillcorpus",
+      "name": "SkillCorpus",
+      "org": "EverMind-AI",
+      "cat": "rag",
+      "tagline": "Open-source infrastructure that turns scattered SKILL.md files into curated, ...",
+      "desc": "Open-source infrastructure that turns scattered SKILL.md files into curated, retrieval-ready agent-skill corpora—with retrieval and evaluation tooling included.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 713,
+      "repo": "EverMind-AI/SkillCorpus",
+      "tags": [
+        "agent-memory",
+        "agent-skills",
+        "ai-agents",
+        "benchmark",
+        "dataset"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "nomi",
+      "name": "Nomi",
+      "org": "aqm857886159",
+      "cat": "video",
+      "tagline": "Open-source AI video workbench. Bring any model or your local ComfyUI, and le...",
+      "desc": "Open-source AI video workbench. Bring any model or your local ComfyUI, and let Claude Code / Codex / Cursor direct it over MCP — storyboard, references, generation, editable first cut on a real timeline. Local-first: projects, prompts, and keys stay on your machine. No account, no telemetry.",
+      "license": "AGPL-3.0",
+      "lang": "TypeScript",
+      "stars": 688,
+      "repo": "aqm857886159/Nomi",
+      "tags": [
+        "ai-agent",
+        "ai-filmmaking",
+        "ai-video",
+        "ai-video-generator",
+        "bring-your-own-key"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ai-vision-lab",
+      "name": "ai-vision-lab",
+      "org": "borealisalastor-byte",
+      "cat": "vision",
+      "tagline": "Vestra: detect 191 everyday objects in any photo, entirely in your browser. Y...",
+      "desc": "Vestra: detect 191 everyday objects in any photo, entirely in your browser. YOLO-World + ONNX Runtime Web.",
+      "license": "AGPL-3.0",
+      "lang": "Python",
+      "stars": 229,
+      "repo": "borealisalastor-byte/ai-vision-lab",
+      "tags": [
+        "browser-demo",
+        "computer-vision",
+        "everyday-objects",
+        "github-pages",
+        "object-detection"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "trawl",
+      "name": "trawl",
+      "org": "germondai",
+      "cat": "search",
+      "tagline": "Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, Typ...",
+      "desc": "Web scraping engine with apps for macOS, Windows, Linux and Android. CLI, TypeScript SDK, Docker, MCP and a FlareSolverr-compatible API.",
+      "license": "AGPL-3.0",
+      "lang": "TypeScript",
+      "stars": 1288,
+      "repo": "germondai/trawl",
+      "tags": [
+        "android",
+        "browser-automation",
+        "bun",
+        "camoufox",
+        "cli"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "gemini-web2api-go",
+      "name": "gemini-web2api-go",
+      "org": "zexadev",
+      "cat": "mlops",
+      "tagline": "Gemini web → OpenAI-compatible + native Gemini API, self-hosted, no API key. ...",
+      "desc": "Gemini web → OpenAI-compatible + native Gemini API, self-hosted, no API key. Gemini 4 Argon from a paid account cookie, strict_model (429 instead of a silent downgrade), cookie pool with auto-renewal, proxy pool, admin panel, image & video generation, single Go binary · 把 Gemini 网页反代成 OpenAI 兼容 / Gemini 原生 API，付费号 cookie 直接用 4 Argon",
+      "license": "MIT",
+      "lang": "Go",
+      "stars": 1215,
+      "repo": "zexadev/gemini-web2api-go",
+      "tags": [
+        "api-proxy",
+        "chrome-fingerprint",
+        "free-gemini-api",
+        "gemini",
+        "gemini-4-argon"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "lakonlab",
+      "name": "LakonLab",
+      "org": "Lakonik",
+      "cat": "vision",
+      "tagline": "Official implementation of pi-H3, AsymFlow, pi-Flow, GMFlow",
+      "desc": "Official implementation of pi-H3, AsymFlow, pi-Flow, GMFlow",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 638,
+      "repo": "Lakonik/LakonLab",
+      "tags": [
+        "diffusion-models",
+        "distillation",
+        "flow-matching",
+        "generative-ai",
+        "generative-model"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "decisionpivot",
+      "name": "DecisionPivot",
+      "org": "StartLuxLabs",
+      "cat": "eval",
+      "tagline": "DecisionPivot: a diagnostic benchmark for decision models in LLM systems. Con...",
+      "desc": "DecisionPivot: a diagnostic benchmark for decision models in LLM systems. Contrast pairs that differ in one decisive detail, generators with independent solvers, scorer and runners.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 155,
+      "repo": "StartLuxLabs/DecisionPivot",
+      "tags": [
+        "benchmark",
+        "calibration",
+        "decision-making",
+        "evaluation",
+        "llm"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "parsebench",
+      "name": "ParseBench",
+      "org": "run-llama",
+      "cat": "eval",
+      "tagline": "ParseBench - A Document Parsing Benchmark for AI Agents",
+      "desc": "ParseBench - A Document Parsing Benchmark for AI Agents",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 667,
+      "repo": "run-llama/ParseBench",
+      "tags": [
+        "benchmark",
+        "document-ai",
+        "document-parsing",
+        "evaluation",
+        "llamaindex"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "gemini-nexus",
+      "name": "Gemini-Nexus",
+      "org": "yeahhe365",
+      "cat": "browseruse",
+      "tagline": "Gemini Nexus 是一款面向浏览器场景的 AI 助手扩展，集成 Gemini Web、Gemini API 与 OpenAI 兼容接口，支持网页上...",
+      "desc": "Gemini Nexus 是一款面向浏览器场景的 AI 助手扩展，集成 Gemini Web、Gemini API 与 OpenAI 兼容接口，支持网页上下文、图像处理、工具调用和 MCP 浏览器控制。",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 1135,
+      "repo": "yeahhe365/Gemini-Nexus",
+      "tags": [
+        "browser-automation",
+        "chrome-extension",
+        "gemini",
+        "google-gemini",
+        "llm"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "vexa",
+      "name": "vexa",
+      "org": "Vexa-ai",
+      "cat": "audio",
+      "tagline": "Open-source meeting transcription API for Google Meet, Microsoft Teams & Zoom...",
+      "desc": "Open-source meeting transcription API for Google Meet, Microsoft Teams & Zoom. Auto-join bots, real-time WebSocket transcripts, MCP server for AI agents. Self-host or use hosted SaaS.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 3067,
+      "repo": "Vexa-ai/vexa",
+      "tags": [
+        "api",
+        "claude-code",
+        "codex",
+        "google-meet",
+        "mcp"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "mesa",
+      "name": "mesa",
+      "org": "biantsh",
+      "cat": "search",
+      "tagline": "Local semantic file search. Find documents, images, audio and videos by meaning.",
+      "desc": "Local semantic file search. Find documents, images, audio and videos by meaning.",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 231,
+      "repo": "biantsh/mesa",
+      "tags": [
+        "ai-search",
+        "desktop-app",
+        "desktop-search",
+        "document-search",
+        "embeddings"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "mxpage",
+      "name": "MxPage",
+      "org": "ziguishian",
+      "cat": "image",
+      "tagline": "开源 AI 电商图片工作台：商品主图与详情页、批量图片翻译、小红书图文、LangGraph Agent。支持 Windows / macOS 和本地部署，...",
+      "desc": "开源 AI 电商图片工作台：商品主图与详情页、批量图片翻译、小红书图文、LangGraph Agent。支持 Windows / macOS 和本地部署，使用自己的模型 API。Open-source e-commerce image generator, translation & agent workspace.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 580,
+      "repo": "ziguishian/MxPage",
+      "tags": [
+        "ai-agents",
+        "batch-processing",
+        "deterministic-workflow",
+        "e-commerce",
+        "electron"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ai-manus2-0",
+      "name": "ai--manus2.0",
+      "org": "topapothecarycanal",
+      "cat": "assistants",
+      "tagline": "AI Manus is a general-purpose AI Agent system that supports running various t...",
+      "desc": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.",
+      "license": "Apache-2.0",
+      "lang": "Unknown",
+      "stars": 220,
+      "repo": "topapothecarycanal/ai--manus2.0",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "ai-sdk",
+        "anthropic",
+        "chatbot"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "muse-video-prompts",
+      "name": "muse-video-prompts",
+      "org": "apimodels",
+      "cat": "prompts",
+      "tagline": "204 Muse Video prompts collected from X, each credited to its creator and lin...",
+      "desc": "204 Muse Video prompts collected from X, each credited to its creator and linked to the original post. Searchable page, one file per prompt, JSON data. Curated by apimodels.app.",
+      "license": "CC-BY-4.0",
+      "lang": "HTML",
+      "stars": 617,
+      "repo": "apimodels/muse-video-prompts",
+      "tags": [
+        "ai-video",
+        "meta-ai",
+        "muse",
+        "muse-video",
+        "prompt-engineering"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "rust-blender-mcp",
+      "name": "rust-blender-mcp",
+      "org": "EL4CTEO",
+      "cat": "mcp",
+      "tagline": "Blender MCP, in Rust. 20x faster tool calls.",
+      "desc": "Blender MCP, in Rust. 20x faster tool calls.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 1185,
+      "repo": "EL4CTEO/rust-blender-mcp",
+      "tags": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "terratorch",
+      "name": "terratorch",
+      "org": "torchgeo",
+      "cat": "finetune",
+      "tagline": "A Python toolkit for fine-tuning Geospatial Foundation Models (GFMs).",
+      "desc": "A Python toolkit for fine-tuning Geospatial Foundation Models (GFMs).",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 895,
+      "repo": "torchgeo/terratorch",
+      "tags": [
+        "ai4good",
+        "ai4science",
+        "computer-vision",
+        "deep-learning",
+        "earth-observation"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "agy-fast",
+      "name": "agy-fast",
+      "org": "INK-Q",
+      "cat": "mcp",
+      "tagline": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE):...",
+      "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 5191,
+      "repo": "INK-Q/agy-fast",
+      "tags": [
+        "ai-agent",
+        "ai-coding",
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-ide"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "veil",
+      "name": "veil",
+      "org": "lemonadesaltbagel",
+      "cat": "guardrails",
+      "tagline": "Local privacy proxy for AI coding agents. Keep PII and secrets out of LLMs wi...",
+      "desc": "Local privacy proxy for AI coding agents. Keep PII and secrets out of LLMs with deterministic pseudonymization.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 363,
+      "repo": "lemonadesaltbagel/veil",
+      "tags": [
+        "ai-agents",
+        "data-loss-prevention",
+        "data-masking",
+        "data-privacy",
+        "database-security"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ketab-ocr",
+      "name": "ketab-ocr",
+      "org": "iw4p",
+      "cat": "docs",
+      "tagline": "Ketab OCR – fast, accurate OCR for printed Persian text lines",
+      "desc": "Ketab OCR – fast, accurate OCR for printed Persian text lines",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 232,
+      "repo": "iw4p/ketab-ocr",
+      "tags": [
+        "farsi",
+        "ocr",
+        "onnx",
+        "persian",
+        "persian-ocr"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "mathcode",
+      "name": "mathcode",
+      "org": "math-ai-org",
+      "cat": "coding",
+      "tagline": "MathCode: A Frontier Mathematical Coding Agent",
+      "desc": "MathCode: A Frontier Mathematical Coding Agent",
+      "license": "Apache-2.0",
+      "lang": "Shell",
+      "stars": 751,
+      "repo": "math-ai-org/mathcode",
+      "tags": [
+        "agent",
+        "ai",
+        "coding",
+        "foundation-models",
+        "llm"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "scrubshot",
+      "name": "scrubshot",
+      "org": "strugglesky",
+      "cat": "guardrails",
+      "tagline": "粘贴一张截图，它找出手机号、身份证、银行卡、Token、地址，一键涂掉。 图片全程留在浏览器里——不上传、不联网、可断网使用。",
+      "desc": "粘贴一张截图，它找出手机号、身份证、银行卡、Token、地址，一键涂掉。 图片全程留在浏览器里——不上传、不联网、可断网使用。",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 223,
+      "repo": "strugglesky/scrubshot",
+      "tags": [
+        "chinese",
+        "local-first",
+        "ocr",
+        "private",
+        "redaction"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "mattersim",
+      "name": "mattersim",
+      "org": "microsoft",
+      "cat": "models",
+      "tagline": "MatterSim: A deep learning atomistic model across elements, temperatures and ...",
+      "desc": "MatterSim: A deep learning atomistic model across elements, temperatures and pressures.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 617,
+      "repo": "microsoft/mattersim",
+      "tags": [
+        "ai4materials",
+        "ai4science",
+        "computational-materials-science",
+        "foundation-models",
+        "machine-learning"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "video-canvas",
+      "name": "video-canvas",
+      "org": "zaylora",
+      "cat": "workflow",
+      "tagline": "连镜：开源 AI 视频创作工作台：用无限画布连接图片、视频和音频生成流程，支持多模型、AI Agent 和私有部署。",
+      "desc": "连镜：开源 AI 视频创作工作台：用无限画布连接图片、视频和音频生成流程，支持多模型、AI Agent 和私有部署。",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 398,
+      "repo": "zaylora/video-canvas",
+      "tags": [
+        "ai-image",
+        "ai-video",
+        "docker",
+        "gin",
+        "golang"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "segsmith",
+      "name": "segsmith",
+      "org": "savefimvasil",
+      "cat": "data",
+      "tagline": "Label thousands of photos locally with text prompts — SAM 3 masks cross-check...",
+      "desc": "Label thousands of photos locally with text prompts — SAM 3 masks cross-checked by OneFormer, exported to COCO, YOLO and Label Studio; no cloud.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 123,
+      "repo": "savefimvasil/segsmith",
+      "tags": [
+        "annotation-tool",
+        "apple-silicon",
+        "auto-labeling",
+        "coco",
+        "computer-vision"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "gentle-shell",
+      "name": "gentle-shell",
+      "org": "Gentleman-Programming",
+      "cat": "coding",
+      "tagline": "Gentle Shell is a Pi-native workspace for AI-assisted development, bringing p...",
+      "desc": "Gentle Shell is a Pi-native workspace for AI-assisted development, bringing parallel coding agents, live tasks, Git diffs, persistent memory, and permission controls into one terminal interface. Powered by Gentle AI and Organic Driven Development (ODD).",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 3346,
+      "repo": "Gentleman-Programming/gentle-shell",
+      "tags": [
+        "agent-harness",
+        "agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-coding-agent"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "openfill",
+      "name": "openfill",
+      "org": "beckettharriman",
+      "cat": "image",
+      "tagline": "Generative Fill, Remove object, Generative Expand and Text to Image for Photo...",
+      "desc": "Generative Fill, Remove object, Generative Expand and Text to Image for PhotoCraft and GIMP 3. Free, local, on your own GPU through ComfyUI.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 385,
+      "repo": "beckettharriman/openfill",
+      "tags": [
+        "comfyui",
+        "flux",
+        "generative-ai",
+        "generative-fill",
+        "gimp"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "web-builder",
+      "name": "web-builder",
+      "org": "biaogebusy",
+      "cat": "workflow",
+      "tagline": "AI 驱动 UI 生成和发布的低代码平台，基于TailwindCss，通过拖拽可视化快速构建现代化响应式UI、动态自定义组件、多主题、多语言的网站应用。A...",
+      "desc": "AI 驱动 UI 生成和发布的低代码平台，基于TailwindCss，通过拖拽可视化快速构建现代化响应式UI、动态自定义组件、多主题、多语言的网站应用。AI-powered UI generation and publishing low code platform, built on TailwindCSS, enabling rapid drag-and-drop visual creation of modern responsive UIs, dynamic customizable components, multi-theme, and multi-language web applications.",
+      "license": "AGPL-3.0",
+      "lang": "TypeScript",
+      "stars": 586,
+      "repo": "biaogebusy/web-builder",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "angular",
+        "deepseek",
+        "drupal"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "openebfm",
+      "name": "OpenEBFM",
+      "org": "datamllab",
+      "cat": "finetune",
+      "tagline": "Open-source code for training and scaling up energy-based foundation models.",
+      "desc": "Open-source code for training and scaling up energy-based foundation models.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 585,
+      "repo": "datamllab/OpenEBFM",
+      "tags": [
+        "ai",
+        "climbmix",
+        "dclm",
+        "energy-based-generation",
+        "energy-based-language-models"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "bioreason",
+      "name": "BioReason",
+      "org": "bowang-lab",
+      "cat": "multimodal",
+      "tagline": "BioReason: Incentivizing Multimodal Biological Reasoning within a DNA-LLM Mod...",
+      "desc": "BioReason: Incentivizing Multimodal Biological Reasoning within a DNA-LLM Model  |  NeurIPS '25",
+      "license": "Apache-2.0",
+      "lang": "Jupyter Notebook",
+      "stars": 407,
+      "repo": "bowang-lab/BioReason",
+      "tags": [
+        "bioinformatics",
+        "computational-biology",
+        "dna",
+        "foundation-models",
+        "grpo"
+      ],
+      "status": "active",
+      "year": 2025
     }
   ]
 }
