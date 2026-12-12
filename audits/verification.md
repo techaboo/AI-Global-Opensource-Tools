@@ -1,7 +1,7 @@
 # Catalog verification
 
-Checked: 2026-12-11T11:42:29.234Z
-Entries: 1532 (added since base: 45)
+Checked: 2026-12-12T11:40:49.805Z
+Entries: 1576 (added since base: 45)
 Dead repositories: 5 · duplicates: 0 · archived but active: 0 · pending renames: 0 · unverified: 0
 
 ## Dead repositories
