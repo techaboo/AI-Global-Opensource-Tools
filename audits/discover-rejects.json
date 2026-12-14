@@ -190,6 +190,14 @@
     "rejectedAt": "2026-12-06",
     "retryAfter": "2026-12-20"
   },
+  "alexsergivan/kwant": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.59,
+    "stars": 716,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
+  },
   "alexturkey/voxcpm2-turkce-ses-tasarimi": {
     "kind": "duplicate",
     "reason": "duplicate of voxcpm",
@@ -520,10 +528,10 @@
   "blakeblackshear/frigate-hass-integration": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.39,
-    "stars": 1316,
-    "rejectedAt": "2026-11-30",
-    "retryAfter": "2026-12-14"
+    "score": 0.48,
+    "stars": 1335,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "blixvip/html-anime": {
     "kind": "category",
@@ -631,10 +639,10 @@
   "ceyyy427/finathink": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.3,
+    "score": 0.31,
     "stars": 248,
-    "rejectedAt": "2026-11-30",
-    "retryAfter": "2026-12-14"
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "chaitin/monkeyai": {
     "kind": "category",
@@ -698,6 +706,14 @@
     "stars": 2588,
     "rejectedAt": "2026-12-12",
     "retryAfter": "2026-12-26"
+  },
+  "clipy-recorder/video-to-markdown": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.39,
+    "stars": 301,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "codepawl/crucible": {
     "kind": "category",
@@ -766,10 +782,10 @@
   "cypress-io/cypress": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.56,
-    "stars": 51053,
-    "rejectedAt": "2026-11-30",
-    "retryAfter": "2026-12-14"
+    "score": 0.55,
+    "stars": 51062,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "czlonkowski/n8n-skills": {
     "kind": "duplicate",
@@ -954,6 +970,14 @@
     "stars": 68167,
     "rejectedAt": "2026-11-10",
     "retryAfter": "2026-11-24"
+  },
+  "edison-land/paragravity": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.57,
+    "stars": 423,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "el4cteo/blender-skills": {
     "kind": "category",
@@ -1196,10 +1220,10 @@
   "giancarloerra/socraticode": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.46,
-    "stars": 3390,
-    "rejectedAt": "2026-11-30",
-    "retryAfter": "2026-12-14"
+    "score": 0.47,
+    "stars": 3402,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "gitroomhq/postiz-app": {
     "kind": "category",
@@ -1289,6 +1313,14 @@
     "rejectedAt": "2026-12-11",
     "retryAfter": "2027-01-10"
   },
+  "guaardvark/guaardvark": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.31,
+    "stars": 411,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
+  },
   "gunthercox/chatterbot": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -1316,10 +1348,10 @@
   "hanaokayuzu/gemini-api": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.54,
-    "stars": 3871,
-    "rejectedAt": "2026-11-30",
-    "retryAfter": "2026-12-14"
+    "score": 0.41,
+    "stars": 3913,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "happier-dev/happier": {
     "kind": "category",
@@ -2011,9 +2043,9 @@
     "kind": "category",
     "reason": "category confidence below threshold",
     "score": 0.48,
-    "stars": 8255,
-    "rejectedAt": "2026-11-30",
-    "retryAfter": "2026-12-14"
+    "stars": 9104,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "mikutyan4/p-accept": {
     "kind": "category",
@@ -2050,10 +2082,10 @@
   "mirix-ai/mirix": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.51,
-    "stars": 3522,
-    "rejectedAt": "2026-11-30",
-    "retryAfter": "2026-12-14"
+    "score": 0.52,
+    "stars": 3532,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "mll-lab-nu/vagen": {
     "kind": "category",
@@ -2169,10 +2201,10 @@
   "n8n-io/nod": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.58,
-    "stars": 5427,
-    "rejectedAt": "2026-11-30",
-    "retryAfter": "2026-12-14"
+    "score": 0.57,
+    "stars": 7530,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "n8n-io/self-hosted-ai-starter-kit": {
     "kind": "category",
@@ -2548,6 +2580,14 @@
     "rejectedAt": "2026-12-11",
     "retryAfter": "2026-12-25"
   },
+  "pirateface/pirateface_cli": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.48,
+    "stars": 142,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
+  },
   "pixeltable/pixeltable": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -2675,6 +2715,14 @@
     "stars": 5980,
     "rejectedAt": "2026-12-11",
     "retryAfter": "2026-12-25"
+  },
+  "rasahq/rasa": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.44,
+    "stars": 21418,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "rasbt/reasoning-from-scratch": {
     "kind": "category",
@@ -3780,10 +3828,10 @@
   "x-plug/mobileagent": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.57,
-    "stars": 9412,
-    "rejectedAt": "2026-11-27",
-    "retryAfter": "2026-12-11"
+    "score": 0.48,
+    "stars": 9443,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "xiaomi-research/xiaomi-lens-0": {
     "kind": "category",
@@ -3821,9 +3869,9 @@
     "kind": "category",
     "reason": "category confidence below threshold",
     "score": 0.57,
-    "stars": 3279,
-    "rejectedAt": "2026-11-30",
-    "retryAfter": "2026-12-14"
+    "stars": 3298,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "xlite-dev/lite.ai.toolkit": {
     "kind": "category",
@@ -3944,6 +3992,14 @@
     "stars": 735,
     "rejectedAt": "2026-12-13",
     "retryAfter": "2026-12-27"
+  },
+  "zaxiu88888/issue-rag": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.55,
+    "stars": 508,
+    "rejectedAt": "2026-12-14",
+    "retryAfter": "2026-12-28"
   },
   "zenstory-ai/drama-skills": {
     "kind": "category",
