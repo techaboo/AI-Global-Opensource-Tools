@@ -1,32 +1,32 @@
 # TypeSafe catalog audit
 
-Last run: 2026-12-07T07:38:38.812Z
+Last run: 2026-12-14T07:47:38.141Z
 Reviewed this run: 50 / 50 requested (batch size 50)
-Catalog coverage: 330 / 1309 tools have been reviewed at least once
+Catalog coverage: 378 / 1618 tools have been reviewed at least once
 
 ## 8 tool(s) flagged this run
 
-### Swarm (`openai-swarm`)
-- tagline may not reflect the description (noul 0.37)
+### Datasets (`hf-datasets`)
+- category mismatch: catalog says `frameworks`, model suggests `data` (confidence 0.98)
 
-### PrivateGPT (`private-gpt`)
-- category mismatch: catalog says `assistants`, model suggests `rag` (confidence 0.97)
+### Triton Inference Server (`triton-inference-server`)
+- category mismatch: catalog says `mlops`, model suggests `inference` (confidence 0.97)
 
-### Graphiti (`graphiti`)
-- possible duplicate of **Zep** (`zep`) — noul 0.53
+### Prompt Flow (`promptflow`)
+- category mismatch: catalog says `eval`, model suggests `mlops` (confidence 0.96)
 
-### Unstructured (`unstructured`)
-- category mismatch: catalog says `rag`, model suggests `docs` (confidence 0.88)
+### SWE-bench (`swe-bench`)
+- tagline may not reflect the description (noul 0.38)
 
-### PaperQA (`paper-qa`)
-- tagline may not reflect the description (noul 0.42)
+### Helicone (`helicone`)
+- category mismatch: catalog says `eval`, model suggests `mlops` (confidence 0.78)
 
-### Kestra (`kestra`)
-- category mismatch: catalog says `workflow`, model suggests `mlops` (confidence 0.89)
+### Tianshou (`tianshou`)
+- category mismatch: catalog says `robotics`, model suggests `frameworks` (confidence 0.93)
 
-### WhisperX (`whisperx`)
-- tagline may not reflect the description (noul 0.44)
+### MCP Gateway (`mcp-gateway`)
+- category mismatch: catalog says `mcp`, model suggests `mlops` (confidence 0.70)
 
-### spaCy (`spacy`)
-- tagline may not reflect the description (noul 0.49)
+### VGGT (`vggt`)
+- tagline may not reflect the description (noul 0.36)
 

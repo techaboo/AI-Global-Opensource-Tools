@@ -1430,5 +1430,205 @@
   "paddlepaddle": {
     "reviewedAt": "2026-12-07T07:38:38.812Z",
     "flagged": false
+  },
+  "hf-datasets": {
+    "reviewedAt": "2026-12-14T07:47:33.006Z",
+    "flagged": true
+  },
+  "onnx": {
+    "reviewedAt": "2026-12-14T07:47:33.102Z",
+    "flagged": false
+  },
+  "pytorch-lightning": {
+    "reviewedAt": "2026-12-14T07:47:33.200Z",
+    "flagged": false
+  },
+  "kong": {
+    "reviewedAt": "2026-12-14T07:47:33.294Z",
+    "flagged": false
+  },
+  "wandb": {
+    "reviewedAt": "2026-12-14T07:47:33.395Z",
+    "flagged": false
+  },
+  "apisix": {
+    "reviewedAt": "2026-12-14T07:47:33.493Z",
+    "flagged": false
+  },
+  "triton-inference-server": {
+    "reviewedAt": "2026-12-14T07:47:33.589Z",
+    "flagged": true
+  },
+  "promptflow": {
+    "reviewedAt": "2026-12-14T07:47:33.685Z",
+    "flagged": true
+  },
+  "swe-bench": {
+    "reviewedAt": "2026-12-14T07:47:33.786Z",
+    "flagged": true
+  },
+  "helicone": {
+    "reviewedAt": "2026-12-14T07:47:33.883Z",
+    "flagged": true
+  },
+  "llama-stack": {
+    "reviewedAt": "2026-12-14T07:47:33.977Z",
+    "flagged": false
+  },
+  "cvat": {
+    "reviewedAt": "2026-12-14T07:47:34.080Z",
+    "flagged": false
+  },
+  "redpajama-data": {
+    "reviewedAt": "2026-12-14T07:47:34.176Z",
+    "flagged": false
+  },
+  "dinov2": {
+    "reviewedAt": "2026-12-14T07:47:34.270Z",
+    "flagged": false
+  },
+  "paddledetection": {
+    "reviewedAt": "2026-12-14T07:47:34.374Z",
+    "flagged": false
+  },
+  "easyocr": {
+    "reviewedAt": "2026-12-14T07:47:34.494Z",
+    "flagged": false
+  },
+  "ocrmypdf": {
+    "reviewedAt": "2026-12-14T07:47:34.599Z",
+    "flagged": false
+  },
+  "pdfplumber": {
+    "reviewedAt": "2026-12-14T07:47:34.702Z",
+    "flagged": false
+  },
+  "pymupdf": {
+    "reviewedAt": "2026-12-14T07:47:34.814Z",
+    "flagged": false
+  },
+  "genai-for-beginners": {
+    "reviewedAt": "2026-12-14T07:47:34.909Z",
+    "flagged": false
+  },
+  "openai-cookbook": {
+    "reviewedAt": "2026-12-14T07:47:35.004Z",
+    "flagged": false
+  },
+  "ai-for-beginners": {
+    "reviewedAt": "2026-12-14T07:47:35.100Z",
+    "flagged": false
+  },
+  "github-mcp": {
+    "reviewedAt": "2026-12-14T07:47:35.195Z",
+    "flagged": false
+  },
+  "mcp-python-sdk": {
+    "reviewedAt": "2026-12-14T07:47:35.314Z",
+    "flagged": false
+  },
+  "mcp-use": {
+    "reviewedAt": "2026-12-14T07:47:35.418Z",
+    "flagged": false
+  },
+  "genesis-sim": {
+    "reviewedAt": "2026-12-14T07:47:35.516Z",
+    "flagged": false
+  },
+  "mujoco": {
+    "reviewedAt": "2026-12-14T07:47:35.612Z",
+    "flagged": false
+  },
+  "openpi": {
+    "reviewedAt": "2026-12-14T07:47:35.707Z",
+    "flagged": false
+  },
+  "isaac-gr00t": {
+    "reviewedAt": "2026-12-14T07:47:35.810Z",
+    "flagged": false
+  },
+  "tianshou": {
+    "reviewedAt": "2026-12-14T07:47:35.916Z",
+    "flagged": true
+  },
+  "mcp-ts-sdk": {
+    "reviewedAt": "2026-12-14T07:47:36.029Z",
+    "flagged": false
+  },
+  "mcp-toolbox": {
+    "reviewedAt": "2026-12-14T07:47:36.139Z",
+    "flagged": false
+  },
+  "mcp-gateway": {
+    "reviewedAt": "2026-12-14T07:47:36.239Z",
+    "flagged": true
+  },
+  "microsoft-mcp": {
+    "reviewedAt": "2026-12-14T07:47:36.338Z",
+    "flagged": false
+  },
+  "skillspector": {
+    "reviewedAt": "2026-12-14T07:47:36.435Z",
+    "flagged": false
+  },
+  "gpt-researcher": {
+    "reviewedAt": "2026-12-14T07:47:36.539Z",
+    "flagged": false
+  },
+  "scira": {
+    "reviewedAt": "2026-12-14T07:47:36.632Z",
+    "flagged": false
+  },
+  "astrbot": {
+    "reviewedAt": "2026-12-14T07:47:36.736Z",
+    "flagged": false
+  },
+  "browsergym": {
+    "reviewedAt": "2026-12-14T07:47:36.832Z",
+    "flagged": false
+  },
+  "agent-e": {
+    "reviewedAt": "2026-12-14T07:47:37.098Z",
+    "flagged": false
+  },
+  "gsplat": {
+    "reviewedAt": "2026-12-14T07:47:37.201Z",
+    "flagged": false
+  },
+  "dust3r": {
+    "reviewedAt": "2026-12-14T07:47:37.314Z",
+    "flagged": false
+  },
+  "vggt": {
+    "reviewedAt": "2026-12-14T07:47:37.413Z",
+    "flagged": true
+  },
+  "data-juicer": {
+    "reviewedAt": "2026-12-14T07:47:37.506Z",
+    "flagged": false
+  },
+  "datatrove": {
+    "reviewedAt": "2026-12-14T07:47:37.653Z",
+    "flagged": false
+  },
+  "maniskill": {
+    "reviewedAt": "2026-12-14T07:47:37.747Z",
+    "flagged": false
+  },
+  "skyreels": {
+    "reviewedAt": "2026-12-14T07:47:37.841Z",
+    "flagged": false
+  },
+  "usearch": {
+    "reviewedAt": "2026-12-14T07:47:37.948Z",
+    "flagged": false
+  },
+  "paradedb": {
+    "reviewedAt": "2026-12-14T07:47:38.043Z",
+    "flagged": false
+  },
+  "claude-cookbooks": {
+    "reviewedAt": "2026-12-14T07:47:38.140Z",
+    "flagged": false
   }
 }
