@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-14",
+  "snapshotDate": "2026-12-15",
   "categories": [
     {
       "id": "models",
@@ -2329,24 +2329,6 @@
         "fast"
       ],
       "status": "active",
-      "year": 2024
-    },
-    {
-      "id": "mochi",
-      "name": "Mochi 1",
-      "org": "Genmo",
-      "cat": "video",
-      "tagline": "Smooth-motion open video model",
-      "desc": "10B AsymmDiT model with fluid motion and realistic physics; weights + training code open.",
-      "license": "Apache-2.0",
-      "lang": "Python",
-      "stars": 3768,
-      "repo": "genmoai/mochi",
-      "tags": [
-        "t2v",
-        "physics"
-      ],
-      "status": "archived",
       "year": 2024
     },
     {
@@ -25508,27 +25490,6 @@
       "year": 2020
     },
     {
-      "id": "blender-ai-mcp-addon",
-      "name": "blender-ai-mcp-addon",
-      "org": "okimesem1983",
-      "cat": "mcp",
-      "tagline": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agen...",
-      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "license": "MIT",
-      "lang": "Unknown",
-      "stars": 1308,
-      "repo": "okimesem1983/blender-ai-mcp-addon",
-      "tags": [
-        "ai-agents",
-        "ai-assistant",
-        "blender",
-        "blender-addon",
-        "blender-ai"
-      ],
-      "status": "archived",
-      "year": 2026
-    },
-    {
       "id": "sculptforge",
       "name": "SculptForge",
       "org": "islandmed",
@@ -33540,6 +33501,865 @@
         "android",
         "character-card",
         "claude"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "langui",
+      "name": "langui",
+      "org": "ahmadbilaldev",
+      "cat": "chatui",
+      "tagline": "UI for your AI. Open Source Tailwind components tailored for your GPT, genera...",
+      "desc": "UI for your AI. Open Source Tailwind components tailored for your GPT, generative AI, and LLM projects.",
+      "license": "MIT",
+      "lang": "HTML",
+      "stars": 3144,
+      "repo": "ahmadbilaldev/langui",
+      "tags": [
+        "chat-ui",
+        "chatgpt",
+        "chatgpt-ui",
+        "gpt",
+        "gpt-3"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "athena-public",
+      "name": "Athena-Public",
+      "org": "winstonkoh87",
+      "cat": "agents",
+      "tagline": "Turn stateless LLMs into a stateful, compounding AI agent. Local-first persis...",
+      "desc": "Turn stateless LLMs into a stateful, compounding AI agent. Local-first persistent memory, quantitative decision screens, and governance harness across Claude Code, Antigravity, Cursor, and VS Code. Own the state. Rent the intelligence.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 659,
+      "repo": "winstonkoh87/Athena-Public",
+      "tags": [
+        "antigravity",
+        "chatgpt",
+        "claude-code",
+        "context-engineering",
+        "decision-intelligence"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "searchcli",
+      "name": "SearchCLI",
+      "org": "volcengine",
+      "cat": "search",
+      "tagline": "Open CLI for integrating AI search, recommendation, and conversational retrie...",
+      "desc": "Open CLI for integrating AI search, recommendation, and conversational retrieval into agent systems and business systems",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 1202,
+      "repo": "volcengine/SearchCLI",
+      "tags": [
+        "agent-tools",
+        "ai-agents",
+        "ai-search",
+        "ai-search-engine",
+        "automation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ian-xiaohei-illustrations",
+      "name": "ian-xiaohei-illustrations",
+      "org": "helloianneo",
+      "cat": "image",
+      "tagline": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
+      "desc": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
+      "license": "MIT",
+      "lang": "Unknown",
+      "stars": 13555,
+      "repo": "helloianneo/ian-xiaohei-illustrations",
+      "tags": [
+        "ai-agent",
+        "chinese",
+        "codex-skill",
+        "handdrawn",
+        "illustration"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "grad",
+      "name": "grad",
+      "org": "Gradiated",
+      "cat": "finetune",
+      "tagline": "Open-source post-training stack for developers. Train, evaluate and ship task...",
+      "desc": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 823,
+      "repo": "Gradiated/grad",
+      "tags": [
+        "ai",
+        "fine-tuning",
+        "llm",
+        "lora",
+        "machine-learning"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "maadeltaforce",
+      "name": "MaaDeltaForce",
+      "org": "quensol",
+      "cat": "browseruse",
+      "tagline": "《三角洲行动》特勤处后台自动收菜与制造工具，基于 MaaFramework + PP-OCRv6 + WebView2 后台云游戏 + PySide6 F...",
+      "desc": "《三角洲行动》特勤处后台自动收菜与制造工具，基于 MaaFramework + PP-OCRv6 + WebView2 后台云游戏 + PySide6 Fluent GUI，支持实时最高时薪规划、满仓安全保护与免依赖便携运行",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 183,
+      "repo": "quensol/MaaDeltaForce",
+      "tags": [
+        "automation",
+        "delta-force",
+        "fluent-widgets",
+        "maaframework",
+        "ocr"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "loop-engineering",
+      "name": "loop-engineering",
+      "org": "cobusgreyling",
+      "cat": "agents",
+      "tagline": "Practical patterns, starters & CLI tools for loop engineering with AI coding ...",
+      "desc": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init, loop-cost.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 11924,
+      "repo": "cobusgreyling/loop-engineering",
+      "tags": [
+        "agentic-ai",
+        "ai-agents",
+        "ai-coding",
+        "anthropic",
+        "automation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "hyperqwen",
+      "name": "HyperQwen",
+      "org": "syv-ai",
+      "cat": "inference",
+      "tagline": "Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B on a s...",
+      "desc": "Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B on a single 24 GB card with vLLM: 127 tok/s single-user (381 when the answer quotes the prompt), ~1,035 tok/s at 64 concurrent, 150k-262k context. vLLM patches, requant pipeline, benchmarks.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 2889,
+      "repo": "syv-ai/HyperQwen",
+      "tags": [
+        "consumer-gpu",
+        "cuda",
+        "inference-optimization",
+        "kv-cache",
+        "llm-inference"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "paritok-4b-v1",
+      "name": "paritok-4b-v1",
+      "org": "Paritok-official",
+      "cat": "mlops",
+      "tagline": "Non-destructive compression gateway for AI coding agents. Cuts token bills 25...",
+      "desc": "Non-destructive compression gateway for AI coding agents. Cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits ~3× more turns in the same context window. Powered by our open-source code-native 4B model. Drop-in for Claude Code, Cursor, Codex, OpenHands, and any BASE_URL agent.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1418,
+      "repo": "Paritok-official/paritok-4b-v1",
+      "tags": [
+        "agentic-coding",
+        "ai",
+        "ai-agents",
+        "ai-coding",
+        "ai-infrastructure"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "voicebag",
+      "name": "VoiceBag",
+      "org": "Renakoni",
+      "cat": "audio",
+      "tagline": "VoiceBag— 最好用的 Android 离线多模型 TTS 与音色克隆（误），支持 GPU/NPU 加速 | Offline multi-model...",
+      "desc": "VoiceBag— 最好用的 Android 离线多模型 TTS 与音色克隆（误），支持 GPU/NPU 加速 | Offline multi-model TTS & voice cloning on Android with GPU/NPU acceleration.",
+      "license": "AGPL-3.0",
+      "lang": "Kotlin",
+      "stars": 1007,
+      "repo": "Renakoni/VoiceBag",
+      "tags": [
+        "android",
+        "android-app",
+        "android-tts",
+        "edge-ai",
+        "gpt-sovits"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "personal-external-brain",
+      "name": "Personal_External_Brain",
+      "org": "chenkanglin198904",
+      "cat": "rag",
+      "tagline": "Not another ChatGPT wrapper. This is a local-first tool that turns your notes...",
+      "desc": "Not another ChatGPT wrapper. This is a local-first tool that turns your notes, web pages, PDFs and audio/video into a personal knowledge graph — running entirely on your own machine.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 201,
+      "repo": "chenkanglin198904/Personal_External_Brain",
+      "tags": [
+        "graph-database",
+        "knowledge-graph",
+        "knowledge-graphs",
+        "knowledge-management",
+        "local-first"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "label-fast",
+      "name": "Label-fast",
+      "org": "HuangZC0419",
+      "cat": "data",
+      "tagline": "数据标注与分类工具 Label-Fast：离线多模态标注平台，PDF 混合标注可导出原版式标注 PDF（逐行高亮 + 图/表/公式框），覆盖文本 NER/...",
+      "desc": "数据标注与分类工具 Label-Fast：离线多模态标注平台，PDF 混合标注可导出原版式标注 PDF（逐行高亮 + 图/表/公式框），覆盖文本 NER/RE、图像框选、VQA、国标分类与 RoBERTa-CRF 训练。Offline multimodal annotation toolkit with annotated-PDF export.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 673,
+      "repo": "HuangZC0419/Label-fast",
+      "tags": [
+        "annotation",
+        "annotation-tool",
+        "chinese-nlp",
+        "data-labeling",
+        "document-annotation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "mmdetection-to-tensorrt",
+      "name": "mmdetection-to-tensorrt",
+      "org": "grimoire",
+      "cat": "inference",
+      "tagline": "convert mmdetection model to tensorrt, support fp16, int8, batch input, dynam...",
+      "desc": "convert mmdetection model to tensorrt, support fp16, int8, batch input, dynamic shape etc.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 594,
+      "repo": "grimoire/mmdetection-to-tensorrt",
+      "tags": [
+        "cascade-rcnn",
+        "faster-rcnn",
+        "inference",
+        "mmdetection",
+        "object-detection"
+      ],
+      "status": "active",
+      "year": 2020
+    },
+    {
+      "id": "mirrord",
+      "name": "mirrord",
+      "org": "metalbear-co",
+      "cat": "mlops",
+      "tagline": "Run any process, on your machine or in an AI agent's environment, as if it we...",
+      "desc": "Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic.",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 5457,
+      "repo": "metalbear-co/mirrord",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "api",
+        "backend"
+      ],
+      "status": "active",
+      "year": 2022
+    },
+    {
+      "id": "notelyvoice",
+      "name": "NotelyVoice",
+      "org": "Notely-Voice",
+      "cat": "audio",
+      "tagline": "Live Translator and private AI note taker for iPhone and Android. Speak once....",
+      "desc": "Live Translator and private AI note taker for iPhone and Android. Speak once. Everyone understands.",
+      "license": "GPL-3.0",
+      "lang": "C++",
+      "stars": 844,
+      "repo": "Notely-Voice/NotelyVoice",
+      "tags": [
+        "accessibility",
+        "ai-note-taker",
+        "android",
+        "interpreter",
+        "ios"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "agentenv-framework",
+      "name": "agentenv-framework",
+      "org": "scaleapi",
+      "cat": "robotics",
+      "tagline": "Creating realistic RL environments requires collaboration between researchers...",
+      "desc": "Creating realistic RL environments requires collaboration between researchers, engineers, and domain experts across many dimensions: artifacts, environments tools, dynamism of the environment, reproducibility, and more. There is no open source framework for building these environments effectively. Until now.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 476,
+      "repo": "scaleapi/agentenv-framework",
+      "tags": [
+        "a2a",
+        "agent-evaluation",
+        "agentic-ai",
+        "ai-agents",
+        "llm-agents"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "roller",
+      "name": "Roller",
+      "org": "Valen-Team",
+      "cat": "data",
+      "tagline": "Turn agent runs into training data. Roller rolls out Claude Code, Codex, Open...",
+      "desc": "Turn agent runs into training data. Roller rolls out Claude Code, Codex, OpenClaw and four other Harnesses in disposable Docker containers, grades benchmark tasks in place, and exports SFT-ready trajectories that keep reasoning, images and compacted-context segments.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 303,
+      "repo": "Valen-Team/Roller",
+      "tags": [
+        "agent-evaluation",
+        "agent-harness",
+        "agent-trajectories",
+        "agents",
+        "coding-agents"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "rgthree-comfy",
+      "name": "rgthree-comfy",
+      "org": "rgthree",
+      "cat": "workflow",
+      "tagline": "Making ComfyUI more comfortable!",
+      "desc": "Making ComfyUI more comfortable!",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 3759,
+      "repo": "rgthree/rgthree-comfy",
+      "tags": [
+        "aiart",
+        "comfyui",
+        "stable-diffusion"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "splat-repair",
+      "name": "splat-repair",
+      "org": "NicolasDrum",
+      "cat": "threed",
+      "tagline": "Editor for Gaussian splats with a repair brush: paint over what should go and...",
+      "desc": "Editor for Gaussian splats with a repair brush: paint over what should go and the surface is rebuilt.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 171,
+      "repo": "NicolasDrum/splat-repair",
+      "tags": [
+        "3d-scanning",
+        "3dgs",
+        "electron",
+        "gaussian-splatting",
+        "inpainting"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "aniflow",
+      "name": "Aniflow",
+      "org": "aashish254",
+      "cat": "video",
+      "tagline": "🎬 Autonomous AI Studio for Manhwa & Webtoon Recaps — Vision Pipeline (YOLOv8...",
+      "desc": "🎬 Autonomous AI Studio for Manhwa & Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS & Video Synthesis",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 173,
+      "repo": "aashish254/Aniflow",
+      "tags": [
+        "ai-video-generator",
+        "automation",
+        "computer-vision",
+        "edge-tts",
+        "manga-ocr"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "explainer-video",
+      "name": "explainer-video",
+      "org": "doorlessai",
+      "cat": "video",
+      "tagline": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox...",
+      "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "license": "MIT",
+      "lang": "HTML",
+      "stars": 1297,
+      "repo": "doorlessai/explainer-video",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "drama-skills",
+      "name": "drama-skills",
+      "org": "zenstory-ai",
+      "cat": "prompts",
+      "tagline": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ ...",
+      "desc": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 5821,
+      "repo": "zenstory-ai/drama-skills",
+      "tags": [
+        "agent-skills",
+        "ai-short-drama",
+        "ai-video",
+        "aigc",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "rax",
+      "name": "rax",
+      "org": "robot-agent-exploration",
+      "cat": "robotics",
+      "tagline": "RAX: open-source harness where coding agents act as robot-use agents (RUA) an...",
+      "desc": "RAX: open-source harness where coding agents act as robot-use agents (RUA) and self-improve through online exploration.",
+      "license": "Apache-2.0",
+      "lang": "Unknown",
+      "stars": 452,
+      "repo": "robot-agent-exploration/rax",
+      "tags": [
+        "agentic-robotics",
+        "coding-agent",
+        "coding-agents",
+        "embodied-agent",
+        "embodied-ai"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ian-handdrawn-ppt",
+      "name": "ian-handdrawn-ppt",
+      "org": "helloianneo",
+      "cat": "image",
+      "tagline": "中文手绘技术 PPT 整页图像生成 Skill | 21:9 封面 + 16:9 正文配图 | PNG 输出",
+      "desc": "中文手绘技术 PPT 整页图像生成 Skill | 21:9 封面 + 16:9 正文配图 | PNG 输出",
+      "license": "MIT",
+      "lang": "Unknown",
+      "stars": 1552,
+      "repo": "helloianneo/ian-handdrawn-ppt",
+      "tags": [
+        "ai-agent",
+        "chinese",
+        "codex-skill",
+        "handdrawn",
+        "image-generation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "active-vision-transformers",
+      "name": "active-vision-transformers",
+      "org": "nmjfry",
+      "cat": "vision",
+      "tagline": "Active Vision Transformers 👁️ foveated ViTs with persistent memory. Up to 10...",
+      "desc": "Active Vision Transformers 👁️ foveated ViTs with persistent memory. Up to 10x fewer FLOPs, runs DINOv3-B at up to 90fps on iPhone 13. Pretrained models & code for training your own active ViTs.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 158,
+      "repo": "nmjfry/active-vision-transformers",
+      "tags": [
+        "active-vision",
+        "computer-vision",
+        "dinov3",
+        "edge-ai",
+        "foveation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "dictator-win",
+      "name": "dictator-win",
+      "org": "sarvarbekabdupattoyev",
+      "cat": "browseruse",
+      "tagline": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run ...",
+      "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 829,
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "tags": [
+        "agent-memory",
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "dictation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "openlore",
+      "name": "OpenLore",
+      "org": "aakarim",
+      "cat": "rag",
+      "tagline": "A minimal, extensible, agent-native knowledge repository that keeps shared co...",
+      "desc": "A minimal, extensible, agent-native knowledge repository that keeps shared context current and inspectable",
+      "license": "Apache-2.0",
+      "lang": "Go",
+      "stars": 2025,
+      "repo": "aakarim/OpenLore",
+      "tags": [
+        "agent",
+        "agent-memory",
+        "agents",
+        "knowledge",
+        "knowledge-base"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "flexray",
+      "name": "FleXray",
+      "org": "VictorButoi",
+      "cat": "vision",
+      "tagline": "FleXray: Universal Clinical X-ray Segmentation",
+      "desc": "FleXray: Universal Clinical X-ray Segmentation",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 124,
+      "repo": "VictorButoi/FleXray",
+      "tags": [
+        "ai",
+        "computer-vision",
+        "machine-learning",
+        "medical-imaging",
+        "segmentation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "flow-mcp",
+      "name": "flow-mcp",
+      "org": "GTAI-1",
+      "cat": "mcp",
+      "tagline": "Drive Google Flow from Claude, Codex or a local control panel, on Mac or Wind...",
+      "desc": "Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension.",
+      "license": "ISC",
+      "lang": "TypeScript",
+      "stars": 1403,
+      "repo": "GTAI-1/flow-mcp",
+      "tags": [
+        "ai-video",
+        "claude",
+        "codex",
+        "google-flow",
+        "mcp"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "humanbound",
+      "name": "humanbound",
+      "org": "humanbound",
+      "cat": "eval",
+      "tagline": "Open-source adversarial testing engine, SDK, and CLI for AI agents. Runs loca...",
+      "desc": "Open-source adversarial testing engine, SDK, and CLI for AI agents. Runs locally or against the Humanbound Platform.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 303,
+      "repo": "humanbound/humanbound",
+      "tags": [
+        "adversarial-testing",
+        "agentic-ai",
+        "ai-agents",
+        "ai-red-teaming",
+        "ai-safety"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "codenomad",
+      "name": "CodeNomad",
+      "org": "NeuralNomadsAI",
+      "cat": "coding",
+      "tagline": "CodeNomad: The command center that puts AI coding on steroids.",
+      "desc": "CodeNomad: The command center that puts AI coding on steroids.",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 2683,
+      "repo": "NeuralNomadsAI/CodeNomad",
+      "tags": [
+        "agentic-coding",
+        "ai",
+        "ai-coding",
+        "coding-agent",
+        "desktop-app"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "jailbreak-archives",
+      "name": "jailbreak-archives",
+      "org": "e2sy",
+      "cat": "prompts",
+      "tagline": "A structured, versioned archive of adversarial prompt engineering techniques ...",
+      "desc": "A structured, versioned archive of adversarial prompt engineering techniques against Large Language Models — for AI safety research, red-teaming, and defensive hardening.",
+      "license": "MIT",
+      "lang": "Roff",
+      "stars": 182,
+      "repo": "e2sy/jailbreak-archives",
+      "tags": [
+        "adversarial-prompts",
+        "ai-red-team",
+        "ai-safety",
+        "chatbot",
+        "chatgpt"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "lxask",
+      "name": "lxask",
+      "org": "arxhr007",
+      "cat": "coding",
+      "tagline": "Offline Linux command assistant: a 1.5B model on your machine (About 1 GB dis...",
+      "desc": "Offline Linux command assistant: a 1.5B model on your machine (About 1 GB disk, 1 GB RAM, no GPU, ~2 s per answer) that checks every command against the man pages and tldr. No cloud, no API key. Rust + llama.cpp. Optional offline cybersecurity version with a curated 177-tool catalogue: recon, web, AD, wireless, forensics, reversing",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 318,
+      "repo": "arxhr007/lxask",
+      "tags": [
+        "ai",
+        "cli",
+        "cybersecurity",
+        "kali-linux",
+        "linux"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "xiryn",
+      "name": "xiryn",
+      "org": "SouravBeraAkaSpeed",
+      "cat": "assistants",
+      "tagline": "Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Do...",
+      "desc": "Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Dots do, on your own computer: each agent gets its own Linux desktop in Docker, any model with your keys, an encrypted vault, and control from Telegram.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 450,
+      "repo": "SouravBeraAkaSpeed/xiryn",
+      "tags": [
+        "ai-agents",
+        "ai-sdk",
+        "anthropic",
+        "byok",
+        "computer-use"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "magpie-armor",
+      "name": "magpie-armor",
+      "org": "hg552",
+      "cat": "guardrails",
+      "tagline": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin...",
+      "desc": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 141,
+      "repo": "hg552/magpie-armor",
+      "tags": [
+        "ai-red-teaming",
+        "alignment-bypass",
+        "byok",
+        "guardrail-bypass",
+        "jailbreak"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "rustxng",
+      "name": "RustXNG",
+      "org": "RustXNG",
+      "cat": "search",
+      "tagline": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. ...",
+      "desc": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.",
+      "license": "AGPL-3.0",
+      "lang": "Rust",
+      "stars": 995,
+      "repo": "RustXNG/RustXNG",
+      "tags": [
+        "agpl",
+        "ai-agents",
+        "grounding",
+        "llm",
+        "mcp"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "edenlive",
+      "name": "EdenLive",
+      "org": "VAST-AI-Research",
+      "cat": "threed",
+      "tagline": "Real-time generative rendering for interactive worlds, from any visual refere...",
+      "desc": "Real-time generative rendering for interactive worlds, from any visual reference.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 508,
+      "repo": "VAST-AI-Research/EdenLive",
+      "tags": [
+        "game",
+        "game-engine",
+        "generative-rendering",
+        "interactive-worlds",
+        "real-time"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "amuse",
+      "name": "amuse",
+      "org": "replit",
+      "cat": "assistants",
+      "tagline": "Self-hosted personal AI agent: research, a live browser, reminders and small ...",
+      "desc": "Self-hosted personal AI agent: research, a live browser, reminders and small apps, with approvals before actions. Runs on your own computer with an OpenAI key.",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 209,
+      "repo": "replit/amuse",
+      "tags": [
+        "ai-agent",
+        "browser-automation",
+        "openai",
+        "personal-assistant",
+        "postgresql"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "open-artifacts",
+      "name": "open-artifacts",
+      "org": "openartifactsai",
+      "cat": "workflow",
+      "tagline": "Open, agent- and model-agnostic artifacts, all saved locally as plain files —...",
+      "desc": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 1612,
+      "repo": "openartifactsai/open-artifacts",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "artifacts",
+        "claude-artifacts",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "turbo-browser-mcp",
+      "name": "turbo-browser-mcp",
+      "org": "Tthanh2k6",
+      "cat": "mcp",
+      "tagline": "Playwright MCP server built to cut agent turns and tokens: one-call form fill...",
+      "desc": "Playwright MCP server built to cut agent turns and tokens: one-call form filling, delta snapshots, batched steps, and a submit guard on by default",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 162,
+      "repo": "Tthanh2k6/turbo-browser-mcp",
+      "tags": [
+        "ai-agents",
+        "browser-automation",
+        "cdp",
+        "claude-code",
+        "mcp"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "vidroutebench",
+      "name": "VidRouteBench",
+      "org": "dayuwang401",
+      "cat": "eval",
+      "tagline": "VidRouteBench: a benchmark for budgeted text-to-video routing across 16 model...",
+      "desc": "VidRouteBench: a benchmark for budgeted text-to-video routing across 16 model×config arms (121× cost span), plus OPMU cold-start routing. No GPU needed. arXiv:2611.28099",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 299,
+      "repo": "dayuwang401/VidRouteBench",
+      "tags": [
+        "benchmark",
+        "cold-start",
+        "cost-efficiency",
+        "diffusion-models",
+        "machine-learning"
       ],
       "status": "active",
       "year": 2026
