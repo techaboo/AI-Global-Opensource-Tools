@@ -169,10 +169,10 @@
   "aientech/dossier": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.38,
-    "stars": 5609,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.35,
+    "stars": 5998,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "aisingapore/tagui": {
     "kind": "category",
@@ -197,6 +197,14 @@
     "stars": 1162,
     "rejectedAt": "2026-12-06",
     "retryAfter": "2026-12-20"
+  },
+  "alessiodm/drl-zh": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.38,
+    "stars": 2294,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "alexsergivan/kwant": {
     "kind": "category",
@@ -293,6 +301,14 @@
     "stars": 7306,
     "rejectedAt": "2026-12-13",
     "retryAfter": "2026-12-27"
+  },
+  "anionex/agent-vision-toolkit": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.37,
+    "stars": 1269,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "anionex/dsh-vision-toolkit": {
     "kind": "category",
@@ -599,10 +615,10 @@
   "cameraui/camera.ui": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.53,
-    "stars": 1158,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.49,
+    "stars": 1186,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "caprichooms/capricore": {
     "kind": "category",
@@ -683,6 +699,14 @@
     "stars": 90213,
     "rejectedAt": "2026-11-25",
     "retryAfter": "2026-12-25"
+  },
+  "chisiki1/muse-agent-operations-kit": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.52,
+    "stars": 422,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "christopherkarani/swarm": {
     "kind": "name",
@@ -790,10 +814,10 @@
   "crosspaste/crosspaste-desktop": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.41,
-    "stars": 2759,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.43,
+    "stars": 2788,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "cypress-io/cypress": {
     "kind": "category",
@@ -846,10 +870,10 @@
   "datalevin/datalevin": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.43,
-    "stars": 1500,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.36,
+    "stars": 1504,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "datamllab/looptitan": {
     "kind": "category",
@@ -931,6 +955,14 @@
     "rejectedAt": "2026-12-11",
     "retryAfter": "2026-12-25"
   },
+  "devvmhq/devvm": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.59,
+    "stars": 917,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
+  },
   "dicseek/gemlatch": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -958,10 +990,10 @@
   "dmmaze/ballonstranslator": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.53,
-    "stars": 5338,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.45,
+    "stars": 5383,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "domush/antigravity-plugin-context-mode": {
     "kind": "category",
@@ -986,6 +1018,14 @@
     "stars": 322,
     "rejectedAt": "2026-12-15",
     "retryAfter": "2026-12-29"
+  },
+  "dyoshikawa/rulesync": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.49,
+    "stars": 1735,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "ebony-vinyl/dsh-our-free-model": {
     "kind": "category",
@@ -1027,6 +1067,14 @@
     "rejectedAt": "2026-11-15",
     "retryAfter": "2026-11-29"
   },
+  "erkamyaman/sleepytoken": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.58,
+    "stars": 2075,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
+  },
   "erupts/erupt": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -1062,10 +1110,10 @@
   "exa-labs/exa-mcp-server": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.54,
-    "stars": 5293,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.5,
+    "stars": 5343,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "expectedparrot/edsl": {
     "kind": "category",
@@ -1115,6 +1163,14 @@
     "rejectedAt": "2026-12-07",
     "retryAfter": "2026-12-21"
   },
+  "fast-editor/lynkr": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.59,
+    "stars": 648,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
+  },
   "feder-cr/jobs_applier_ai_agent": {
     "kind": "duplicate",
     "reason": "duplicate of jobs-applier-ai-agent-aihawk",
@@ -1134,10 +1190,10 @@
   "feifeibear/long-context-attention": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.46,
-    "stars": 698,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.49,
+    "stars": 701,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "feimacode/open-design-agent-kit": {
     "kind": "category",
@@ -1268,10 +1324,10 @@
   "goodnight000/api-anything": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.36,
-    "stars": 4204,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.4,
+    "stars": 4502,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "google-deepmind/acme": {
     "kind": "category",
@@ -1699,10 +1755,10 @@
   "kerlenton/bootgpt": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.59,
-    "stars": 110,
-    "rejectedAt": "2026-12-01",
-    "retryAfter": "2026-12-15"
+    "score": 0.57,
+    "stars": 112,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "keys-wasserman/imagination-studio-by-keys-wasserman": {
     "kind": "category",
@@ -2023,6 +2079,14 @@
     "rejectedAt": "2026-12-16",
     "retryAfter": "2026-12-30"
   },
+  "mezbaul-h/june": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.56,
+    "stars": 788,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
+  },
   "mgonzs13/yolo_ros": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -2106,10 +2170,10 @@
   "milind-soni/openmausbot": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.46,
-    "stars": 30201,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.48,
+    "stars": 32641,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "minglink/dsh-workflows": {
     "kind": "category",
@@ -2319,12 +2383,11 @@
     "retryAfter": "2026-12-27"
   },
   "netflix/maestro": {
-    "kind": "category",
-    "reason": "category confidence below threshold",
-    "score": 0.57,
-    "stars": 3859,
-    "rejectedAt": "2026-11-29",
-    "retryAfter": "2026-12-13"
+    "kind": "name",
+    "reason": "shares a name with an existing entry",
+    "stars": 3870,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2027-01-16"
   },
   "nexu-io/html-video": {
     "kind": "duplicate",
@@ -2369,10 +2432,10 @@
   "notinferred/keypaste": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.41,
-    "stars": 1053,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.42,
+    "stars": 1944,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "nvidia-ai-blueprints/video-search-and-summarization": {
     "kind": "category",
@@ -2572,6 +2635,14 @@
     "stars": 344,
     "rejectedAt": "2026-12-13",
     "retryAfter": "2026-12-27"
+  },
+  "orionsheep/wordlink": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.24,
+    "stars": 495,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "othmanadi/planning-with-files": {
     "kind": "category",
@@ -3015,10 +3086,10 @@
   "shiwenwen/hope-agent": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.58,
-    "stars": 1949,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.54,
+    "stars": 1897,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "sickn33/agentic-awesome-skills": {
     "kind": "category",
@@ -3099,6 +3170,14 @@
     "stars": 233,
     "rejectedAt": "2026-12-11",
     "retryAfter": "2026-12-25"
+  },
+  "sonlovinbot-team/muse-animated-short-film": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.56,
+    "stars": 342,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "spinabot/brigade": {
     "kind": "category",
@@ -3287,10 +3366,10 @@
   "techjarves/portable-local-studio": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.57,
-    "stars": 2146,
-    "rejectedAt": "2026-12-01",
-    "retryAfter": "2026-12-15"
+    "score": 0.37,
+    "stars": 2220,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "tejas-ta/predikit": {
     "kind": "category",
@@ -3581,10 +3660,10 @@
   "umutxyp/seo-promt-master": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.56,
-    "stars": 605,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.51,
+    "stars": 609,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "unrealcv/unrealcv": {
     "kind": "category",
@@ -3625,6 +3704,14 @@
     "stars": 503,
     "rejectedAt": "2026-12-11",
     "retryAfter": "2026-12-25"
+  },
+  "valen-team/open-skydive": {
+    "kind": "duplicate",
+    "reason": "duplicate of open-skydive",
+    "score": 0.54,
+    "stars": 240,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2027-01-16"
   },
   "valentinfrlch/ha-llmvision": {
     "kind": "category",
@@ -4076,10 +4163,10 @@
   "ysr666/dsh-vision-router": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.36,
-    "stars": 1316,
-    "rejectedAt": "2026-12-03",
-    "retryAfter": "2026-12-17"
+    "score": 0.27,
+    "stars": 1322,
+    "rejectedAt": "2026-12-17",
+    "retryAfter": "2026-12-31"
   },
   "yucezerey/turkish-anti-ai-skill": {
     "kind": "category",
