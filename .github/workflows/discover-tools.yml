@@ -28,7 +28,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  # open-bot-pr.sh starts CI and the Pages deploy when running on the built-in token.
+  # open-bot-pr.sh starts CI on the built-in token, and the Pages deploy after every merge.
   actions: write
 
 concurrency:
