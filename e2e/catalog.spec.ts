@@ -86,3 +86,36 @@ test('mounts the grid one page at a time and loads more on demand', async ({ pag
   await page.getByRole('button', { name: /Show more/ }).scrollIntoViewIfNeeded();
   await expect.poll(() => cards.count()).toBeGreaterThan(before);
 });
+
+// Tablet and narrow widths: the desktop and phone projects alone missed a header
+// that overflowed at 820px and a view switcher that overflowed at 320px (400% zoom).
+for (const width of [320, 768, 820, 1024]) {
+  test(`has no horizontal page overflow at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/');
+    await expect(page.getByRole('searchbox', { name: 'Search tools' })).toBeVisible();
+    await page.waitForTimeout(500);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    expect(overflow, 'horizontal page overflow').toBeLessThanOrEqual(0);
+    await expect(page.getByRole('button', { name: 'Toggle theme' })).toBeInViewport({ ratio: 1 });
+  });
+}
+
+test('returns focus to the opening control when the detail panel closes', async ({ page }) => {
+  await page.getByRole('searchbox', { name: 'Search tools' }).fill('Ollama');
+  const opener = page.getByRole('button', { name: 'Open details for Ollama', exact: true });
+  await opener.focus();
+  await page.keyboard.press('Enter');
+  await expect(page.getByRole('dialog')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+  await expect(opener).toBeFocused();
+});
+
+test('header controls meet the 24px minimum target size', async ({ page }) => {
+  for (const name of ['Dismiss', 'Toggle theme', 'GitHub token settings']) {
+    const box = await page.getByRole('button', { name, exact: true }).boundingBox();
+    expect(box, name).not.toBeNull();
+    expect(Math.min(box!.width, box!.height), name).toBeGreaterThanOrEqual(24);
+  }
+});

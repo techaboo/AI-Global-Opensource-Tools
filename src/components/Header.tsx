@@ -92,7 +92,7 @@ export function Header({ dark, onToggleDark, search, onSearch, syncing, progress
         </div>
 
         <div className="flex shrink-0 items-center gap-0.5 sm:gap-2">
-          <div className="hidden md:flex flex-col items-end mr-1">
+          <div className="hidden lg:flex flex-col items-end mr-1">
             {syncing ? (
               <div className="w-40">
                 <div className="text-[10px] text-muted-foreground mb-1 flex items-center gap-1">
@@ -127,7 +127,7 @@ export function Header({ dark, onToggleDark, search, onSearch, syncing, progress
               <div className="absolute right-0 top-11 w-80 rounded-xl border border-border bg-popover p-4 shadow-xl z-50">
                 <div className="flex items-center justify-between mb-2">
                   <div className="text-sm font-semibold">GitHub API token</div>
-                  <button onClick={() => setTokenOpen(false)} className="text-muted-foreground hover:text-foreground" aria-label="Close">
+                  <button onClick={() => setTokenOpen(false)} className="inline-flex h-6 w-6 items-center justify-center rounded-full text-muted-foreground hover:text-foreground" aria-label="Close">
                     <X className="h-4 w-4" />
                   </button>
                 </div>
@@ -218,7 +218,7 @@ export function Header({ dark, onToggleDark, search, onSearch, syncing, progress
           >
             Add token
           </button>
-          <button onClick={dismissBanner} aria-label="Dismiss" className="shrink-0 text-muted-foreground hover:text-foreground">
+          <button onClick={dismissBanner} aria-label="Dismiss" className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-muted-foreground hover:text-foreground">
             <X className="h-3.5 w-3.5" />
           </button>
         </div>
