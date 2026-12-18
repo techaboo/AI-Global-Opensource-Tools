@@ -26494,27 +26494,6 @@
       "year": 2025
     },
     {
-      "id": "katib",
-      "name": "katib",
-      "org": "kubeflow",
-      "cat": "mlops",
-      "tagline": "WARNING: Katib project is DEPRECATED, users should migrate to OptimizationJob...",
-      "desc": "WARNING: Katib project is DEPRECATED, users should migrate to OptimizationJob and Kubeflow Trainer",
-      "license": "Apache-2.0",
-      "lang": "Python",
-      "stars": 1706,
-      "repo": "kubeflow/katib",
-      "tags": [
-        "ai",
-        "automl",
-        "huggingface",
-        "hyperparameter-tuning",
-        "jax"
-      ],
-      "status": "active",
-      "year": 2018
-    },
-    {
       "id": "heard",
       "name": "heard",
       "org": "heardlabs",
@@ -33001,27 +32980,6 @@
       ],
       "status": "active",
       "year": 2026
-    },
-    {
-      "id": "json2yolo",
-      "name": "JSON2YOLO",
-      "org": "ultralytics",
-      "cat": "data",
-      "tagline": "Legacy JSON-to-YOLO dataset converter for COCO, LabelMe, Labelbox, VoTT, INFO...",
-      "desc": "Legacy JSON-to-YOLO dataset converter for COCO, LabelMe, Labelbox, VoTT, INFOLKS, and ATH annotations. Superseded by convert_coco() in the Ultralytics package.",
-      "license": "AGPL-3.0",
-      "lang": "Python",
-      "stars": 1249,
-      "repo": "ultralytics/JSON2YOLO",
-      "tags": [
-        "annotation-conversion",
-        "coco",
-        "dataset-conversion",
-        "json",
-        "labelbox"
-      ],
-      "status": "active",
-      "year": 2019
     },
     {
       "id": "ai-filmmaking-camera-control-seedance-2-5",

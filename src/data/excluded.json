@@ -3,6 +3,8 @@
   "repos": {
     "snailclimb/javaguide": "interview guide, not AI software",
     "shanraisshan/claude-code-best-practice": "practice notes, not a tool",
-    "coreyhaines31/marketingskills": "marketing prompt pack, poor fit"
+    "coreyhaines31/marketingskills": "marketing prompt pack, poor fit",
+    "kubeflow/katib": "deprecated upstream (README: migrate to OptimizationJob and Kubeflow Trainer); removed by owner 2026-12-18",
+    "ultralytics/json2yolo": "superseded upstream by convert_coco() in the Ultralytics package; removed by owner 2026-12-18"
   }
 }
