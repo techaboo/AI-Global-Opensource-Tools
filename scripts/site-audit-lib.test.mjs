@@ -18,6 +18,12 @@ describe('pickSample', () => {
   it('moves the sample from week to week', () => {
     expect(pickSample(ids, 100, 1)).not.toEqual(pickSample(ids, 100, 0));
   });
+  it('covers every id over enough weeks, even with fewer than 2 ids per slot', () => {
+    const few = Array.from({ length: 10 }, (_, i) => `id${i}`);
+    const seen = new Set([0, 1].flatMap(week => pickSample(few, 6, week)));
+    expect(seen.size).toBe(10);
+    for (const week of [0, 1, 2]) expect(new Set(pickSample(few, 6, week)).size).toBe(6);
+  });
   it('returns everything for a short list', () => {
     expect(pickSample(['b', 'a'], 5, 3)).toEqual(['a', 'b']);
   });
@@ -41,15 +47,19 @@ describe('checkStarDrift', () => {
 });
 
 describe('checkLiveSite', () => {
+  const main = { hash: 'abc', toolCount: 5 };
   it('passes when the deploy matches main and stats are fresh', () => {
-    expect(checkLiveSite({ toolCount: 5, statsGeneratedAt: daysAgo(0.05) }, 5, NOW)).toEqual([]);
+    expect(checkLiveSite({ catalogHash: 'abc', toolCount: 5, statsGeneratedAt: daysAgo(0.05) }, main, NOW)).toEqual([]);
   });
   it('flags a stale deploy and stale stats', () => {
-    const titles = checkLiveSite({ toolCount: 4, statsGeneratedAt: daysAgo(1) }, 5, NOW).map(f => f.title);
-    expect(titles).toEqual(['Live site shows 4 tools, main has 5', 'Live star stats are more than 6 hours old']);
+    const titles = checkLiveSite({ catalogHash: 'old', toolCount: 4, statsGeneratedAt: daysAgo(1) }, main, NOW).map(f => f.title);
+    expect(titles).toEqual(['Live site is not serving the catalog on main (live: 4 tools, main: 5)', 'Live star stats are more than 6 hours old']);
+  });
+  it('flags a deploy with the same number of tools but a different catalog', () => {
+    expect(checkLiveSite({ catalogHash: 'old', toolCount: 5, statsGeneratedAt: daysAgo(0.05) }, main, NOW)).toHaveLength(1);
   });
   it('flags an unreadable site', () => {
-    expect(checkLiveSite(null, 5, NOW)[0].priority).toBe('High');
+    expect(checkLiveSite(null, main, NOW)[0].priority).toBe('High');
   });
 });
 
@@ -83,6 +93,10 @@ describe('checkDependabot', () => {
       ['Low', '#22 deps: bump @eslint/js from 9.39.5 to 10.0.1 (90 days)'],
     ]);
   });
+  it('reports a grouped PR with no version range separately, not as a major', () => {
+    const [finding] = checkDependabot([pr(5, 'deps: bump the npm-dependencies group with 3 updates', 10)], NOW);
+    expect([finding.priority, finding.title]).toEqual(['Medium', '1 grouped Dependabot PR(s) open over 7 days']);
+  });
   it('counts a 0.x minor bump as major', () => {
     expect(checkDependabot([pr(1, 'deps: bump x from 0.3.1 to 0.4.0', 10)], NOW)[0].priority).toBe('Low');
   });
@@ -94,6 +108,9 @@ describe('checkAdvisories', () => {
       .toEqual([['Medium', '2 advisory(ies) in dev dependencies']]);
     expect(checkAdvisories({ high: 1 }, { high: 1 })[0].priority).toBe('Critical');
     expect(checkAdvisories({}, {})).toEqual([]);
+  });
+  it('reports an audit that returned nothing instead of passing', () => {
+    expect(checkAdvisories(undefined, { low: 0 })[0].title).toBe('npm audit did not return results');
   });
 });
 
@@ -125,5 +142,11 @@ describe('renderReport', () => {
     expect(md.indexOf('High · Autonomy: H')).toBeLessThan(md.indexOf('Low · Deprecation: L'));
     expect(md).toContain('#95 (daily-pipeline)');
     expect(md).toContain('https://github.com/o/r/blob/main/docs/AUDIT.md');
+  });
+  it('lists alerts it could not close, and links nothing without a repo URL', () => {
+    const md = renderReport({ date: 'd', findings: [], failedCloses: [{ number: 9, error: 'GitHub issues/9 returned 403' }] });
+    expect(md).toContain('- #9: GitHub issues/9 returned 403');
+    expect(md).toContain('are in docs/AUDIT.md.');
+    expect(md).not.toContain('](/blob');
   });
 });

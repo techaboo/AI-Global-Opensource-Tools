@@ -18,9 +18,10 @@ things the same way. The baseline audit (2026-12-18) set this list.
 
 | Area | Check | Priority if it fails |
 | --- | --- | --- |
-| AI ratings | 100 tools, a different spread each week: stored stars against live GitHub; flags a gap over both 2% and 50 stars | High |
+| AI ratings | 100 tools, starting 100 further on each week so the whole catalog rotates through: stored stars against live GitHub; flags a gap over both 2% and 50 stars | High |
 | AI ratings | Live `meta.json` stats are under 6 hours old | High |
-| Autonomy | Live `meta.json` tool count equals the catalog on `main` | High |
+| Autonomy | Live `meta.json` catalog hash equals the catalog on `main` | High |
+| Autonomy | Grouped Dependabot PRs open over 7 days | Medium |
 | Autonomy | Patch or minor Dependabot PRs open over 7 days | High |
 | Autonomy | Alert issues whose workflow has since succeeded 3 times; the scheduled run closes them with a comment | (closed, listed) |
 | Security | `npm audit`: production advisories High (Critical for high/critical), dev-only Medium | High / Medium |
@@ -28,7 +29,8 @@ things the same way. The baseline audit (2026-12-18) set this list.
 | Deprecation | Active entries whose own description says deprecated, superseded or unmaintained; reported, never removed | Low |
 
 A lookup that fails is not evidence about a project; if no star counts could be
-checked, the report says so instead of passing.
+checked, or `npm audit` returned nothing, the report says so instead of passing.
+An alert issue that cannot be closed is listed, and the rest of the audit still runs.
 
 Run it by hand:
 
