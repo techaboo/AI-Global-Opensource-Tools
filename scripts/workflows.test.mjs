@@ -151,11 +151,13 @@ describe('open-bot-pr.sh', () => {
     expect(calls).not.toContain('deploy-pages.yml');
   });
 
-  it('relies on the PAT triggering CI and the deploy', () => {
+  it('relies on the PAT push to trigger CI, but still starts the deploy after the merge', () => {
+    // An auto-merge armed earlier by the built-in token merges as github-actions and triggers no push deploy (2026-12-09, PR #121).
     const { status, output, calls } = runBotPr({ BOT_TOKEN_KIND: 'pat' });
     expect(status, output).toBe(0);
     expect(calls).toContain('gh pr create --base main --head bot/test');
-    expect(calls).not.toContain('gh workflow run');
+    expect(calls).not.toContain('gh workflow run ci.yml');
+    expect(calls).toContain('gh workflow run deploy-pages.yml --ref main');
   });
 });
 
