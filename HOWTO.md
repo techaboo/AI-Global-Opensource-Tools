@@ -158,6 +158,7 @@ run. It requires the `TYPESAFE_API_KEY` repo secret and skips cleanly without it
 
 - **Automated baseline:** hourly, plus manual workflow runs when needed. The catalog pipeline runs daily.
 - **Automated health check:** weekly validation and live link check (`catalog-health.yml`).
+- **Weekly site audit:** star drift, live deploy, stale alerts, stuck Dependabot PRs, advisories and retired entries (`site-audit.yml`), plus a monthly manual checklist. See [docs/AUDIT.md](docs/AUDIT.md).
 - **Catalog review:** pull requests and correction reports are reviewed as maintainer capacity permits; there is no guaranteed response time.
 - **Editorial audit target:** maintainers should sample stale descriptions, links, licenses, statuses, and “Hot” labels at least quarterly. This is a governance target, not an automated guarantee.
 - **Urgent trust issues:** security reports follow [SECURITY.md](SECURITY.md); privacy concerns should be clearly labeled and may be reported privately when they expose sensitive information.

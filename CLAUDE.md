@@ -63,5 +63,6 @@ After merging, confirm the Pages deploy succeeded and
 | `scripts/prune-*.mjs` | stale removal |
 | `scripts/discover-*.mjs` | discovery |
 | `scripts/verify-*.mjs` | live verification gate |
+| `scripts/site-audit*.mjs` | weekly repeatable audit ([docs/AUDIT.md](docs/AUDIT.md)) |
 | `scripts/open-bot-pr.sh`, `alert-issue.sh` | publish and alert |
 | `src/data/excluded.json` | repos a human rejected permanently |

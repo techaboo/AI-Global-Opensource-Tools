@@ -26,6 +26,14 @@ describe('GitHub workflow files', () => {
     }
   });
 
+  it('runs the weekly site audit with read-only repository access', () => {
+    const wf = parseDocument(readFileSync(join(dir, 'site-audit.yml'), 'utf8')).toJS();
+    expect(wf.on.schedule[0].cron).toBe('0 8 * * 1');
+    expect(wf.permissions).toEqual({ contents: 'read', issues: 'write', actions: 'read', 'pull-requests': 'read' });
+    const run = wf.jobs.audit.steps.find(s => s.name === 'Run the audit');
+    expect(run.run).toBe('node scripts/site-audit.mjs --close-stale-alerts');
+  });
+
   it('pins every action to a commit SHA', () => {
     for (const file of readdirSync(dir)) {
       for (const [, ref] of readFileSync(join(dir, file), 'utf8').matchAll(/uses:\s*(\S+)/g)) expect(ref, file).toMatch(/@[0-9a-f]{40}$/);

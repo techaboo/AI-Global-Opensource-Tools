@@ -43,3 +43,4 @@ audits/state.json
 audits/latest-report.md
 audits/verification.md
 src/data/*.tmp-*
+site-audit.md
