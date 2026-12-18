@@ -1,0 +1,53 @@
+name: Weekly site audit
+
+# The repeatable audit from docs/AUDIT.md: star drift, live deploy, stale alerts,
+# stuck Dependabot PRs, npm advisories and retired catalog entries. Results go
+# to one standing issue, updated each week. Browser and accessibility checks run
+# on every PR in CI; the monthly manual checks are listed in docs/AUDIT.md.
+on:
+  schedule:
+    - cron: '0 8 * * 1' # Monday 08:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  actions: read
+  pull-requests: read
+
+concurrency:
+  group: site-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Load live stats snapshot from live-data branch
+        run: node scripts/live-data.mjs pull
+      - name: Run the audit
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SITE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+        run: node scripts/site-audit.mjs --close-stale-alerts
+      - name: Post the report to the standing audit issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number="$(gh issue list --state open --limit 100 --json number,body \
+            --jq '[.[] | select(.body | contains("<!-- site-audit -->"))][0].number // empty')"
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file site-audit.md
+            gh issue comment "$number" --body "Updated for $(date -u +%F). $(grep -m1 -o '\*\*Total\*\* | \*\*[0-9]*\*\*' site-audit.md | tr -d '*|' | xargs) finding(s)."
+          else
+            gh issue create --title "Weekly site audit" --body-file site-audit.md
+          fi
