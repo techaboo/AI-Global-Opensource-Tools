@@ -58,13 +58,13 @@ export function Header({ dark, onToggleDark, search, onSearch, syncing, progress
     <header className="sticky top-0 z-40 border-b border-border bg-background/80 backdrop-blur-xl">
       <a href="#tool-results" className="skip-link">Skip to tool results</a>
       <div className="flex items-center gap-2 sm:gap-3 px-3 sm:px-4 lg:px-6 h-16">
-        <div className="flex items-center gap-2.5 shrink-0">
+        <div className="flex min-w-0 items-center gap-2.5">
           <div className="hidden min-[360px]:flex h-9 w-9 rounded-xl bg-gradient-to-br from-violet-500 via-fuchsia-500 to-cyan-400 items-center justify-center shrink-0 shadow-lg shadow-fuchsia-500/20">
             <Radar className="h-5 w-5 text-white" />
           </div>
-          <div className="leading-tight hidden sm:block">
-            <div className="font-bold text-[15px] tracking-tight">Open Source AI Atlas</div>
-            <div className="text-[11px] text-muted-foreground">The living map of open AI — {TOOLS.length} tools, {CATEGORIES.length} categories</div>
+          <div className="leading-tight hidden sm:block min-w-0">
+            <div className="font-bold text-[15px] tracking-tight truncate">Open Source AI Atlas</div>
+            <div className="hidden lg:block text-[11px] text-muted-foreground truncate">The living map of open AI — {TOOLS.length} tools, {CATEGORIES.length} categories</div>
           </div>
         </div>
 
