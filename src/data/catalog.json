@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-17",
+  "snapshotDate": "2026-12-18",
   "categories": [
     {
       "id": "models",
@@ -27203,27 +27203,6 @@
       "year": 2026
     },
     {
-      "id": "synthetic-test-documents-api-javascript",
-      "name": "synthetic-test-documents-api-javascript",
-      "org": "veristack-ai",
-      "cat": "data",
-      "tagline": "Synthetic test document API examples for Node.js: generate fictional, waterma...",
-      "desc": "Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.",
-      "license": "MIT",
-      "lang": "JavaScript",
-      "stars": 241,
-      "repo": "veristack-ai/synthetic-test-documents-api-javascript",
-      "tags": [
-        "api-client",
-        "id-card-generator",
-        "identity-verification",
-        "javascript",
-        "kyc-testing"
-      ],
-      "status": "archived",
-      "year": 2026
-    },
-    {
       "id": "claude-remotion-skill",
       "name": "claude-remotion-skill",
       "org": "haidrrrry",
@@ -27410,27 +27389,6 @@
         "icloud-sync"
       ],
       "status": "active",
-      "year": 2026
-    },
-    {
-      "id": "synthetic-test-documents-api-python",
-      "name": "synthetic-test-documents-api-python",
-      "org": "veristack-ai",
-      "cat": "data",
-      "tagline": "Synthetic test document API examples for Python: generate fictional, watermar...",
-      "desc": "Synthetic test document API examples for Python: generate fictional, watermarked test IDs for KYC QA.",
-      "license": "MIT",
-      "lang": "JavaScript",
-      "stars": 241,
-      "repo": "veristack-ai/synthetic-test-documents-api-python",
-      "tags": [
-        "api-client",
-        "id-card-generator",
-        "identity-verification",
-        "kyc-testing",
-        "passport-generator"
-      ],
-      "status": "archived",
       "year": 2026
     },
     {
@@ -35574,6 +35532,634 @@
         "edtech",
         "education",
         "electron"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "dive",
+      "name": "Dive",
+      "org": "OpenAgentPlatform",
+      "cat": "mcp",
+      "tagline": "Dive is an open-source MCP Host Desktop Application that seamlessly integrate...",
+      "desc": "Dive is an open-source MCP Host Desktop Application that seamlessly integrates with any LLMs supporting function calling capabilities. ✨",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 1825,
+      "repo": "OpenAgentPlatform/Dive",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "llm-interface",
+        "llm-ui",
+        "mcp-client"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "examples",
+      "name": "examples",
+      "org": "pinecone-io",
+      "cat": "vectordb",
+      "tagline": "Jupyter Notebooks to help you get hands-on with Pinecone vector databases",
+      "desc": "Jupyter Notebooks to help you get hands-on with Pinecone vector databases",
+      "license": "MIT",
+      "lang": "Jupyter Notebook",
+      "stars": 3046,
+      "repo": "pinecone-io/examples",
+      "tags": [
+        "ai",
+        "jupyter-notebook",
+        "llm",
+        "pinecone",
+        "python"
+      ],
+      "status": "active",
+      "year": 2021
+    },
+    {
+      "id": "three-ws",
+      "name": "three.ws",
+      "org": "nirholas",
+      "cat": "threed",
+      "tagline": "Give your AI agent a 3D body: text or photo to rigged GLB avatars and 3D mode...",
+      "desc": "Give your AI agent a 3D body: text or photo to rigged GLB avatars and 3D models through a free MCP server and Claude Code plugin, a one-tag Three.js embed, an LLM brain and a Solana wallet.",
+      "license": "Apache-2.0",
+      "lang": "JavaScript",
+      "stars": 309,
+      "repo": "nirholas/three.ws",
+      "tags": [
+        "3d",
+        "3d-generation",
+        "3d-models",
+        "ai-agents",
+        "ai-avatar"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "tucano",
+      "name": "tucano",
+      "org": "eduwxyz",
+      "cat": "agents",
+      "tagline": "Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in ch...",
+      "desc": "Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on the Claude Code, Codex, OpenCode or Pi you already have. Anything that touches the real world waits for your yes.",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 555,
+      "repo": "eduwxyz/tucano",
+      "tags": [
+        "agent-team",
+        "agentic-ai",
+        "ai-agents",
+        "ai-assistant",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "roboverse",
+      "name": "RoboVerse",
+      "org": "RoboVerseOrg",
+      "cat": "robotics",
+      "tagline": "RoboVerse: Towards a Unified Platform, Dataset and Benchmark for Scalable and...",
+      "desc": "RoboVerse: Towards a Unified Platform, Dataset and Benchmark for Scalable and Generalizable Robot Learning",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1892,
+      "repo": "RoboVerseOrg/RoboVerse",
+      "tags": [
+        "imitation-learning",
+        "reinforcement-learning",
+        "robotics",
+        "simulation"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "tokedex",
+      "name": "Tokedex",
+      "org": "ArtificialAnalysis",
+      "cat": "mlops",
+      "tagline": "Open-source LLM gateway and router. Use any model in Claude Code, Codex or yo...",
+      "desc": "Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent, routed on Artificial Analysis benchmarks. Self-hosted, with observability, budgets and failover.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 284,
+      "repo": "ArtificialAnalysis/Tokedex",
+      "tags": [
+        "ai",
+        "ai-gateway",
+        "anthropic",
+        "claude-code",
+        "codex"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "qwen-audio-agent",
+      "name": "qwen-audio-agent",
+      "org": "QwenAudio",
+      "cat": "agents",
+      "tagline": "A realtime voice runtime that keeps Agents talking, working, and present.  Re...",
+      "desc": "A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents",
+      "license": "Apache-2.0",
+      "lang": "JavaScript",
+      "stars": 3403,
+      "repo": "QwenAudio/qwen-audio-agent",
+      "tags": [
+        "acp",
+        "agent",
+        "agentic-ai",
+        "ai-coding",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "opensky",
+      "name": "opensky",
+      "org": "saadkamal",
+      "cat": "browseruse",
+      "tagline": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Lin...",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 5278,
+      "repo": "saadkamal/opensky",
+      "tags": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "1catrt",
+      "name": "1CatRT",
+      "org": "1CatAI",
+      "cat": "inference",
+      "tagline": "Pure-Rust 2024 + AOT CUDA 12.8 (SM70) LLM inference engine for NVIDIA Tesla V...",
+      "desc": "Pure-Rust 2024 + AOT CUDA 12.8 (SM70) LLM inference engine for NVIDIA Tesla V100. Make Volta Fast Again.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 1717,
+      "repo": "1CatAI/1CatRT",
+      "tags": [
+        "cuda",
+        "llm-inference",
+        "rust",
+        "sm70",
+        "speculative-decoding"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "betterwispr",
+      "name": "betterwispr",
+      "org": "opennookorg",
+      "cat": "audio",
+      "tagline": "Free, open-source, local-first dictation app for macOS. Hold a shortcut, spea...",
+      "desc": "Free, open-source, local-first dictation app for macOS. Hold a shortcut, speak, and text is typed into any app. On-device speech-to-text with Whisper, Parakeet and Apple speech. Private, offline, open-source Wispr Flow alternative.",
+      "license": "Apache-2.0",
+      "lang": "Swift",
+      "stars": 571,
+      "repo": "opennookorg/betterwispr",
+      "tags": [
+        "apple-silicon",
+        "dictation",
+        "local-first",
+        "macos",
+        "meeting-notes"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ippon",
+      "name": "ippon",
+      "org": "sqwishai",
+      "cat": "inference",
+      "tagline": "Run decision models on your Mac, down to 15 ms for 100 tokens of text, 39 ms ...",
+      "desc": "Run decision models on your Mac, down to 15 ms for 100 tokens of text, 39 ms for 10 s of audio, 249 ms for a 1 MP image and under 1 s for a 4 s 720p video, on an M5 Pro. No PyTorch or cloud API.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 152,
+      "repo": "sqwishai/ippon",
+      "tags": [
+        "ai-agents",
+        "apple-silicon",
+        "claude-code",
+        "decision-models",
+        "gguf"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "typegpu-kit",
+      "name": "typegpu-kit",
+      "org": "software-mansion",
+      "cat": "threed",
+      "tagline": "GPU modules on TypeGPU for lit 3D scenes, Gaussian splats, post-processing, p...",
+      "desc": "GPU modules on TypeGPU for lit 3D scenes, Gaussian splats, post-processing, particles, text, glTF models and simulations, on the web and React Native",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 129,
+      "repo": "software-mansion/typegpu-kit",
+      "tags": [
+        "gaussian-splatting",
+        "gpu",
+        "graphics",
+        "react-native",
+        "shaders"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "orbit",
+      "name": "orbit",
+      "org": "Yasine8710",
+      "cat": "coding",
+      "tagline": "Orbit: an AI helper at your cursor for Windows, built in Rust. Source and ins...",
+      "desc": "Orbit: an AI helper at your cursor for Windows, built in Rust. Source and installers.",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 249,
+      "repo": "Yasine8710/orbit",
+      "tags": [
+        "ai",
+        "desktop-app",
+        "gemini",
+        "linux",
+        "llm"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "browser-control",
+      "name": "browser-control",
+      "org": "keon",
+      "cat": "browseruse",
+      "tagline": "A tiny, fast Rust CLI that drives a real browser over the Chrome DevTools Pro...",
+      "desc": "A tiny, fast Rust CLI that drives a real browser over the Chrome DevTools Protocol — built for coding agents.",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 3164,
+      "repo": "keon/browser-control",
+      "tags": [
+        "agent",
+        "browser-automation",
+        "llm",
+        "rust"
+      ],
+      "status": "active",
+      "year": 2016
+    },
+    {
+      "id": "givemotion",
+      "name": "givemotion",
+      "org": "givemotion",
+      "cat": "video",
+      "tagline": "givemotion is a free, open-source (MIT) video engine that lets AI agents like...",
+      "desc": "givemotion is a free, open-source (MIT) video engine that lets AI agents like Claude Code, Codex and Cursor make motion graphics and render them to MP4.",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 575,
+      "repo": "givemotion/givemotion",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "animation",
+        "claude-code",
+        "codex"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "mlrun",
+      "name": "mlrun",
+      "org": "mlrun",
+      "cat": "mlops",
+      "tagline": "MLRun is an open source MLOps platform for quickly building and managing cont...",
+      "desc": "MLRun is an open source MLOps platform for quickly building and managing continuous ML applications across their lifecycle. MLRun integrates into your development and CI/CD environment and automates the delivery of production data, ML pipelines, and online applications.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1711,
+      "repo": "mlrun/mlrun",
+      "tags": [
+        "data-engineering",
+        "data-science",
+        "experiment-tracking",
+        "kubernetes",
+        "machine-learning"
+      ],
+      "status": "active",
+      "year": 2019
+    },
+    {
+      "id": "voxmel",
+      "name": "VoxMel",
+      "org": "VoxDance-Lab",
+      "cat": "audio",
+      "tagline": "VoxMel: Wavelet-Factorized Autoregressive Mel-Spectrogram Modeling for Zero-S...",
+      "desc": "VoxMel: Wavelet-Factorized Autoregressive Mel-Spectrogram Modeling for Zero-Shot Speech Synthesis",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 538,
+      "repo": "VoxDance-Lab/VoxMel",
+      "tags": [
+        "audio",
+        "speech",
+        "speech-synthesis",
+        "text-to-speech",
+        "tts"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "agentleak",
+      "name": "agentleak",
+      "org": "yagobski",
+      "cat": "guardrails",
+      "tagline": "Open-source privacy testing for LLM agents and multi-agent systems. Python SD...",
+      "desc": "Open-source privacy testing for LLM agents and multi-agent systems. Python SDK, CLI and MCP tools to detect data leaks across tool calls, memory, inter-agent messages and logs, with redacted reports and CI gates.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 337,
+      "repo": "yagobski/agentleak",
+      "tags": [
+        "agent-security",
+        "ai-agents",
+        "ai-security",
+        "ci-cd",
+        "cli"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "flux-action",
+      "name": "flux-action",
+      "org": "black-forest-labs",
+      "cat": "robotics",
+      "tagline": "FLUX 3 Action: open weights 7B world action model from Black Forest Labs. Tra...",
+      "desc": "FLUX 3 Action: open weights 7B world action model from Black Forest Labs. Train, fine-tune and run action prediction for robots (DROID, SO-101), simulators and games.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 260,
+      "repo": "black-forest-labs/flux-action",
+      "tags": [
+        "black-forest-labs",
+        "droid",
+        "flux",
+        "imitation-learning",
+        "lerobot"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "take-one",
+      "name": "take-one",
+      "org": "talsiach",
+      "cat": "video",
+      "tagline": "Claude Code skill that makes launch videos, ads and music videos from one lin...",
+      "desc": "Claude Code skill that makes launch videos, ads and music videos from one line: idea, script, visuals, voice, music, edit and review, then a review room where your notes make the next take",
+      "license": "MIT",
+      "lang": "HTML",
+      "stars": 559,
+      "repo": "talsiach/take-one",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-skill",
+        "ai-video",
+        "claude"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "zerostack",
+      "name": "zerostack",
+      "org": "gi-dellav",
+      "cat": "coding",
+      "tagline": "Lightweight coding agent written in Rust, optimized for memory footprint and ...",
+      "desc": "Lightweight coding agent written in Rust, optimized for memory footprint and performance",
+      "license": "GPL-3.0",
+      "lang": "Rust",
+      "stars": 1794,
+      "repo": "gi-dellav/zerostack",
+      "tags": [
+        "agent",
+        "agentic-ai",
+        "agentic-coding",
+        "agents",
+        "ai"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "memorix",
+      "name": "memorix",
+      "org": "AVIDS2",
+      "cat": "rag",
+      "tagline": "Open-source cross-agent memory layer for coding agents via MCP. Compatible wi...",
+      "desc": "Open-source cross-agent memory layer for coding agents via MCP. Compatible with Claude Code, Codex, Cursor, Windsurf, Gemini CLI, Antigravity, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Copilot, Kiro, OpenCode, and Trae.",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 997,
+      "repo": "AVIDS2/memorix",
+      "tags": [
+        "agent-memory",
+        "ai-coding",
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "helix-foundry",
+      "name": "helix-foundry",
+      "org": "HelixDB",
+      "cat": "rag",
+      "tagline": "Connect your company's data, let an agent draft an ontology over it, and load...",
+      "desc": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+      "license": "Apache-2.0",
+      "lang": "Go",
+      "stars": 2711,
+      "repo": "HelixDB/helix-foundry",
+      "tags": [
+        "ai-agents",
+        "data-integration",
+        "golang",
+        "graph-database",
+        "helixdb"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "lucian-uxui-prompt",
+      "name": "lucian-uxui-prompt",
+      "org": "Seokwoooo",
+      "cat": "prompts",
+      "tagline": "480 interactive UI elements you can try live, then copy as an AI prompt or wo...",
+      "desc": "480 interactive UI elements you can try live, then copy as an AI prompt or working code: 80 essentials, 200 website sections and animations, 200 interface parts. Light/dark, MIT.",
+      "license": "MIT",
+      "lang": "HTML",
+      "stars": 560,
+      "repo": "Seokwoooo/lucian-uxui-prompt",
+      "tags": [
+        "ai-coding",
+        "design-system",
+        "html-css-js",
+        "prompt",
+        "ui-components"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "director",
+      "name": "Director",
+      "org": "video-db",
+      "cat": "agents",
+      "tagline": "AI video agents framework for next-gen video interactions and workflows.",
+      "desc": "AI video agents framework for next-gen video interactions and workflows.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 1609,
+      "repo": "video-db/Director",
+      "tags": [
+        "agent",
+        "agent-framework",
+        "ai-agents",
+        "framework",
+        "llm"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "xllm",
+      "name": "xllm",
+      "org": "xLLM-AI",
+      "cat": "inference",
+      "tagline": "A high-performance inference engine for LLM, VLM and DiT models, optimized fo...",
+      "desc": "A high-performance inference engine for LLM, VLM and DiT models, optimized for diverse AI accelerators. It is hosted in OpenAtom Foundation.",
+      "license": "Apache-2.0",
+      "lang": "C++",
+      "stars": 1644,
+      "repo": "xLLM-AI/xllm",
+      "tags": [
+        "deepseek",
+        "glm",
+        "inference",
+        "inference-engine",
+        "large-language-models"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "nanoskydive",
+      "name": "NanoSkydive",
+      "org": "TianyuCodings",
+      "cat": "browseruse",
+      "tagline": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one t...",
+      "desc": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 147,
+      "repo": "TianyuCodings/NanoSkydive",
+      "tags": [
+        "ai-agents",
+        "computer-use",
+        "llm",
+        "macos",
+        "mujoco"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "kitops",
+      "name": "kitops",
+      "org": "kitops-ml",
+      "cat": "mlops",
+      "tagline": "An open source DevOps tool from the CNCF for packaging and versioning AI/ML m...",
+      "desc": "An open source DevOps tool from the CNCF for packaging and versioning AI/ML models, datasets, code, and configuration into an OCI Artifact.",
+      "license": "Apache-2.0",
+      "lang": "Go",
+      "stars": 1501,
+      "repo": "kitops-ml/kitops",
+      "tags": [
+        "ai",
+        "code",
+        "datasets",
+        "devops",
+        "devops-tools"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "zonos3-mini",
+      "name": "ZONOS3-Mini",
+      "org": "Zyphra",
+      "cat": "audio",
+      "tagline": "compact zero-shot voice-cloning TTS with state-of-the-art performance, leadin...",
+      "desc": "compact zero-shot voice-cloning TTS with state-of-the-art performance, leading voice control, real-time on-device.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 464,
+      "repo": "Zyphra/ZONOS3-Mini",
+      "tags": [
+        "ggml",
+        "local-ai",
+        "mlx",
+        "on-device",
+        "on-device-ai"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "insync",
+      "name": "InSync",
+      "org": "InSync-robotics",
+      "cat": "robotics",
+      "tagline": "⚡ Code release for \"InSync: Aligning System 1 and System 2 in Agentic Robotic...",
+      "desc": "⚡ Code release for \"InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning\"",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 130,
+      "repo": "InSync-robotics/InSync",
+      "tags": [
+        "agentic-robotics",
+        "computer-vision",
+        "reinforcement-learning",
+        "vision-language-action",
+        "vision-language-model"
       ],
       "status": "active",
       "year": 2026
