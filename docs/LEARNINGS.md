@@ -4,6 +4,12 @@ Verified problems found in this repository and the guard that now exists. Add an
 entry when a defect reaches `main` or a session is misled. Newest first. Record
 only what was observed; mark anything else as unconfirmed.
 
+## 2026-12-18: baseline audit
+
+| Observed | Cause | Guard |
+| --- | --- | --- |
+| Dependabot PR #116 (minimatch patch) waited 11 days with CI green | Dependabot omits `update-type` for indirect dependencies, and the script treated that as needing review | `dependabot-automerge.sh` derives the type from "bump X from A to B" for a single bump; tests in `workflows.test.mjs` |
+
 ## 2026-12-03: CI audit and Dependabot auto-merge
 
 | Observed | Cause | Guard |

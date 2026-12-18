@@ -191,7 +191,18 @@ exit 0
 
 const meta = (...types) => `deps: bump x\n\n---\nupdated-dependencies:\n${types.map(t => `- dependency-name: x\n  update-type: version-update:semver-${t}`).join('\n')}\n...\n`;
 
+// Dependabot omits update-type for indirect dependencies (seen on PR #116).
+const indirect = (from, to) => `deps: bump minimatch from ${from} to ${to}\n\nBumps minimatch.\n\n---\nupdated-dependencies:\n- dependency-name: minimatch\n  dependency-version: ${to}\n  dependency-type: indirect\n...\n`;
+
 describe('dependabot-automerge.sh', () => {
+  for (const [from, to] of [['11.0.9', '11.0.10'], ['6.3.1', '6.4.0']]) {
+    it(`merges an indirect bump from ${from} to ${to} that carries no update type`, () => {
+      const { status, output, calls } = runAutomerge({ message: indirect(from, to) });
+      expect(status, output).toBe(0);
+      expect(calls).toContain('gh[pat-token] pr merge 7');
+    });
+  }
+
   it('merges a patch or minor bump with the PAT, pinned to the commit CI passed on', () => {
     const { status, output, calls } = runAutomerge({ message: meta('minor', 'patch') });
     expect(status, output).toBe(0);
@@ -217,6 +228,9 @@ describe('dependabot-automerge.sh', () => {
     ['a major bump', meta('major')],
     ['a group with one major bump', meta('minor', 'major')],
     ['a commit without update types', 'deps: bump a group\n'],
+    ['an indirect major bump', indirect('2.4.1', '3.0.0')],
+    ['an indirect 0.x minor bump', indirect('0.3.2', '0.4.0')],
+    ['a non-numeric version', indirect('1.0.0-beta.1', '1.0.0')],
   ]) {
     it(`leaves ${name} for review`, () => {
       const { status, output, calls } = runAutomerge({ message });
