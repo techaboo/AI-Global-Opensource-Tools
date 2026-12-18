@@ -48,7 +48,7 @@ export function FilterBar(p: Props) {
               p.view === key ? 'bg-background shadow-sm text-foreground' : 'text-muted-foreground hover:text-foreground'
             )}
           >
-            <Icon className="h-3.5 w-3.5" />{label}
+            <Icon className="h-3.5 w-3.5" /><span className="hidden min-[400px]:inline">{label}</span>
           </button>
         ))}
       </div>

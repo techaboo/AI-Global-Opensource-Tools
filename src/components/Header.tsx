@@ -58,13 +58,13 @@ export function Header({ dark, onToggleDark, search, onSearch, syncing, progress
     <header className="sticky top-0 z-40 border-b border-border bg-background/80 backdrop-blur-xl">
       <a href="#tool-results" className="skip-link">Skip to tool results</a>
       <div className="flex items-center gap-2 sm:gap-3 px-3 sm:px-4 lg:px-6 h-16">
-        <div className="flex items-center gap-2.5 shrink-0">
+        <div className="flex min-w-0 items-center gap-2.5">
           <div className="hidden min-[360px]:flex h-9 w-9 rounded-xl bg-gradient-to-br from-violet-500 via-fuchsia-500 to-cyan-400 items-center justify-center shrink-0 shadow-lg shadow-fuchsia-500/20">
             <Radar className="h-5 w-5 text-white" />
           </div>
-          <div className="leading-tight hidden sm:block">
-            <div className="font-bold text-[15px] tracking-tight">Open Source AI Atlas</div>
-            <div className="text-[11px] text-muted-foreground">The living map of open AI — {TOOLS.length} tools, {CATEGORIES.length} categories</div>
+          <div className="leading-tight hidden sm:block min-w-0">
+            <div className="font-bold text-[15px] tracking-tight truncate">Open Source AI Atlas</div>
+            <div className="hidden lg:block text-[11px] text-muted-foreground truncate">The living map of open AI — {TOOLS.length} tools, {CATEGORIES.length} categories</div>
           </div>
         </div>
 
@@ -92,7 +92,7 @@ export function Header({ dark, onToggleDark, search, onSearch, syncing, progress
         </div>
 
         <div className="flex shrink-0 items-center gap-0.5 sm:gap-2">
-          <div className="hidden md:flex flex-col items-end mr-1">
+          <div className="hidden md:flex flex-col items-end mr-1 max-w-[11rem]">
             {syncing ? (
               <div className="w-40">
                 <div className="text-[10px] text-muted-foreground mb-1 flex items-center gap-1">
@@ -101,7 +101,7 @@ export function Header({ dark, onToggleDark, search, onSearch, syncing, progress
                 <Progress value={(progress.done / Math.max(progress.total, 1)) * 100} className="h-1.5" />
               </div>
             ) : (
-              <span className="text-[10px] text-muted-foreground whitespace-nowrap">
+              <span className="text-[10px] leading-tight text-right text-muted-foreground">
                 {rateLimited
                   ? hasToken
                     ? 'Rate limited — token quota exhausted'
@@ -127,7 +127,7 @@ export function Header({ dark, onToggleDark, search, onSearch, syncing, progress
               <div className="absolute right-0 top-11 w-80 rounded-xl border border-border bg-popover p-4 shadow-xl z-50">
                 <div className="flex items-center justify-between mb-2">
                   <div className="text-sm font-semibold">GitHub API token</div>
-                  <button onClick={() => setTokenOpen(false)} className="text-muted-foreground hover:text-foreground" aria-label="Close">
+                  <button onClick={() => setTokenOpen(false)} className="inline-flex h-6 w-6 items-center justify-center rounded-full text-muted-foreground hover:text-foreground" aria-label="Close">
                     <X className="h-4 w-4" />
                   </button>
                 </div>
@@ -187,7 +187,7 @@ export function Header({ dark, onToggleDark, search, onSearch, syncing, progress
             aria-label={syncing ? 'Syncing GitHub metadata' : 'Sync GitHub metadata'}
           >
             {syncing ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <RefreshCw className="h-3.5 w-3.5" />}
-            <span className="hidden sm:inline">{syncing ? 'Syncing' : 'Sync GitHub'}</span>
+            <span className="hidden lg:inline">{syncing ? 'Syncing' : 'Sync GitHub'}</span>
           </Button>
 
           <Button
@@ -197,7 +197,7 @@ export function Header({ dark, onToggleDark, search, onSearch, syncing, progress
           >
             <a href="https://buymeacoffee.com/techabooq" target="_blank" rel="noreferrer" aria-label="Support this project on Buy Me a Coffee">
               <Coffee className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">Support</span>
+              <span className="hidden lg:inline">Support</span>
             </a>
           </Button>
 
@@ -218,7 +218,7 @@ export function Header({ dark, onToggleDark, search, onSearch, syncing, progress
           >
             Add token
           </button>
-          <button onClick={dismissBanner} aria-label="Dismiss" className="shrink-0 text-muted-foreground hover:text-foreground">
+          <button onClick={dismissBanner} aria-label="Dismiss" className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-muted-foreground hover:text-foreground">
             <X className="h-3.5 w-3.5" />
           </button>
         </div>

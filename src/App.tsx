@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Toaster, toast } from 'sonner';
 import { CATEGORIES, TOOLS, SNAPSHOT_DATE } from '@/data/tools';
 import type { AITool } from '@/types';
@@ -70,6 +70,34 @@ export default function App() {
   const [onlyFav, setOnlyFav] = useState(urlState.fav ?? false);
   const [favorites, setFavorites] = useState<Set<string>>(loadFavorites);
   const [selected, setSelected] = useState<AITool | null>(null);
+  // Cards fade in once, on first load. Replaying the fade on every category or
+  // filter change made the whole grid blink out and back.
+  const [introPlaying, setIntroPlaying] = useState(true);
+  useEffect(() => {
+    const timer = setTimeout(() => setIntroPlaying(false), 1000);
+    return () => clearTimeout(timer);
+  }, []);
+  // The detail panel is opened from many places (cards, table rows, compare, the
+  // command palette). Remember what had focus so closing the panel returns there
+  // (WCAG 2.4.3); the panel unmounts on close, so Radix cannot restore it itself.
+  const detailOpener = useRef<HTMLElement | null>(null);
+  const openTool = useCallback((tool: AITool) => {
+    if (document.activeElement instanceof HTMLElement && document.activeElement !== document.body) {
+      detailOpener.current = document.activeElement;
+    }
+    setSelected(tool);
+  }, []);
+  const closeTool = useCallback(() => {
+    setSelected(null);
+    const opener = detailOpener.current;
+    detailOpener.current = null;
+    // An opener that is gone (the command palette closes as it opens a tool) falls
+    // back to the results region rather than leaving focus on the page body.
+    requestAnimationFrame(() => {
+      if (opener?.isConnected) opener.focus();
+      else document.getElementById('tool-results')?.focus();
+    });
+  }, []);
   const [paletteOpen, setPaletteOpen] = useState(false);
 
   const { liveMap, syncing, progress, rateLimited, setToken, hasToken, syncTools, fetchOne, lastSync } = useGitHubSync();
@@ -175,7 +203,7 @@ export default function App() {
           onOpenChange={setPaletteOpen}
           tools={TOOLS}
           categories={CATEGORIES}
-          onOpenTool={setSelected}
+          onOpenTool={openTool}
           onSelectCategory={handleSelectCategory}
           view={view}
           onView={handleView}
@@ -272,13 +300,13 @@ export default function App() {
               key={`${activeCat}|${sort}|${license}|${lang}|${status}|${onlyFav}|${search}`}
               tools={filtered}
               renderTool={(t, i) => (
-                <ToolCard key={t.id} tool={t} category={CAT_MAP.get(t.cat)} live={liveMap[t.id]} onOpen={setSelected} isFavorite={favorites.has(t.id)} onToggleFavorite={toggleFavorite} animIndex={i} />
+                <ToolCard key={t.id} tool={t} category={CAT_MAP.get(t.cat)} live={liveMap[t.id]} onOpen={openTool} isFavorite={favorites.has(t.id)} onToggleFavorite={toggleFavorite} animIndex={introPlaying ? i : undefined} deferRender={i >= 24} />
               )}
             />
           )}
 
           {view === 'table' && filtered.length > 0 && (
-            <ToolTable tools={filtered} catMap={CAT_MAP} liveMap={liveMap} onOpen={setSelected} />
+            <ToolTable tools={filtered} catMap={CAT_MAP} liveMap={liveMap} onOpen={openTool} />
           )}
 
           {view === 'analytics' && filtered.length > 0 && (
@@ -294,7 +322,7 @@ export default function App() {
                 liveMap={liveMap}
                 selectedIds={compareIds}
                 onChangeIds={setCompareIds}
-                onOpenTool={setSelected}
+                onOpenTool={openTool}
               />
             </Suspense>
           )}
@@ -322,7 +350,7 @@ export default function App() {
           tool={selected}
           category={selected ? CAT_MAP.get(selected.cat) : undefined}
           live={selected ? liveMap[selected.id] : undefined}
-          onClose={() => setSelected(null)}
+          onClose={closeTool}
           onFetchLive={fetchOne}
           isFavorite={selected ? favorites.has(selected.id) : false}
           onToggleFavorite={toggleFavorite}
