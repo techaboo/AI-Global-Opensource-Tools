@@ -84,7 +84,12 @@ export default function App() {
     setSelected(null);
     const opener = detailOpener.current;
     detailOpener.current = null;
-    requestAnimationFrame(() => { if (opener?.isConnected) opener.focus(); });
+    // An opener that is gone (the command palette closes as it opens a tool) falls
+    // back to the results region rather than leaving focus on the page body.
+    requestAnimationFrame(() => {
+      if (opener?.isConnected) opener.focus();
+      else document.getElementById('tool-results')?.focus();
+    });
   }, []);
   const [paletteOpen, setPaletteOpen] = useState(false);
 

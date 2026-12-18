@@ -98,6 +98,8 @@ for (const width of [320, 768, 820, 1024]) {
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     expect(overflow, 'horizontal page overflow').toBeLessThanOrEqual(0);
     await expect(page.getByRole('button', { name: 'Toggle theme' })).toBeInViewport({ ratio: 1 });
+    // The sync status and rate-limit notice stay visible from tablet width up.
+    if (width >= 768) await expect(page.getByText(/ live · |Snapshot data|Rate limit/)).toBeInViewport({ ratio: 1 });
   });
 }
 
@@ -110,6 +112,21 @@ test('returns focus to the opening control when the detail panel closes', async 
   await page.keyboard.press('Escape');
   await expect(page.getByRole('dialog')).toHaveCount(0);
   await expect(opener).toBeFocused();
+});
+
+test('moves focus to the results when a tool opened from the command palette closes', async ({ page }) => {
+  const paletteInput = page.getByPlaceholder('Search tools, jump to a view, toggle theme…');
+  // The palette is lazy-loaded; its shortcut listener exists once the chunk arrives.
+  await expect(async () => {
+    await page.keyboard.press('Control+k');
+    await expect(paletteInput).toBeVisible({ timeout: 2000 });
+  }).toPass();
+  await paletteInput.fill('Ollama');
+  await page.getByRole('option', { name: /^Ollama/ }).first().click();
+  await expect(page.getByRole('dialog', { name: /Ollama/ })).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('dialog')).toHaveCount(0);
+  await expect(page.locator('#tool-results')).toBeFocused();
 });
 
 test('header controls meet the 24px minimum target size', async ({ page }) => {

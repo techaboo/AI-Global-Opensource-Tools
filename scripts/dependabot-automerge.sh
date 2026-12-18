@@ -26,7 +26,7 @@ semver_type_from_subject() {
   local msg="$1" subject from to
   [ "$(grep -c 'dependency-name:' <<<"$msg" || true)" -le 1 ] || return 0
   subject="$(head -n1 <<<"$msg")"
-  [[ "$subject" =~ bump\ [^[:space:]]+\ from\ v?([0-9]+)\.([0-9]+)\.([0-9]+)\ to\ v?([0-9]+)\.([0-9]+)\.([0-9]+)$ ]] || return 0
+  [[ "$subject" =~ [Bb]ump\ [^[:space:]]+\ from\ v?([0-9]+)\.([0-9]+)\.([0-9]+)\ to\ v?([0-9]+)\.([0-9]+)\.([0-9]+)$ ]] || return 0
   local a1=${BASH_REMATCH[1]} a2=${BASH_REMATCH[2]} a3=${BASH_REMATCH[3]} b1=${BASH_REMATCH[4]} b2=${BASH_REMATCH[5]} b3=${BASH_REMATCH[6]}
   if [ "$a1" != "$b1" ] || { [ "$a1" = 0 ] && [ "$a2" != "$b2" ]; }; then echo major
   elif [ "$a2" != "$b2" ]; then echo minor

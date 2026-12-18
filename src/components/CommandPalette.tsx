@@ -75,7 +75,7 @@ export function CommandPalette({
             placeholder="Search tools, jump to a view, toggle theme…"
             className="h-11 flex-1 bg-transparent text-sm outline-none placeholder:text-muted-foreground"
           />
-          <button onClick={() => onOpenChange(false)} aria-label="Close" className="text-muted-foreground hover:text-foreground">
+          <button onClick={() => onOpenChange(false)} aria-label="Close" className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-muted-foreground hover:text-foreground">
             <X className="h-4 w-4" />
           </button>
         </div>

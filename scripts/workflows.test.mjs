@@ -192,12 +192,12 @@ exit 0
 const meta = (...types) => `deps: bump x\n\n---\nupdated-dependencies:\n${types.map(t => `- dependency-name: x\n  update-type: version-update:semver-${t}`).join('\n')}\n...\n`;
 
 // Dependabot omits update-type for indirect dependencies (seen on PR #116).
-const indirect = (from, to) => `deps: bump minimatch from ${from} to ${to}\n\nBumps minimatch.\n\n---\nupdated-dependencies:\n- dependency-name: minimatch\n  dependency-version: ${to}\n  dependency-type: indirect\n...\n`;
+const indirect = (from, to, subject = 'deps: bump') => `${subject} minimatch from ${from} to ${to}\n\nBumps minimatch.\n\n---\nupdated-dependencies:\n- dependency-name: minimatch\n  dependency-version: ${to}\n  dependency-type: indirect\n...\n`;
 
 describe('dependabot-automerge.sh', () => {
-  for (const [from, to] of [['11.0.9', '11.0.10'], ['6.3.1', '6.4.0']]) {
-    it(`merges an indirect bump from ${from} to ${to} that carries no update type`, () => {
-      const { status, output, calls } = runAutomerge({ message: indirect(from, to) });
+  for (const [from, to, subject] of [['11.0.9', '11.0.10'], ['6.3.1', '6.4.0'], ['1.2.3', '1.2.4', 'Bump']]) {
+    it(`merges an indirect bump from ${from} to ${to} that carries no update type (${subject ?? 'deps: bump'})`, () => {
+      const { status, output, calls } = runAutomerge({ message: indirect(from, to, subject) });
       expect(status, output).toBe(0);
       expect(calls).toContain('gh[pat-token] pr merge 7');
     });
