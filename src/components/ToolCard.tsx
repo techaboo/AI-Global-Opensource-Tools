@@ -15,6 +15,8 @@ interface Props {
   onToggleFavorite?: (id: string) => void;
   /** Stagger index for the entrance animation; only the first screen's worth is staggered. */
   animIndex?: number;
+  /** Skip rendering while off screen (content-visibility). Leave off for cards that are visible on arrival. */
+  deferRender?: boolean;
 }
 
 export function StatusBadge({ status, className }: { status: AITool['status']; className?: string }) {
@@ -43,7 +45,7 @@ export function StaleBadge({ tool, live, className }: { tool: AITool; live?: Liv
   );
 }
 
-export function ToolCard({ tool, category, live, onOpen, isFavorite, onToggleFavorite, animIndex }: Props) {
+export function ToolCard({ tool, category, live, onOpen, isFavorite, onToggleFavorite, animIndex, deferRender }: Props) {
   const stars = live?.stars ?? tool.stars;
   const { points } = resolveStarHistory(live);
   const staggerMs = animIndex !== undefined && animIndex < 18 ? animIndex * 25 : 0;
@@ -51,7 +53,10 @@ export function ToolCard({ tool, category, live, onOpen, isFavorite, onToggleFav
     <article
       style={staggerMs ? { animationDelay: `${staggerMs}ms` } : undefined}
       className={cn(
-        'group relative text-left rounded-xl border border-border bg-card p-4 transition-all hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/5 dark:hover:shadow-black/30 hover:border-border/80 focus-within:ring-2 focus-within:ring-fuchsia-500/40 overflow-hidden [content-visibility:auto] [contain-intrinsic-size:auto_180px]',
+        'group relative text-left rounded-xl border border-border bg-card p-4 transition-all hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/5 dark:hover:shadow-black/30 hover:border-border/80 focus-within:ring-2 focus-within:ring-fuchsia-500/40 overflow-hidden',
+        // content-visibility skips a card's contents for its first frame, which showed
+        // the top cards as empty blocks whenever a filter remounted the grid.
+        deferRender && '[content-visibility:auto] [contain-intrinsic-size:auto_180px]',
         animIndex !== undefined && 'animate-in fade-in slide-in-from-bottom-1 duration-300 fill-mode-both'
       )}
     >

@@ -70,6 +70,13 @@ export default function App() {
   const [onlyFav, setOnlyFav] = useState(urlState.fav ?? false);
   const [favorites, setFavorites] = useState<Set<string>>(loadFavorites);
   const [selected, setSelected] = useState<AITool | null>(null);
+  // Cards fade in once, on first load. Replaying the fade on every category or
+  // filter change made the whole grid blink out and back.
+  const [introPlaying, setIntroPlaying] = useState(true);
+  useEffect(() => {
+    const timer = setTimeout(() => setIntroPlaying(false), 1000);
+    return () => clearTimeout(timer);
+  }, []);
   // The detail panel is opened from many places (cards, table rows, compare, the
   // command palette). Remember what had focus so closing the panel returns there
   // (WCAG 2.4.3); the panel unmounts on close, so Radix cannot restore it itself.
@@ -293,7 +300,7 @@ export default function App() {
               key={`${activeCat}|${sort}|${license}|${lang}|${status}|${onlyFav}|${search}`}
               tools={filtered}
               renderTool={(t, i) => (
-                <ToolCard key={t.id} tool={t} category={CAT_MAP.get(t.cat)} live={liveMap[t.id]} onOpen={openTool} isFavorite={favorites.has(t.id)} onToggleFavorite={toggleFavorite} animIndex={i} />
+                <ToolCard key={t.id} tool={t} category={CAT_MAP.get(t.cat)} live={liveMap[t.id]} onOpen={openTool} isFavorite={favorites.has(t.id)} onToggleFavorite={toggleFavorite} animIndex={introPlaying ? i : undefined} deferRender={i >= 24} />
               )}
             />
           )}

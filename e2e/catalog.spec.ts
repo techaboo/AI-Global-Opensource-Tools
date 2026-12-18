@@ -136,3 +136,24 @@ test('header controls meet the 24px minimum target size', async ({ page }) => {
     expect(Math.min(box!.width, box!.height), name).toBeGreaterThanOrEqual(24);
   }
 });
+
+test('switching category does not blank the top cards', async ({ page }) => {
+  await page.waitForTimeout(1200); // let the first-load fade finish
+  const category = page.getByRole('button', { name: /^Workflow & Low-Code/ }).first();
+  await category.scrollIntoViewIfNeeded();
+  const frames = await page.evaluate(async () => {
+    const button = [...document.querySelectorAll('button')].find(b => /^Workflow & Low-Code/.test(b.textContent?.trim() ?? ''))!;
+    button.click();
+    const seen: string[] = [];
+    for (let i = 0; i < 20; i++) {
+      await new Promise(resolve => requestAnimationFrame(resolve));
+      for (const card of [...document.querySelectorAll('article')].slice(0, 4)) {
+        const inner = card.querySelector('p') ?? card;
+        const opacity = Number(getComputedStyle(card).opacity);
+        if (opacity < 1 || !inner.checkVisibility({ contentVisibilityAuto: true })) seen.push(`frame ${i}: opacity ${opacity}`);
+      }
+    }
+    return seen;
+  });
+  expect(frames).toEqual([]);
+});
