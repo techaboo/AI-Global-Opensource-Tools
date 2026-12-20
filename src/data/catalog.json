@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-19",
+  "snapshotDate": "2026-12-20",
   "categories": [
     {
       "id": "models",
@@ -36793,6 +36793,636 @@
       ],
       "status": "active",
       "year": 2026
+    },
+    {
+      "id": "openvlharness",
+      "name": "OpenVLHarness",
+      "org": "uclanlp",
+      "cat": "eval",
+      "tagline": "Official Code for OpenVLHarness: Real-World Visual Agentic Tool‑Use with Mult...",
+      "desc": "Official Code for OpenVLHarness: Real-World Visual Agentic Tool‑Use with Multimodal Memory (ICLR 2027)",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 709,
+      "repo": "uclanlp/OpenVLHarness",
+      "tags": [
+        "agent-harness",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "coding-agent"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "agentic-claims-adjudication-aws",
+      "name": "agentic-claims-adjudication-aws",
+      "org": "anandapurva55",
+      "cat": "agents",
+      "tagline": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Stra...",
+      "desc": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 284,
+      "repo": "anandapurva55/agentic-claims-adjudication-aws",
+      "tags": [
+        "agentic-ai",
+        "amazon-bedrock",
+        "aws",
+        "aws-bedrock",
+        "aws-cdk"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "crawlseo",
+      "name": "crawlseo",
+      "org": "crawlseo",
+      "cat": "search",
+      "tagline": "Open-source, self-hosted SEO and AI visibility monitoring: Google Search Cons...",
+      "desc": "Open-source, self-hosted SEO and AI visibility monitoring: Google Search Console data, Google AI Overviews and AI Mode clicks, a site crawler with structured data, social tag and llms.txt checks, Core Web Vitals, hidden queries, and a read-only MCP server for Claude, Cursor and other MCP clients. MIT.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 747,
+      "repo": "crawlseo/crawlseo",
+      "tags": [
+        "aeo",
+        "ai-search",
+        "ai-visibility",
+        "core-web-vitals",
+        "generative-engine-optimization"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "second-brain",
+      "name": "second-brain",
+      "org": "henrydaum",
+      "cat": "agents",
+      "tagline": "Second Brain is an AI agent framework that acts as an operating system, using...",
+      "desc": "Second Brain is an AI agent framework that acts as an operating system, using a plugin system and microkernel architecture to expand its own capabilities while remaining secure.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 700,
+      "repo": "henrydaum/second-brain",
+      "tags": [
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "ai-agent"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "volsplat",
+      "name": "VolSplat",
+      "org": "ziplab",
+      "cat": "threed",
+      "tagline": "[ECCV 2026] VolSplat: Rethinking Feed-Forward 3D Gaussian Splatting with Voxe...",
+      "desc": "[ECCV 2026] VolSplat: Rethinking Feed-Forward 3D Gaussian Splatting with Voxel-Aligned Prediction",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 339,
+      "repo": "ziplab/VolSplat",
+      "tags": [
+        "eccv-2026",
+        "feed-forward-gaussian-splatting",
+        "gaussian-splatting",
+        "novel-view-synthesis",
+        "voxelization"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "yolov7-object-tracking",
+      "name": "yolov7-object-tracking",
+      "org": "RizwanMunawar",
+      "cat": "vision",
+      "tagline": "YOLOv7 Object Tracking Using PyTorch, OpenCV and Sort Tracking",
+      "desc": "YOLOv7 Object Tracking Using PyTorch, OpenCV and Sort Tracking",
+      "license": "AGPL-3.0",
+      "lang": "Python",
+      "stars": 654,
+      "repo": "RizwanMunawar/yolov7-object-tracking",
+      "tags": [
+        "computer-vision",
+        "deep-learning",
+        "object-detection",
+        "opencv-python",
+        "tracking-algorithm"
+      ],
+      "status": "active",
+      "year": 2022
+    },
+    {
+      "id": "spotter",
+      "name": "Spotter",
+      "org": "zqc3117",
+      "cat": "robotics",
+      "tagline": "Official codebase for Spotter: Let the Embodied Model Lead, and the VLM Refle...",
+      "desc": "Official codebase for Spotter: Let the Embodied Model Lead, and the VLM Reflect for It",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 255,
+      "repo": "zqc3117/Spotter",
+      "tags": [
+        "embodied-ai",
+        "llm-agent",
+        "qwen",
+        "robocasa",
+        "robodojo"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "video-shotcraft",
+      "name": "video-shotcraft",
+      "org": "Vincentwei1021",
+      "cat": "video",
+      "tagline": "AI video skill for Claude Code & Codex — cinematic, editable product promos w...",
+      "desc": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 28033,
+      "repo": "Vincentwei1021/video-shotcraft",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "rustyard",
+      "name": "rustyard",
+      "org": "rustyardorg",
+      "cat": "mcp",
+      "tagline": "Free, open-source app store and package manager for Rust apps. Includes an MC...",
+      "desc": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 771,
+      "repo": "rustyardorg/rustyard",
+      "tags": [
+        "ai-agents",
+        "app-store",
+        "cli",
+        "cross-platform",
+        "desktop-app"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "9routerx",
+      "name": "9routerx",
+      "org": "yanstd888",
+      "cat": "mlops",
+      "tagline": "Self-hosted LLM gateway in one Go binary: 416 providers, 245 free models. Use...",
+      "desc": "Self-hosted LLM gateway in one Go binary: 416 providers, 245 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.",
+      "license": "MIT",
+      "lang": "Go",
+      "stars": 391,
+      "repo": "yanstd888/9routerx",
+      "tags": [
+        "9router",
+        "ai-agents",
+        "ai-gateway",
+        "anthropic",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "jacobi",
+      "name": "jacobi",
+      "org": "cactus-compute",
+      "cat": "frameworks",
+      "tagline": "ML framework for Rust via XLA/PJRT for all backends.",
+      "desc": "ML framework for Rust via XLA/PJRT for all backends.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 6213,
+      "repo": "cactus-compute/jacobi",
+      "tags": [
+        "ai",
+        "android",
+        "arm",
+        "edge",
+        "edge-ai"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "mcp-skillguard",
+      "name": "mcp-skillguard",
+      "org": "PavelDemyanenko",
+      "cat": "mcp",
+      "tagline": "Skills over MCP with human-in-the-loop guardrails: Spring Boot Starter for hy...",
+      "desc": "Skills over MCP with human-in-the-loop guardrails: Spring Boot Starter for hybrid skill publication, stateless MRTR Elicitation (MCP 2026-07-28) and Legacy adapters, tenant isolation, policy checks.",
+      "license": "MIT",
+      "lang": "Java",
+      "stars": 121,
+      "repo": "PavelDemyanenko/mcp-skillguard",
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "elicitation",
+        "guardrails",
+        "human-in-the-loop"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "fastembed-rs",
+      "name": "fastembed-rs",
+      "org": "anush008",
+      "cat": "frameworks",
+      "tagline": "Rust library for generating vector embeddings and reranking locally!",
+      "desc": "Rust library for generating vector embeddings and reranking locally!",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 1075,
+      "repo": "anush008/fastembed-rs",
+      "tags": [
+        "embeddings",
+        "fastembed",
+        "qdrant",
+        "rag",
+        "reranker"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "myagents",
+      "name": "MyAgents",
+      "org": "hAcKlyc",
+      "cat": "assistants",
+      "tagline": "Local-first personal AI assistant workbench & autonomous task system (Apache-...",
+      "desc": "Local-first personal AI assistant workbench & autonomous task system (Apache-2.0, Tauri 2). Zero-token conditional tasks, Claude/Codex/Antigravity/DeepSeek handoff, IM sync & AgentNet. 本地优先开源个人 AI 助理工作台。",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 601,
+      "repo": "hAcKlyc/MyAgents",
+      "tags": [
+        "agent-network",
+        "ai",
+        "ai-agents",
+        "antigravity",
+        "apache-2"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "mote",
+      "name": "mote",
+      "org": "3merillon",
+      "cat": "threed",
+      "tagline": "Whole worlds drawn as Gaussian splats made straight from a density field, in ...",
+      "desc": "Whole worlds drawn as Gaussian splats made straight from a density field, in WebGPU.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 202,
+      "repo": "3merillon/mote",
+      "tags": [
+        "gaussian-splatting",
+        "procedural-generation",
+        "terrain-rendering",
+        "typescript",
+        "webgpu"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "roboteam",
+      "name": "RoboTeam",
+      "org": "changxuanfan",
+      "cat": "robotics",
+      "tagline": "RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in...",
+      "desc": "RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 245,
+      "repo": "changxuanfan/RoboTeam",
+      "tags": [
+        "benchmark",
+        "llm-agents",
+        "mujoco",
+        "multi-agent",
+        "real-time"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "aipex",
+      "name": "AIPex",
+      "org": "AIPexStudio",
+      "cat": "browseruse",
+      "tagline": "AIPex: AI browser automation assistant, no migration and privacy first. Alter...",
+      "desc": "AIPex: AI browser automation assistant, no migration and privacy first. Alternative to Manus Browser Operator、 Claude Chrome and Agent Browser",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 1294,
+      "repo": "AIPexStudio/AIPex",
+      "tags": [
+        "accessbility-testing",
+        "agent-browser",
+        "agent-skills",
+        "browser-automation",
+        "browser-use"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "imagination-studio-by-keys-wasserman",
+      "name": "Imagination-Studio-by-keys-Wasserman",
+      "org": "Keys-Wasserman",
+      "cat": "video",
+      "tagline": "Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film ...",
+      "desc": "Imagination Studio by keys+Wasserman, powered by TensorFold: a local AI film studio for Windows, Mac and DGX Spark. Video with sound (MiniMax H3, FastH3), pictures (Qwen-Image, FLUX3-K, MOSS-Image, MiniMax-H3-Image), voices (Fish Audio Drama 3), songs (MiniMax-Music3, YuE2), sound effects (Stable Audio, MMAudio) and motion graphics (HyperFrames).",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1390,
+      "repo": "Keys-Wasserman/Imagination-Studio-by-keys-Wasserman",
+      "tags": [
+        "ai-filmmaking",
+        "apple-silicon",
+        "dgx-spark",
+        "fasth3",
+        "fish-audio"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "workbuddy2api-panel",
+      "name": "workbuddy2api-panel",
+      "org": "yreidev",
+      "cat": "mlops",
+      "tagline": "把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 ...",
+      "desc": "把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。",
+      "license": "AGPL-3.0",
+      "lang": "Go",
+      "stars": 341,
+      "repo": "yreidev/workbuddy2api-panel",
+      "tags": [
+        "account-pool",
+        "ai-gateway",
+        "api-gateway",
+        "claude",
+        "codebuddy"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ollaya",
+      "name": "ollaya",
+      "org": "ollaya-dev",
+      "cat": "inference",
+      "tagline": "Jev-compatible API server for open decision models. Ollama for decision model...",
+      "desc": "Jev-compatible API server for open decision models. Ollama for decision models: pull and serve 29 model families (Laya, pplx-decider, Clef, Winnow, coba...) locally or self-hosted behind /v1/systemone. The TypeSafe SDK works unchanged: set its base URL and pick an open model. CLI, desktop app, Docker, MCP server, public bench.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 1531,
+      "repo": "ollaya-dev/ollaya",
+      "tags": [
+        "calibration",
+        "decision-model",
+        "decision-models",
+        "inference-server",
+        "jev"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "irodori-cpu",
+      "name": "irodori-cpu",
+      "org": "nyosegawa",
+      "cat": "inference",
+      "tagline": "CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Ir...",
+      "desc": "CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse",
+      "license": "Apache-2.0",
+      "lang": "C++",
+      "stars": 386,
+      "repo": "nyosegawa/irodori-cpu",
+      "tags": [
+        "avx512",
+        "cpu",
+        "irodori-tts",
+        "japanese",
+        "muse"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "cevahir-ai",
+      "name": "cevahir-ai",
+      "org": "myylogic",
+      "cat": "models",
+      "tagline": "Cevahir Zihin: a mind that learns by living, not a Transformer. It keeps know...",
+      "desc": "Cevahir Zihin: a mind that learns by living, not a Transformer. It keeps knowledge as evidence on ties, attends with a Seven-Place Focus and learns from every conversation. Also: a Turkish BPE tokenizer, a Transformer language-model core and cognitive systems.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 322,
+      "repo": "myylogic/cevahir-ai",
+      "tags": [
+        "ai-",
+        "ai-engine",
+        "bpe",
+        "cognitive-ai-",
+        "conversational-ai"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "divemakeup",
+      "name": "divemakeup",
+      "org": "web-casa",
+      "cat": "browseruse",
+      "tagline": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & ...",
+      "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "license": "Apache-2.0",
+      "lang": "Go",
+      "stars": 1122,
+      "repo": "web-casa/divemakeup",
+      "tags": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-agent"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "leancopilot",
+      "name": "LeanCopilot",
+      "org": "lean-dojo",
+      "cat": "coding",
+      "tagline": "LLMs as Copilots for Theorem Proving in Lean",
+      "desc": "LLMs as Copilots for Theorem Proving in Lean",
+      "license": "MIT",
+      "lang": "C++",
+      "stars": 1361,
+      "repo": "lean-dojo/LeanCopilot",
+      "tags": [
+        "formal-mathematics",
+        "lean",
+        "lean4",
+        "llm",
+        "llm-inference"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "fish-audio-hermes",
+      "name": "fish-audio-hermes",
+      "org": "fishaudio",
+      "cat": "audio",
+      "tagline": "Your Hermes agent speaks and listens with Fish Audio: expressive voices in 80...",
+      "desc": "Your Hermes agent speaks and listens with Fish Audio: expressive voices in 80+ languages, voice design, live dictation.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 367,
+      "repo": "fishaudio/fish-audio-hermes",
+      "tags": [
+        "ai-agent",
+        "fish-audio",
+        "hermes",
+        "hermes-agent",
+        "hermes-plugin"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "opsdeck",
+      "name": "opsdeck",
+      "org": "LeoAlecksey",
+      "cat": "coding",
+      "tagline": "DevOps cockpit in one window: terminal with local AI, Kubernetes, SSH, databa...",
+      "desc": "DevOps cockpit in one window: terminal with local AI, Kubernetes, SSH, databases, IDE with git, alerts, notes and KeePass. Free, open source, Linux/Windows/macOS. Рабочее место DevOps-инженера в одном окне.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 229,
+      "repo": "LeoAlecksey/opsdeck",
+      "tags": [
+        "ai-assistant",
+        "cross-platform",
+        "desktop-app",
+        "devops",
+        "devops-tools"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "cit-voice-studio",
+      "name": "cit-voice-studio",
+      "org": "Cuongyd196",
+      "cat": "audio",
+      "tagline": "CIT Voice Studio - Free, offline text-to-speech that runs on your own compute...",
+      "desc": "CIT Voice Studio - Free, offline text-to-speech that runs on your own computer: natural voices in Vietnamese and 30+ other languages.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 351,
+      "repo": "Cuongyd196/cit-voice-studio",
+      "tags": [
+        "kokoro",
+        "kokoro-tts",
+        "supertonic",
+        "supertonic-3",
+        "text-to-speech"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "pdfctx",
+      "name": "pdfctx",
+      "org": "StanislavV01",
+      "cat": "rag",
+      "tagline": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceB...",
+      "desc": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 925,
+      "repo": "StanislavV01/pdfctx",
+      "tags": [
+        "agents",
+        "ai-agents",
+        "claude",
+        "document-retrieval",
+        "fastapi"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "okf-agent-memory",
+      "name": "okf-agent-memory",
+      "org": "okf-memory",
+      "cat": "rag",
+      "tagline": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3...",
+      "desc": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
+      "license": "MIT",
+      "lang": "Go",
+      "stars": 902,
+      "repo": "okf-memory/okf-agent-memory",
+      "tags": [
+        "agent-memory",
+        "ai-agents",
+        "bm25",
+        "coding-agents",
+        "developer-tools"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "david-share",
+      "name": "david-share",
+      "org": "david-xinyuwei",
+      "cat": "agents",
+      "tagline": "AI Agents & Deep Learning: code, benchmarks and explainers. Building and oper...",
+      "desc": "AI Agents & Deep Learning: code, benchmarks and explainers. Building and operating agents on Microsoft Foundry and Azure; fine-tuning, inference optimization, precision and GPU benchmarks on NVIDIA and AMD; multimodal models.",
+      "license": "MIT",
+      "lang": "Jupyter Notebook",
+      "stars": 450,
+      "repo": "david-xinyuwei/david-share",
+      "tags": [
+        "ai-agents",
+        "azure",
+        "deep-learning",
+        "fine-tuning",
+        "gpu"
+      ],
+      "status": "active",
+      "year": 2020
     }
   ]
 }
