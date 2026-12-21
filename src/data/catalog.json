@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-20",
+  "snapshotDate": "2026-12-21",
   "categories": [
     {
       "id": "models",
@@ -37423,6 +37423,636 @@
       ],
       "status": "active",
       "year": 2020
+    },
+    {
+      "id": "vestige",
+      "name": "vestige",
+      "org": "samvallad33",
+      "cat": "agents",
+      "tagline": "Stateful control plane for Claude Code, Cursor, and MCP agents in Rust. Pre-e...",
+      "desc": "Stateful control plane for Claude Code, Cursor, and MCP agents in Rust. Pre-execution authority, causal memory, and signed commit provenance that stop agents from breaking your repo or forgetting decisions",
+      "license": "AGPL-3.0",
+      "lang": "Rust",
+      "stars": 666,
+      "repo": "samvallad33/vestige",
+      "tags": [
+        "agent-security",
+        "ai-agents",
+        "ai-security",
+        "audit-log",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "seo-scraping-kit",
+      "name": "seo-scraping-kit",
+      "org": "Astrid896",
+      "cat": "search",
+      "tagline": "Search optimization, browser automation, and growth engineering Agent Skills ...",
+      "desc": "Search optimization, browser automation, and growth engineering Agent Skills for Technical SEO, structured data, web scraping, and cloud sandboxes.",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 197,
+      "repo": "Astrid896/seo-scraping-kit",
+      "tags": [
+        "agent-skills",
+        "analytics",
+        "browser-automation",
+        "marketing",
+        "seo"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "jarvis-desktop-voice-assistant",
+      "name": "Jarvis-Desktop-Voice-Assistant",
+      "org": "kishanrajput23",
+      "cat": "assistants",
+      "tagline": "A python based desktop voice assistant capable of executing system-level comm...",
+      "desc": "A python based desktop voice assistant capable of executing system-level commands, integrating speech recognition and text-to-speech, and handling asynchronous user interactions.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 1133,
+      "repo": "kishanrajput23/Jarvis-Desktop-Voice-Assistant",
+      "tags": [
+        "bot",
+        "desktop-assistant",
+        "desktop-voice-assistant",
+        "jarvis",
+        "jarvis-ai"
+      ],
+      "status": "active",
+      "year": 2021
+    },
+    {
+      "id": "autorag",
+      "name": "AutoRAG",
+      "org": "Marker-Inc-Korea",
+      "cat": "rag",
+      "tagline": "Local RAG that overfits to your files, emails & chats via on-device small-mod...",
+      "desc": "Local RAG that overfits to your files, emails & chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office/HWP, audio, Slack, Discord & coding sessions — no Docker.",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 6419,
+      "repo": "Marker-Inc-Korea/AutoRAG",
+      "tags": [
+        "agentic-rag",
+        "ai-agents",
+        "claude-code",
+        "document-parser",
+        "embeddings"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "get-cheap-claude",
+      "name": "get-cheap-claude",
+      "org": "getcheap-dev",
+      "cat": "mlops",
+      "tagline": "Claude API 中转测评｜AI中转站分组对比",
+      "desc": "Claude API 中转测评｜AI中转站分组对比",
+      "license": "MIT",
+      "lang": "Astro",
+      "stars": 660,
+      "repo": "getcheap-dev/get-cheap-claude",
+      "tags": [
+        "ai-relay",
+        "anthropic",
+        "api-price-comparison",
+        "api-pricing",
+        "api-relay"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "openmeld",
+      "name": "openmeld",
+      "org": "amplifthq",
+      "cat": "agents",
+      "tagline": "The open-source collaboration system for people and AI agents. Share context,...",
+      "desc": "The open-source collaboration system for people and AI agents. Share context, coordinate tasks, and work in parallel with your team, cloud agents, Codex, Claude Code, Grok, Grok Bot, OpenCode, Antigravity, and Cursor.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 1424,
+      "repo": "amplifthq/openmeld",
+      "tags": [
+        "agent-client-protocol",
+        "agent-orchestration",
+        "agent-skills",
+        "ai-agents",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "roboskills",
+      "name": "roboskills",
+      "org": "openrobokit",
+      "cat": "robotics",
+      "tagline": "A minimal set of agent workflows and tools for robotics",
+      "desc": "A minimal set of agent workflows and tools for robotics",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 218,
+      "repo": "openrobokit/roboskills",
+      "tags": [
+        "agentic-robotics",
+        "embodied-ai",
+        "llm-agents",
+        "motion-generation",
+        "openrobokit"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "novanova-studio",
+      "name": "novanova-studio",
+      "org": "Swayingleaves",
+      "cat": "workflow",
+      "tagline": "[NovaNova Studio] 一个 Agent 驱动的集 AI图片生成、AI视频生成、无限画布、自定义模型 API 、AI漫剧、AI短剧、小说解析剧...",
+      "desc": "[NovaNova Studio] 一个 Agent 驱动的集 AI图片生成、AI视频生成、无限画布、自定义模型 API 、AI漫剧、AI短剧、小说解析剧本、小说转短剧、3D导演台、用户管理、积分管理于一体的全流程开源平台",
+      "license": "MIT",
+      "lang": "Java",
+      "stars": 1304,
+      "repo": "Swayingleaves/novanova-studio",
+      "tags": [
+        "agent",
+        "agentscope-java",
+        "image-generation-ai",
+        "infinite-canvas",
+        "open-source"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "cc-switch",
+      "name": "cc-switch",
+      "org": "farion1231",
+      "cat": "coding",
+      "tagline": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCod...",
+      "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 162910,
+      "repo": "farion1231/cc-switch",
+      "tags": [
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "desktop-app"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "backburner",
+      "name": "backburner",
+      "org": "StayLameBro",
+      "cat": "inference",
+      "tagline": "Your iPhone helps your Mac run a 27B model: faster prompt reading and more co...",
+      "desc": "Your iPhone helps your Mac run a 27B model: faster prompt reading and more context over a USB-C cable",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 1226,
+      "repo": "StayLameBro/backburner",
+      "tags": [
+        "apple-silicon",
+        "ios",
+        "iphone",
+        "llama-cpp",
+        "llm-inference"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "comfyui-segment-anything",
+      "name": "comfyui_segment_anything",
+      "org": "storyicon",
+      "cat": "vision",
+      "tagline": "Based on GroundingDino and SAM, use semantic strings to segment any element i...",
+      "desc": "Based on GroundingDino and SAM, use semantic strings to segment any element in an image. The comfyui version of sd-webui-segment-anything.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1123,
+      "repo": "storyicon/comfyui_segment_anything",
+      "tags": [
+        "comfyui",
+        "custom-nodes",
+        "groundingdino",
+        "sam",
+        "segment-anything"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "unsplat",
+      "name": "unsplat",
+      "org": "bhqanhuit",
+      "cat": "threed",
+      "tagline": "From a 3DGS capture to a scene you control: an AI agent rebuilds it in Blende...",
+      "desc": "From a 3DGS capture to a scene you control: an AI agent rebuilds it in Blender with per-object physics for Isaac Sim.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 109,
+      "repo": "bhqanhuit/unsplat",
+      "tags": [
+        "3dgs",
+        "ai-agents",
+        "blender",
+        "gaussian-splatting",
+        "isaac-sim"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "agentest",
+      "name": "agentest",
+      "org": "srpadmanabhuni",
+      "cat": "eval",
+      "tagline": "Open-source pytest plugin that checks what AI agents actually did, from recor...",
+      "desc": "Open-source pytest plugin that checks what AI agents actually did, from recorded traces: offline, deterministic, no LLM judge. Catches unearned \"Done\" claims, unauthorized tool calls, prompt injection, PII leaks. pip install agentest-ai",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 101,
+      "repo": "srpadmanabhuni/agentest",
+      "tags": [
+        "a2a",
+        "agent-evaluation",
+        "agent-testing",
+        "agentic-ai",
+        "ai-agents"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "yolov13",
+      "name": "yolov13",
+      "org": "iMoonLab",
+      "cat": "vision",
+      "tagline": "[TMM 2026] Implementation of \"YOLOv13: Real-Time Object Detection with Hyperg...",
+      "desc": "[TMM 2026] Implementation of \"YOLOv13: Real-Time Object Detection with Hypergraph-Enhanced Adaptive Visual Perception\".",
+      "license": "AGPL-3.0",
+      "lang": "Python",
+      "stars": 1717,
+      "repo": "iMoonLab/yolov13",
+      "tags": [
+        "correlation-modelling",
+        "hypergraph-learning",
+        "object-detection",
+        "real-time-object-detection",
+        "visual-recognition"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "flashduck",
+      "name": "Flashduck",
+      "org": "FlashCat-Jordan",
+      "cat": "robotics",
+      "tagline": "闪猫造物Flashduck — an open-source ESP32-S3 desktop duck robot with six servos, a...",
+      "desc": "闪猫造物Flashduck — an open-source ESP32-S3 desktop duck robot with six servos, a single animated eye, wide-stance walking and two interaction systems (voice assistant / DuckClaw local agent).",
+      "license": "MIT",
+      "lang": "C",
+      "stars": 205,
+      "repo": "FlashCat-Jordan/Flashduck",
+      "tags": [
+        "3d-printing",
+        "diy",
+        "duckclaw",
+        "embedded",
+        "esp-idf"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "auralis",
+      "name": "auralis",
+      "org": "auralis-project",
+      "cat": "audio",
+      "tagline": "Hybrid auralization engine for room and outdoor acoustics.",
+      "desc": "Hybrid auralization engine for room and outdoor acoustics.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 109,
+      "repo": "auralis-project/auralis",
+      "tags": [
+        "acoustics",
+        "ambisonics",
+        "audio",
+        "auralization-engine",
+        "binaural"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "antiglaude",
+      "name": "antiglaude",
+      "org": "sksarvesh007",
+      "cat": "mlops",
+      "tagline": "Production compatibility gateway bridge & observability platform connecting C...",
+      "desc": "Production compatibility gateway bridge & observability platform connecting Claude Code CLI with Google Antigravity & Gemini inference models via Anthropic Messages API",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 225,
+      "repo": "sksarvesh007/antiglaude",
+      "tags": [
+        "ai-agent",
+        "anthropic",
+        "anthropic-api",
+        "antigravity",
+        "antigravity-proxy"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "inferssd",
+      "name": "inferssd",
+      "org": "wici-ai",
+      "cat": "inference",
+      "tagline": "Run models larger than your RAM or VRAM by streaming MoE experts from SSD. Bu...",
+      "desc": "Run models larger than your RAM or VRAM by streaming MoE experts from SSD. Built on llama.cpp.",
+      "license": "Apache-2.0",
+      "lang": "C++",
+      "stars": 1174,
+      "repo": "wici-ai/inferssd",
+      "tags": [
+        "cuda",
+        "gguf",
+        "linux",
+        "llama-cpp",
+        "llm"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "showtime",
+      "name": "showtime",
+      "org": "FavioVazquez",
+      "cat": "video",
+      "tagline": "A local video studio for your coding agent. Describe a video in one sentence:...",
+      "desc": "A local video studio for your coding agent. Describe a video in one sentence: your agent directs, your machine renders. Claude Code, Codex, Cursor, Devin and more. No API keys, no uploads.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 361,
+      "repo": "FavioVazquez/showtime",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "captions",
+        "claude-code",
+        "claude-code-plugin"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "hermes-personal-assistant",
+      "name": "hermes-personal-assistant",
+      "org": "100yenadmin",
+      "cat": "browseruse",
+      "tagline": "Your Hermes agent runs errands on the real sites, fills every field, and stop...",
+      "desc": "Your Hermes agent runs errands on the real sites, fills every field, and stops at the last button until you say yes.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 406,
+      "repo": "100yenadmin/hermes-personal-assistant",
+      "tags": [
+        "ai-agent",
+        "hermes",
+        "hermes-agent",
+        "hermes-plugin",
+        "personal-assistant"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "h3lite",
+      "name": "h3lite",
+      "org": "Rimagination",
+      "cat": "video",
+      "tagline": "用 MiniMax H3 和 ComfyUI 在本机生成有声视频。Codex skill for local text-to-video and imag...",
+      "desc": "用 MiniMax H3 和 ComfyUI 在本机生成有声视频。Codex skill for local text-to-video and image-to-video generation with synchronized audio.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 547,
+      "repo": "Rimagination/h3lite",
+      "tags": [
+        "codex-skill",
+        "comfyui",
+        "image-to-video",
+        "minimax-h3",
+        "text-to-video"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "droidpod",
+      "name": "droidpod",
+      "org": "HyunSeob",
+      "cat": "mcp",
+      "tagline": "Give your AI agent a real phone. Turn a spare Android into a remote MCP serve...",
+      "desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "license": "MIT",
+      "lang": "Java",
+      "stars": 678,
+      "repo": "HyunSeob/droidpod",
+      "tags": [
+        "accessibility",
+        "ai-agent",
+        "ai-agents",
+        "android",
+        "android-automation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ema-lightning",
+      "name": "ema-lightning",
+      "org": "canberk7",
+      "cat": "audio",
+      "tagline": "Tiny, fast and accurate Turkish text-to-speech. 8.6M parameters, 0.92% WER on...",
+      "desc": "Tiny, fast and accurate Turkish text-to-speech. 8.6M parameters, 0.92% WER on Freya-TR-Eval, first audio in ~4 ms and 1,300× real time on one GPU. Streams audio, batches many callers on one GPU, and runs offline on a GPU or CPU.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 331,
+      "repo": "canberk7/ema-lightning",
+      "tags": [
+        "pytorch",
+        "speech-synthesis",
+        "text-to-speech",
+        "tts",
+        "turkish"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "code2image-master",
+      "name": "code2image-master",
+      "org": "Correr-Zhou",
+      "cat": "image",
+      "tagline": "A powerful toolkit packaged as a Skill that lets coding agents turn your idea...",
+      "desc": "A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into hight-quality, editable artwork.",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 209,
+      "repo": "Correr-Zhou/code2image-master",
+      "tags": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "claude-code-skills",
+        "code-agent"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "scout",
+      "name": "scout",
+      "org": "outcrawlai",
+      "cat": "browseruse",
+      "tagline": "Scout: the open-source browser agent, by Outcrawl. Mirrored automatically fro...",
+      "desc": "Scout: the open-source browser agent, by Outcrawl. Mirrored automatically from Outcrawl's own repository.",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 665,
+      "repo": "outcrawlai/scout",
+      "tags": [
+        "ai-agent",
+        "browser-agent",
+        "browser-automation",
+        "cdp",
+        "llm"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "kettu",
+      "name": "Kettu",
+      "org": "KettuAI",
+      "cat": "coding",
+      "tagline": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding ...",
+      "desc": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+      "license": "AGPL-3.0",
+      "lang": "TypeScript",
+      "stars": 1597,
+      "repo": "KettuAI/Kettu",
+      "tags": [
+        "agent-client-protocol",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "relate",
+      "name": "relate",
+      "org": "relatedb",
+      "cat": "rag",
+      "tagline": "An embedded local, agent-native graph database supporting Cypher 25 written i...",
+      "desc": "An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem. By Neo4j.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 922,
+      "repo": "relatedb/relate",
+      "tags": [
+        "agent-memory",
+        "agent-sandbox-tools",
+        "agentic-ai",
+        "cypher",
+        "emedded-database"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "studypal",
+      "name": "studypal",
+      "org": "zjmdong",
+      "cat": "multimodal",
+      "tagline": "👆 Point at a step on paper, ask out loud, get a hint for that step. A nonint...",
+      "desc": "👆 Point at a step on paper, ask out loud, get a hint for that step. A nonintrusive multi-modal AI tutor · 会看纸面的无感多模态AI 学习伙伴",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 114,
+      "repo": "zjmdong/studypal",
+      "tags": [
+        "ai-tutor",
+        "computer-vision",
+        "deepseek",
+        "edtech",
+        "education"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "superior-skills",
+      "name": "superior-skills",
+      "org": "KodekaTeam",
+      "cat": "prompts",
+      "tagline": "Build smarter. Work superior. An opinionated rule set for AI coding agents to...",
+      "desc": "Build smarter. Work superior. An opinionated rule set for AI coding agents to create original interfaces, compelling content, and production-ready code.",
+      "license": "MIT",
+      "lang": "PowerShell",
+      "stars": 115,
+      "repo": "KodekaTeam/superior-skills",
+      "tags": [
+        "accessibility",
+        "agent-memory",
+        "agent-skill",
+        "agent-skills",
+        "agentic-ai"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "octopus-si-os",
+      "name": "Octopus-SI-OS",
+      "org": "miuuyy",
+      "cat": "agents",
+      "tagline": "A self-evolving agentic OS. A new architecture for agent execution, built on ...",
+      "desc": "A self-evolving agentic OS. A new architecture for agent execution, built on operating-system principles, with the harness as a path toward superintelligence.",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 1589,
+      "repo": "miuuyy/Octopus-SI-OS",
+      "tags": [
+        "agent-framework",
+        "agentic-os",
+        "ai-agents",
+        "chatgpt",
+        "codex"
+      ],
+      "status": "active",
+      "year": 2026
     }
   ]
 }
