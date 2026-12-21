@@ -1,32 +1,29 @@
 # TypeSafe catalog audit
 
-Last run: 2026-12-14T07:47:38.141Z
+Last run: 2026-12-21T07:36:25.716Z
 Reviewed this run: 50 / 50 requested (batch size 50)
-Catalog coverage: 378 / 1618 tools have been reviewed at least once
+Catalog coverage: 427 / 1842 tools have been reviewed at least once
 
-## 8 tool(s) flagged this run
+## 7 tool(s) flagged this run
 
-### Datasets (`hf-datasets`)
-- category mismatch: catalog says `frameworks`, model suggests `data` (confidence 0.98)
+### Screenpipe (`screenpipe`)
+- category mismatch: catalog says `browseruse`, model suggests `rag` (confidence 0.84)
 
-### Triton Inference Server (`triton-inference-server`)
-- category mismatch: catalog says `mlops`, model suggests `inference` (confidence 0.97)
+### nanochat (`nanochat`)
+- tagline may not reflect the description (noul 0.13)
 
-### Prompt Flow (`promptflow`)
-- category mismatch: catalog says `eval`, model suggests `mlops` (confidence 0.96)
+### Astron Agent (`astron-agent`)
+- possible license conflict (noul 0.57)
 
-### SWE-bench (`swe-bench`)
-- tagline may not reflect the description (noul 0.38)
+### Knowhere (`knowhere`)
+- category mismatch: catalog says `rag`, model suggests `docs` (confidence 0.98)
 
-### Helicone (`helicone`)
-- category mismatch: catalog says `eval`, model suggests `mlops` (confidence 0.78)
+### Nanobot (`nanobot`)
+- category mismatch: catalog says `assistants`, model suggests `agents` (confidence 0.79)
 
-### Tianshou (`tianshou`)
-- category mismatch: catalog says `robotics`, model suggests `frameworks` (confidence 0.93)
+### Swarms (`swarms`)
+- tagline may not reflect the description (noul 0.43)
 
-### MCP Gateway (`mcp-gateway`)
-- category mismatch: catalog says `mcp`, model suggests `mlops` (confidence 0.70)
-
-### VGGT (`vggt`)
-- tagline may not reflect the description (noul 0.36)
+### Eigent (`eigent`)
+- category mismatch: catalog says `agents`, model suggests `browseruse` (confidence 0.77)
 

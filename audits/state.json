@@ -1630,5 +1630,205 @@
   "claude-cookbooks": {
     "reviewedAt": "2026-12-14T07:47:38.140Z",
     "flagged": false
+  },
+  "gemini-cookbook": {
+    "reviewedAt": "2026-12-21T07:36:21.235Z",
+    "flagged": false
+  },
+  "deepseek-ocr": {
+    "reviewedAt": "2026-12-21T07:36:21.339Z",
+    "flagged": false
+  },
+  "inspect-ai": {
+    "reviewedAt": "2026-12-21T07:36:21.426Z",
+    "flagged": false
+  },
+  "pageindex": {
+    "reviewedAt": "2026-12-21T07:36:21.517Z",
+    "flagged": false
+  },
+  "agenticseek": {
+    "reviewedAt": "2026-12-21T07:36:21.602Z",
+    "flagged": false
+  },
+  "blender-mcp": {
+    "reviewedAt": "2026-12-21T07:36:21.701Z",
+    "flagged": false
+  },
+  "screenpipe": {
+    "reviewedAt": "2026-12-21T07:36:21.797Z",
+    "flagged": true
+  },
+  "nanochat": {
+    "reviewedAt": "2026-12-21T07:36:21.890Z",
+    "flagged": true
+  },
+  "eve": {
+    "reviewedAt": "2026-12-21T07:36:21.965Z",
+    "flagged": false
+  },
+  "omnivoice": {
+    "reviewedAt": "2026-12-21T07:36:22.053Z",
+    "flagged": false
+  },
+  "openstoryline": {
+    "reviewedAt": "2026-12-21T07:36:22.147Z",
+    "flagged": false
+  },
+  "astron-agent": {
+    "reviewedAt": "2026-12-21T07:36:22.238Z",
+    "flagged": true
+  },
+  "knowhere": {
+    "reviewedAt": "2026-12-21T07:36:22.332Z",
+    "flagged": true
+  },
+  "nanobot": {
+    "reviewedAt": "2026-12-21T07:36:22.425Z",
+    "flagged": true
+  },
+  "unlimited-ocr": {
+    "reviewedAt": "2026-12-21T07:36:22.519Z",
+    "flagged": false
+  },
+  "sensenova-u1": {
+    "reviewedAt": "2026-12-21T07:36:22.598Z",
+    "flagged": false
+  },
+  "oumi": {
+    "reviewedAt": "2026-12-21T07:36:22.694Z",
+    "flagged": false
+  },
+  "generic-agent": {
+    "reviewedAt": "2026-12-21T07:36:22.785Z",
+    "flagged": false
+  },
+  "omni-agent": {
+    "reviewedAt": "2026-12-21T07:36:22.881Z",
+    "flagged": false
+  },
+  "qwen3-omni": {
+    "reviewedAt": "2026-12-21T07:36:22.954Z",
+    "flagged": false
+  },
+  "bigset": {
+    "reviewedAt": "2026-12-21T07:36:23.033Z",
+    "flagged": false
+  },
+  "firecrawl-web-agent": {
+    "reviewedAt": "2026-12-21T07:36:23.130Z",
+    "flagged": false
+  },
+  "page-agent": {
+    "reviewedAt": "2026-12-21T07:36:23.209Z",
+    "flagged": false
+  },
+  "moss-tts": {
+    "reviewedAt": "2026-12-21T07:36:23.320Z",
+    "flagged": false
+  },
+  "longcat-video": {
+    "reviewedAt": "2026-12-21T07:36:23.399Z",
+    "flagged": false
+  },
+  "agentscope": {
+    "reviewedAt": "2026-12-21T07:36:23.533Z",
+    "flagged": false
+  },
+  "langroid": {
+    "reviewedAt": "2026-12-21T07:36:23.636Z",
+    "flagged": false
+  },
+  "swarms": {
+    "reviewedAt": "2026-12-21T07:36:23.717Z",
+    "flagged": true
+  },
+  "koog": {
+    "reviewedAt": "2026-12-21T07:36:23.819Z",
+    "flagged": false
+  },
+  "solace-agent-mesh": {
+    "reviewedAt": "2026-12-21T07:36:23.901Z",
+    "flagged": false
+  },
+  "upsonic": {
+    "reviewedAt": "2026-12-21T07:36:23.978Z",
+    "flagged": false
+  },
+  "baml": {
+    "reviewedAt": "2026-12-21T07:36:24.063Z",
+    "flagged": false
+  },
+  "eigent": {
+    "reviewedAt": "2026-12-21T07:36:24.145Z",
+    "flagged": true
+  },
+  "deepcode": {
+    "reviewedAt": "2026-12-21T07:36:24.242Z",
+    "flagged": false
+  },
+  "gptme": {
+    "reviewedAt": "2026-12-21T07:36:24.324Z",
+    "flagged": false
+  },
+  "lightpanda": {
+    "reviewedAt": "2026-12-21T07:36:24.420Z",
+    "flagged": false
+  },
+  "cua": {
+    "reviewedAt": "2026-12-21T07:36:24.509Z",
+    "flagged": false
+  },
+  "midscene": {
+    "reviewedAt": "2026-12-21T07:36:24.594Z",
+    "flagged": false
+  },
+  "robotgo": {
+    "reviewedAt": "2026-12-21T07:36:24.682Z",
+    "flagged": false
+  },
+  "fara": {
+    "reviewedAt": "2026-12-21T07:36:24.773Z",
+    "flagged": false
+  },
+  "easyspider": {
+    "reviewedAt": "2026-12-21T07:36:24.861Z",
+    "flagged": false
+  },
+  "langchain-chatchat": {
+    "reviewedAt": "2026-12-21T07:36:24.942Z",
+    "flagged": false
+  },
+  "rag-techniques": {
+    "reviewedAt": "2026-12-21T07:36:25.036Z",
+    "flagged": false
+  },
+  "memvid": {
+    "reviewedAt": "2026-12-21T07:36:25.125Z",
+    "flagged": false
+  },
+  "zvec": {
+    "reviewedAt": "2026-12-21T07:36:25.225Z",
+    "flagged": false
+  },
+  "jeecgboot": {
+    "reviewedAt": "2026-12-21T07:36:25.300Z",
+    "flagged": false
+  },
+  "coze-loop": {
+    "reviewedAt": "2026-12-21T07:36:25.438Z",
+    "flagged": false
+  },
+  "latitude-llm": {
+    "reviewedAt": "2026-12-21T07:36:25.517Z",
+    "flagged": false
+  },
+  "bifrost": {
+    "reviewedAt": "2026-12-21T07:36:25.619Z",
+    "flagged": false
+  },
+  "llm-gateway-mnfst": {
+    "reviewedAt": "2026-12-21T07:36:25.715Z",
+    "flagged": false
   }
 }
