@@ -65,18 +65,18 @@
   "acly/comfyui-tooling-nodes": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.41,
-    "stars": 685,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.42,
+    "stars": 686,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "adithyan-ak/agenthound": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.52,
-    "stars": 469,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.51,
+    "stars": 476,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "aenvo/muselink": {
     "kind": "category",
@@ -105,10 +105,10 @@
   "agent-of-empires/agent-of-empires": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.53,
-    "stars": 5377,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.37,
+    "stars": 5508,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "agentcontrol/agent-control": {
     "kind": "category",
@@ -121,10 +121,10 @@
   "agentgg-dev/agentgg": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.51,
-    "stars": 478,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.55,
+    "stars": 490,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "agenui/agenui": {
     "kind": "category",
@@ -289,10 +289,10 @@
   "andrew-babo/muse4ai": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.43,
-    "stars": 1871,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.41,
+    "stars": 2802,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "andrewngcanton-gif/mcp-superassistant-g": {
     "kind": "category",
@@ -662,10 +662,10 @@
   "carol-lyh/jeveration": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.56,
-    "stars": 279,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.5,
+    "stars": 364,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "ccch1mneyyy/dsh-go": {
     "kind": "category",
@@ -686,10 +686,10 @@
   "cerealaxis/nola-translator": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.23,
-    "stars": 362,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.21,
+    "stars": 370,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "ceyyy427/finathink": {
     "kind": "category",
@@ -777,6 +777,14 @@
     "stars": 301,
     "rejectedAt": "2026-12-14",
     "retryAfter": "2026-12-28"
+  },
+  "cloudflare/vibesdk": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.52,
+    "stars": 5510,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "codepawl/crucible": {
     "kind": "category",
@@ -1379,10 +1387,10 @@
   "google-research/google-research": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.52,
-    "stars": 39681,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.5,
+    "stars": 39865,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "google/adk-go": {
     "kind": "duplicate",
@@ -1698,10 +1706,10 @@
   "jiwoochris/artex-global": {
     "kind": "duplicate",
     "reason": "duplicate of artex",
-    "score": 0.91,
-    "stars": 4397,
-    "rejectedAt": "2026-11-22",
-    "retryAfter": "2026-12-22"
+    "score": 0.89,
+    "stars": 6767,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-21"
   },
   "jmanico/grim-prompter": {
     "kind": "category",
@@ -1794,10 +1802,10 @@
   "kenkaiii/roamies": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.5,
-    "stars": 574,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.45,
+    "stars": 677,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "kerlenton/bootgpt": {
     "kind": "category",
@@ -2065,10 +2073,10 @@
   "mancingr21-creator/telegram-channel-forwarder-ai": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.49,
+    "score": 0.47,
     "stars": 163,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "marcelroed/gigatoken": {
     "kind": "category",
@@ -2097,10 +2105,10 @@
   "masonmosen/muse-video-prompt-skill": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.59,
-    "stars": 670,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.52,
+    "stars": 1017,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "max-sixty/worktrunk": {
     "kind": "category",
@@ -2289,10 +2297,10 @@
   "mobiusquant/mobiusdm-console": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.21,
-    "stars": 270,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.16,
+    "stars": 713,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "mochidiffusion/mochidiffusion": {
     "kind": "category",
@@ -2503,10 +2511,10 @@
   "nobell001/yes-bd2": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.49,
-    "stars": 390,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.52,
+    "stars": 441,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "notinferred/keypaste": {
     "kind": "category",
@@ -2575,9 +2583,9 @@
     "kind": "category",
     "reason": "category confidence below threshold",
     "score": 0.59,
-    "stars": 2043,
-    "rejectedAt": "2026-12-06",
-    "retryAfter": "2026-12-20"
+    "stars": 2611,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "off-grid-ai/ogam": {
     "kind": "category",
@@ -2845,10 +2853,10 @@
   "polterguy/magic": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.45,
-    "stars": 1258,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.49,
+    "stars": 1264,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "prefecthq/fastmcp": {
     "kind": "duplicate",
@@ -2937,6 +2945,14 @@
     "stars": 173,
     "rejectedAt": "2026-12-15",
     "retryAfter": "2026-12-29"
+  },
+  "r3gm/sonitranslate": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.5,
+    "stars": 1440,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "rainbowluocs/gamer": {
     "kind": "category",
@@ -3664,6 +3680,14 @@
     "rejectedAt": "2026-12-05",
     "retryAfter": "2027-01-04"
   },
+  "tuanminh26596/genshin-helper": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.57,
+    "stars": 152,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
+  },
   "tubelabhq/youtube-research-skills": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -3703,6 +3727,14 @@
     "stars": 2153,
     "rejectedAt": "2026-11-28",
     "retryAfter": "2026-12-12"
+  },
+  "ubronies/rustshoter": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.45,
+    "stars": 252,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "uclanlp/openvlharness": {
     "kind": "category",
@@ -4010,10 +4042,10 @@
   "white-yc/pixelmatte": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.53,
-    "stars": 176,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.55,
+    "stars": 196,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "whitecircle/rise": {
     "kind": "category",
@@ -4202,10 +4234,10 @@
   "yail259/frankensurf": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.51,
-    "stars": 124,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.53,
+    "stars": 128,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "yanwenkun/comfyui-windows-portable": {
     "kind": "category",
@@ -4222,6 +4254,14 @@
     "stars": 9812,
     "rejectedAt": "2026-12-18",
     "retryAfter": "2027-01-01"
+  },
+  "yaojingang/aichat": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.56,
+    "stars": 239,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "yifanzhang-pro/deep-delta-learning": {
     "kind": "category",
@@ -4290,10 +4330,10 @@
   "yvgude/lean-ctx": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.43,
-    "stars": 3976,
-    "rejectedAt": "2026-12-08",
-    "retryAfter": "2026-12-22"
+    "score": 0.41,
+    "stars": 3996,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-05"
   },
   "zafer-liu/hivedock": {
     "kind": "category",
@@ -4366,6 +4406,14 @@
     "stars": 230,
     "rejectedAt": "2026-12-11",
     "retryAfter": "2026-12-25"
+  },
+  "zhu-j-faceonlive/diffusers.js": {
+    "kind": "duplicate",
+    "reason": "duplicate of diffusers",
+    "score": 0.75,
+    "stars": 178,
+    "rejectedAt": "2026-12-22",
+    "retryAfter": "2027-01-21"
   },
   "zhulinsen/daily_stock_analysis": {
     "kind": "category",
