@@ -437,7 +437,7 @@
       "license": "Apache-2.0",
       "lang": "Python",
       "stars": 27195,
-      "repo": "OpenBMB/MiniCPM-V",
+      "repo": "OpenBMB/MiniCPM-o",
       "tags": [
         "vlm",
         "edge",
@@ -22777,7 +22777,7 @@
       "license": "AGPL-3.0",
       "lang": "C++",
       "stars": 1021,
-      "repo": "cutetailbud/ff-ruyijs",
+      "repo": "cutetailbud/ruyijs",
       "tags": [
         "anti-bot",
         "automation",
@@ -32214,7 +32214,7 @@
       "license": "GPL-3.0",
       "lang": "Python",
       "stars": 163,
-      "repo": "alinuo666/ComfyUI-Banzhang-All",
+      "repo": "banzhangcaptain/ComfyUI-Banzhang-All",
       "tags": [
         "ai-video",
         "audio-to-video",
