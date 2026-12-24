@@ -106,7 +106,7 @@ findings.push(...checkDependabot(prs, now));
 checks.push(`Alert issues and Dependabot PRs on ${repo}`);
 
 // Security: known advisories.
-findings.push(...checkAdvisories(npmAudit(['--omit=dev']).metadata?.vulnerabilities, npmAudit([]).metadata?.vulnerabilities));
+findings.push(...checkAdvisories(npmAudit(['--omit=dev'])?.metadata?.vulnerabilities, npmAudit([])?.metadata?.vulnerabilities));
 checks.push('npm audit, production and all dependencies');
 
 // Deprecation: entries that say they are retired upstream.
