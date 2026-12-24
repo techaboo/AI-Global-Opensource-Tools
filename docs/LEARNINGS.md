@@ -4,6 +4,12 @@ Verified problems found in this repository and the guard that now exists. Add an
 entry when a defect reaches `main` or a session is misled. Newest first. Record
 only what was observed; mark anything else as unconfirmed.
 
+## 2026-12-24: new advisories blocked every bot PR again
+
+| Observed | Cause | Guard |
+| --- | --- | --- |
+| Catalog updates and rename syncs stopped merging after 2026-12-21; PRs #153 and #155 failed CI | New advisories (high: `parse5`, GHSA-wp8c-jm64-5g84) made `npm audit --audit-level=high` fail | Lockfile refreshed with `npm audit fix`. No automated guard: this also happened on 2026-12-03 |
+
 ## 2026-12-18: baseline audit
 
 | Observed | Cause | Guard |
