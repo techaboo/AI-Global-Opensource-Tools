@@ -58,6 +58,9 @@ describe('checkLiveSite', () => {
   it('flags a deploy with the same number of tools but a different catalog', () => {
     expect(checkLiveSite({ catalogHash: 'old', toolCount: 5, statsGeneratedAt: daysAgo(0.05) }, main, NOW)).toHaveLength(1);
   });
+  it('flags a stats timestamp that cannot be parsed', () => {
+    expect(checkLiveSite({ catalogHash: 'abc', toolCount: 5, statsGeneratedAt: 'soon' }, main, NOW)).toHaveLength(1);
+  });
   it('flags an unreadable site', () => {
     expect(checkLiveSite(null, main, NOW)[0].priority).toBe('High');
   });

@@ -43,7 +43,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          number="$(gh issue list --state open --limit 100 --json number,body \
+          number="$(gh issue list --state open --limit 1000 --json number,body \
             --jq '[.[] | select(.body | contains("<!-- site-audit -->"))][0].number // empty')"
           if [ -n "$number" ]; then
             gh issue edit "$number" --body-file site-audit.md

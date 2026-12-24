@@ -62,7 +62,7 @@ export function checkLiveSite(meta, catalog, now = Date.now()) {
     findings.push({ area: 'Autonomy', priority: 'High', title: `Live site is not serving the catalog on main (live: ${meta.toolCount} tools, main: ${catalog.toolCount})`, detail: `live catalogHash ${meta.catalogHash}\nmain catalogHash ${catalog.hash}`, fix: 'Run "Deploy to GitHub Pages" on main and check why the last merge did not deploy.' });
   }
   const age = meta.statsGeneratedAt ? now - Date.parse(meta.statsGeneratedAt) : Infinity;
-  if (age > 6 * 3_600_000) {
+  if (!(age <= 6 * 3_600_000)) { // an unparseable timestamp gives NaN, which must be flagged
     findings.push({ area: 'AI ratings', priority: 'High', title: 'Live star stats are more than 6 hours old', detail: `statsGeneratedAt: ${meta.statsGeneratedAt ?? 'none'}`, fix: 'Check the hourly "Refresh live GitHub stats" workflow.' });
   }
   return findings;

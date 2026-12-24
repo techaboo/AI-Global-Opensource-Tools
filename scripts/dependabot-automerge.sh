@@ -71,5 +71,9 @@ fi
 echo "PAT missing or rejected; merging with the built-in token."
 merge
 # The built-in token's merge triggers no push workflows: start the deploy here.
-gh workflow run deploy-pages.yml --repo "$repo" --ref main
+for attempt in 1 2 3; do
+  gh workflow run deploy-pages.yml --repo "$repo" --ref main && break
+  [ "$attempt" = 3 ] && { echo "::error::PR #$pr merged, but the Pages deploy could not be started."; exit 1; }
+  sleep 10
+done
 echo "PR #$pr merged; Pages deploy started."

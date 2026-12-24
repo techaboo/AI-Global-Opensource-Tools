@@ -170,7 +170,7 @@ describe('open-bot-pr.sh', () => {
 });
 
 // Runs dependabot-automerge.sh against a stub gh that answers from env vars.
-function runAutomerge({ pr = '7', message = '', patOk = '1', pat = 'pat-token' } = {}) {
+function runAutomerge({ pr = '7', message = '', patOk = '1', pat = 'pat-token', dispatchFails = 0 } = {}) {
   const bin = mkdtempSync(join(tmpdir(), 'automerge-'));
   const log = join(bin, 'calls.log');
   writeFileSync(join(bin, 'gh'), `#!/usr/bin/env bash
@@ -180,16 +180,19 @@ case "$*" in
   *"--jq .commit.message"*) printf '%s\\n' "$STUB_MESSAGE" ;;
   "pr merge"*) [ "$GH_TOKEN" = fallback-token ] || [ "$STUB_PAT_OK" = 1 ] || exit 1 ;;
 esac
+case "$*" in "workflow run"*) [ "$(grep -c 'workflow run' "$STUB_LOG")" -gt "$STUB_DISPATCH_FAILS" ] || exit 1 ;; esac
 exit 0
 `);
+  writeFileSync(join(bin, 'sleep'), '#!/usr/bin/env bash\n');
   chmodSync(join(bin, 'gh'), 0o755);
+  chmodSync(join(bin, 'sleep'), 0o755);
   try {
     const script = 'stubs="$(cygpath -u "$STUBS" 2>/dev/null || echo "$STUBS")"; export STUB_LOG="$stubs/calls.log"; '
       + 'PATH="$stubs:$PATH" bash scripts/dependabot-automerge.sh';
     const result = spawnSync('bash', ['-c', script], {
       cwd: ROOT, encoding: 'utf8',
       env: { ...process.env, STUBS: bin, HEAD_SHA: 'a'.repeat(40), GITHUB_REPOSITORY: 'o/r', PAT: pat, FALLBACK: 'fallback-token',
-        STUB_PR: pr, STUB_MESSAGE: message, STUB_PAT_OK: patOk },
+        STUB_PR: pr, STUB_MESSAGE: message, STUB_PAT_OK: patOk, STUB_DISPATCH_FAILS: String(dispatchFails) },
     });
     let calls = '';
     try { calls = readFileSync(log, 'utf8'); } catch { /* no calls */ }
@@ -225,6 +228,15 @@ describe('dependabot-automerge.sh', () => {
     expect(status, output).toBe(0);
     expect(calls).toContain('gh[fallback-token] pr merge 7');
     expect(calls).toContain('gh[fallback-token] workflow run deploy-pages.yml --repo o/r --ref main');
+  });
+
+  it('retries a failed deploy dispatch, and fails the run when it never succeeds', () => {
+    const once = runAutomerge({ message: meta('patch'), pat: '', dispatchFails: 1 });
+    expect(once.status, once.output).toBe(0);
+    expect(once.calls.match(/workflow run/g)).toHaveLength(2);
+    const always = runAutomerge({ message: meta('patch'), pat: '', dispatchFails: 9 });
+    expect(always.status).not.toBe(0);
+    expect(always.calls.match(/workflow run/g)).toHaveLength(3);
   });
 
   it('falls back when no PAT is set', () => {
