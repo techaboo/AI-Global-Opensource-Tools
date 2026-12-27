@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-26",
+  "snapshotDate": "2026-12-27",
   "categories": [
     {
       "id": "models",
@@ -6107,25 +6107,6 @@
         "distributed"
       ],
       "hot": true,
-      "status": "active",
-      "year": 2024
-    },
-    {
-      "id": "llmc",
-      "name": "llm.c",
-      "org": "Andrej Karpathy",
-      "cat": "finetune",
-      "tagline": "GPT-2 training in raw C/CUDA",
-      "desc": "LLM pretraining stripped to simple C/CUDA for clarity and speed — a companion to nanoGPT for people who want zero Python in the hot loop.",
-      "license": "MIT",
-      "lang": "C",
-      "stars": 31547,
-      "repo": "karpathy/llm.c",
-      "tags": [
-        "pretrain",
-        "cuda",
-        "education"
-      ],
       "status": "active",
       "year": 2024
     },
@@ -40183,6 +40164,636 @@
         "claude-code",
         "claude-code-skills",
         "codex"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "k-graph-saas",
+      "name": "k-graph-saas",
+      "org": "KrisWuli006",
+      "cat": "rag",
+      "tagline": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化...",
+      "desc": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 947,
+      "repo": "KrisWuli006/k-graph-saas",
+      "tags": [
+        "document-qa",
+        "entity-extraction",
+        "graph-visualization",
+        "graphrag",
+        "hybrid-search"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "agentic-security",
+      "name": "agentic_security",
+      "org": "msoedov",
+      "cat": "guardrails",
+      "tagline": "Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪",
+      "desc": "Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 2099,
+      "repo": "msoedov/agentic_security",
+      "tags": [
+        "agent-framework",
+        "agent-security",
+        "ai-red-team",
+        "llm-evaluation",
+        "llm-evaluation-framework"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "design-extract",
+      "name": "design-extract",
+      "org": "Manavarya09",
+      "cat": "mcp",
+      "tagline": "Extract any website's complete design system with one command. DTCG tokens, s...",
+      "desc": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 5428,
+      "repo": "Manavarya09/design-extract",
+      "tags": [
+        "accessibility",
+        "agent-skill",
+        "ai",
+        "chrome-extension",
+        "claude-code-plugin"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "judge-checker",
+      "name": "judge-checker",
+      "org": "Ade-Adeleke",
+      "cat": "eval",
+      "tagline": "Every eval tool asks an LLM for a score. judge-checker tells you whether to b...",
+      "desc": "Every eval tool asks an LLM for a score. judge-checker tells you whether to believe it, and corrects the scores it produces.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 170,
+      "repo": "Ade-Adeleke/judge-checker",
+      "tags": [
+        "evals",
+        "evaluation-framework",
+        "judge",
+        "llm",
+        "llm-agents"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "openpersongs",
+      "name": "OpenPersonGS",
+      "org": "justianbuilds",
+      "cat": "threed",
+      "tagline": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portr...",
+      "desc": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 185,
+      "repo": "justianbuilds/OpenPersonGS",
+      "tags": [
+        "3d-avatar",
+        "3d-gaussian-splatting",
+        "3dgs",
+        "ai-agents",
+        "codex-skill"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "agent-teams-ai",
+      "name": "agent-teams-ai",
+      "org": "777genius",
+      "cat": "agents",
+      "tagline": "You're the boss. Set a goal, organize AI agents into teams, assign roles and ...",
+      "desc": "You're the boss. Set a goal, organize AI agents into teams, assign roles and decide how they communicate. Teams can coordinate directly. Ask your leads for results, blockers and decisions that need you. Free, open-source desktop app for Claude Code, Codex, OpenCode and more. 300+ models, 200+ providers, free models with no sign-up.",
+      "license": "AGPL-3.0",
+      "lang": "TypeScript",
+      "stars": 2700,
+      "repo": "777genius/agent-teams-ai",
+      "tags": [
+        "agent-orchestration",
+        "agent-teams",
+        "agent-to-agent",
+        "ai-agents",
+        "claude"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "skyfall",
+      "name": "skyfall",
+      "org": "PycKamil",
+      "cat": "browseruse",
+      "tagline": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It...",
+      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "license": "MIT",
+      "lang": "Swift",
+      "stars": 3113,
+      "repo": "PycKamil/skyfall",
+      "tags": [
+        "ai",
+        "apple-silicon",
+        "computer-use",
+        "desktop-automation",
+        "litert-lm"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "youtube-automation-agent",
+      "name": "youtube-automation-agent",
+      "org": "darkzOGx",
+      "cat": "video",
+      "tagline": "Self-hosted YouTube automation and AI video generator. Turn a topic, article ...",
+      "desc": "Self-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated videos and Shorts with captions, thumbnails and YouTube SEO. Review scenes, schedule uploads and learn from analytics. Works with Ollama, Gemini and OpenAI. Dashboard, CLI and MCP server.",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 5857,
+      "repo": "darkzOGx/youtube-automation-agent",
+      "tags": [
+        "ai-agents",
+        "ai-video-generator",
+        "content-automation",
+        "content-creation",
+        "faceless-youtube"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "bitterbot-desktop",
+      "name": "bitterbot-desktop",
+      "org": "Bitterbot-AI",
+      "cat": "agents",
+      "tagline": "Bitterbot - a mesh of agents that turns shared experience into collective cap...",
+      "desc": "Bitterbot - a mesh of agents that turns shared experience into collective capability.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 2489,
+      "repo": "Bitterbot-AI/bitterbot-desktop",
+      "tags": [
+        "a2a-protocol",
+        "agent-economy",
+        "agent-memory",
+        "ai-agent",
+        "chatbot"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "blooddb",
+      "name": "BloodDB",
+      "org": "0xkernveil",
+      "cat": "vectordb",
+      "tagline": "Git for local data & AI agent memory — single-file versioned database with br...",
+      "desc": "Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 108,
+      "repo": "0xkernveil/BloodDB",
+      "tags": [
+        "agent-memory",
+        "ai-agents",
+        "blood-lang",
+        "cli",
+        "copy-on-write"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "skillshield",
+      "name": "skillshield",
+      "org": "skillshield-hq",
+      "cat": "guardrails",
+      "tagline": "Security scanner for AI agent skills. Flags known prompt-injection, data-exfi...",
+      "desc": "Security scanner for AI agent skills. Flags known prompt-injection, data-exfiltration and malicious-payload patterns before you install",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 515,
+      "repo": "skillshield-hq/skillshield",
+      "tags": [
+        "agent-skills",
+        "ai-safety",
+        "ai-security",
+        "anthropic",
+        "claude"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "webcmd",
+      "name": "webcmd",
+      "org": "agentrhq",
+      "cat": "browseruse",
+      "tagline": "Self-learning agent browser",
+      "desc": "Self-learning agent browser",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 2822,
+      "repo": "agentrhq/webcmd",
+      "tags": [
+        "ai-agents",
+        "browser-automation",
+        "browser-use",
+        "cli",
+        "developer-tools"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "kaeso",
+      "name": "kaeso",
+      "org": "logicplanes",
+      "cat": "mlops",
+      "tagline": "Kaeso - open-source self-hosted AI gateway in Rust (MIT). One API for OpenAI,...",
+      "desc": "Kaeso - open-source self-hosted AI gateway in Rust (MIT). One API for OpenAI, Anthropic, Gemini, and local models with hard budgets, fallbacks, SSO, and MCP portal.",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 108,
+      "repo": "logicplanes/kaeso",
+      "tags": [
+        "ai-gateway",
+        "anthropic",
+        "gemini",
+        "helm",
+        "kaeso"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ome",
+      "name": "ome",
+      "org": "ome-projects",
+      "cat": "mlops",
+      "tagline": "Open Model Engine (OME) — Kubernetes operator for LLM serving, GPU scheduling...",
+      "desc": "Open Model Engine (OME) — Kubernetes operator for LLM serving, GPU scheduling, and model lifecycle management. Works with SGLang, vLLM, TensorRT-LLM, and Triton",
+      "license": "Apache-2.0",
+      "lang": "Go",
+      "stars": 532,
+      "repo": "ome-projects/ome",
+      "tags": [
+        "deepseek",
+        "k8s",
+        "kimi-k2",
+        "llama",
+        "llm"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "vidarc",
+      "name": "vidarc",
+      "org": "wj-sidiss",
+      "cat": "video",
+      "tagline": "Vidarc — konudan bitmiş videoya",
+      "desc": "Vidarc — konudan bitmiş videoya",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 304,
+      "repo": "wj-sidiss/vidarc",
+      "tags": [
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "codex",
+        "content-creation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "qengine",
+      "name": "QEngine",
+      "org": "bpx03",
+      "cat": "inference",
+      "tagline": "Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux ...",
+      "desc": "Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.",
+      "license": "MIT",
+      "lang": "C++",
+      "stars": 384,
+      "repo": "bpx03/QEngine",
+      "tags": [
+        "anthropic-api",
+        "cuda",
+        "deepseek",
+        "glm",
+        "gpt-oss"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "cohere-metal",
+      "name": "cohere-metal",
+      "org": "BradleyFarquharson",
+      "cat": "audio",
+      "tagline": "Cohere Transcribe 2.0 Nano on hand-written Metal kernels: about 400x real tim...",
+      "desc": "Cohere Transcribe 2.0 Nano on hand-written Metal kernels: about 400x real time on an M5 Pro, the same accuracy as Cohere's own code, word timestamps, and an optional 200 MB model.",
+      "license": "MIT",
+      "lang": "Swift",
+      "stars": 244,
+      "repo": "BradleyFarquharson/cohere-metal",
+      "tags": [
+        "apple-silicon",
+        "asr",
+        "cohere",
+        "metal",
+        "speech-recognition"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "tabularis",
+      "name": "tabularis",
+      "org": "TabularisDB",
+      "cat": "mcp",
+      "tagline": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and Postg...",
+      "desc": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets AI agents explore schemas and run queries, with approval required for writes by default.",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 5848,
+      "repo": "TabularisDB/tabularis",
+      "tags": [
+        "ai-agent",
+        "ai-assistant",
+        "cross-platform",
+        "database-client",
+        "database-gui"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "mcp-superassistant-g",
+      "name": "MCP-SuperAssistant-G",
+      "org": "andrewngcanton-gif",
+      "cat": "coding",
+      "tagline": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/e...",
+      "desc": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+      "license": "GPL-3.0",
+      "lang": "TypeScript",
+      "stars": 1089,
+      "repo": "andrewngcanton-gif/MCP-SuperAssistant-G",
+      "tags": [
+        "ai-agent",
+        "aistudio",
+        "argon",
+        "assistant",
+        "carbon"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "infercrane",
+      "name": "infercrane",
+      "org": "infercrane",
+      "cat": "inference",
+      "tagline": "Same model, less compute, proven on your own traffic. Open-source optimizer f...",
+      "desc": "Same model, less compute, proven on your own traffic. Open-source optimizer for open-weight models on your own GPUs: every serving change measured against your current setup, confirmed on fresh servers, answers checked, rolled out with a fallback.",
+      "license": "Apache-2.0",
+      "lang": "Go",
+      "stars": 333,
+      "repo": "infercrane/infercrane",
+      "tags": [
+        "ai-infrastructure",
+        "aws",
+        "benchmarking",
+        "gcp",
+        "golang"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "arara-voice",
+      "name": "Arara-voice",
+      "org": "davimatosms",
+      "cat": "audio",
+      "tagline": "Ditado por voz grátis, open source e 100% local para português do Brasil (Win...",
+      "desc": "Ditado por voz grátis, open source e 100% local para português do Brasil (Windows e macOS). Whisper no seu computador: aperte o atalho, fale e o texto é colado no cursor. Free offline voice typing / speech-to-text.",
+      "license": "MIT",
+      "lang": "Java",
+      "stars": 207,
+      "repo": "davimatosms/Arara-voice",
+      "tags": [
+        "ai-agents",
+        "brasil",
+        "brazilian-portuguese",
+        "claude-code",
+        "dictation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "agent-second-brain",
+      "name": "agent-second-brain",
+      "org": "smixs",
+      "cat": "assistants",
+      "tagline": "An always-on second brain you talk to. Voice notes in Telegram → typed, linke...",
+      "desc": "An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 24/7 on the Claude subscription you already have.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 546,
+      "repo": "smixs/agent-second-brain",
+      "tags": [
+        "ai-agents",
+        "ai-automation",
+        "claude",
+        "claude-code",
+        "ebbinghaus"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "paperbat",
+      "name": "paperbat",
+      "org": "TargetZero1",
+      "cat": "docs",
+      "tagline": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Lept...",
+      "desc": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 860,
+      "repo": "TargetZero1/paperbat",
+      "tags": [
+        "adobe-acrobat",
+        "adobe-acrobat-alternative",
+        "cli",
+        "desktop-app",
+        "hayro"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "factpack",
+      "name": "factpack",
+      "org": "Horace-Maxwell",
+      "cat": "assistants",
+      "tagline": "📰 Your personal daily news briefing agent. Choose the topics; it reads the s...",
+      "desc": "📰 Your personal daily news briefing agent. Choose the topics; it reads the sources and writes one short edition, checked against them, in its own app or your chat. Self-hosted, free to start. | 个人每日新闻简报助手",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 277,
+      "repo": "Horace-Maxwell/factpack",
+      "tags": [
+        "agent-skills",
+        "ai",
+        "ai-agent",
+        "ai-news",
+        "briefing"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "nablapo",
+      "name": "NablaPO",
+      "org": "sailab-ai",
+      "cat": "robotics",
+      "tagline": "∇PO: a first-order RL library that learns policies from exact simulator gradi...",
+      "desc": "∇PO: a first-order RL library that learns policies from exact simulator gradients",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 120,
+      "repo": "sailab-ai/NablaPO",
+      "tags": [
+        "differentiable-simulation",
+        "first-order-optimization",
+        "humanoid",
+        "jax",
+        "motion-tracking"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "antigravity-agy-cmd",
+      "name": "Antigravity-agy-cmd",
+      "org": "zou172866",
+      "cat": "coding",
+      "tagline": "Google Antigravity Desktop/IDE plugin: task-based command and multi-agent rou...",
+      "desc": "Google Antigravity Desktop/IDE plugin: task-based command and multi-agent routing, auto Boost for approved plans and hard debugging, read-only stuck recovery, anti-bypass plan guard, Stop-hook auto-retry, and right-hand panel | Google Antigravity 桌面端/IDE 插件：按任务自动路由内置指令与多智能体，对已批准计划与疑难排查自动派工 Boost 、卡壳时换视角只读排查，只读模式防绕过审批，Stop 钩子测试未过自动续跑，右侧控制面板",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 101,
+      "repo": "zou172866/Antigravity-agy-cmd",
+      "tags": [
+        "ai-agent",
+        "ai-coding",
+        "antigravity",
+        "antigravity-plugin",
+        "auto-retry"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "memora",
+      "name": "memora",
+      "org": "agentic-box",
+      "cat": "rag",
+      "tagline": "Give your AI agents persistent, collective memory — with deduplicating absorb...",
+      "desc": "Give your AI agents persistent, collective memory — with deduplicating absorb, supersession lineage, semantic search, and a graph UI. Speaks MCP.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 760,
+      "repo": "agentic-box/memora",
+      "tags": [
+        "agent-memory",
+        "ai-agent",
+        "claude",
+        "claude-code",
+        "cloudflare-d1"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "atlas",
+      "name": "atlas",
+      "org": "sunwenzhe-git",
+      "cat": "workflow",
+      "tagline": "Project Harness: repository-level workflow & gate governance for AI-assisted ...",
+      "desc": "Project Harness: repository-level workflow & gate governance for AI-assisted coding (atlas-project-harness).",
+      "license": "Apache-2.0",
+      "lang": "HTML",
+      "stars": 442,
+      "repo": "sunwenzhe-git/atlas",
+      "tags": [
+        "agent-harness",
+        "ai-coding",
+        "atlas",
+        "e2e-testing",
+        "harness-engineering"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "quantdinger",
+      "name": "QuantDinger",
+      "org": "OpenByteInc",
+      "cat": "agents",
+      "tagline": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Py...",
+      "desc": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 14696,
+      "repo": "OpenByteInc/QuantDinger",
+      "tags": [
+        "agentic-ai",
+        "ai-agents",
+        "backtesting",
+        "crypto",
+        "finance"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "qwendive",
+      "name": "QwenDive",
+      "org": "SSS-Sunshine",
+      "cat": "browseruse",
+      "tagline": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qw...",
+      "desc": "Full-duplex edge-speech + vision + Windows UIA desktop co-pilot powered by Qwen4-35B-A3B-FP8",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 209,
+      "repo": "SSS-Sunshine/QwenDive",
+      "tags": [
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-copilot",
+        "full-duplex",
+        "multimodal"
       ],
       "status": "active",
       "year": 2026
