@@ -1830,5 +1830,205 @@
   "llm-gateway-mnfst": {
     "reviewedAt": "2026-12-21T07:36:25.715Z",
     "flagged": false
+  },
+  "semantic-router": {
+    "reviewedAt": "2026-12-28T07:36:18.678Z",
+    "flagged": false
+  },
+  "blenderproc": {
+    "reviewedAt": "2026-12-28T07:36:18.729Z",
+    "flagged": false
+  },
+  "sdv": {
+    "reviewedAt": "2026-12-28T07:36:18.825Z",
+    "flagged": false
+  },
+  "kiln": {
+    "reviewedAt": "2026-12-28T07:36:18.872Z",
+    "flagged": true
+  },
+  "unilm": {
+    "reviewedAt": "2026-12-28T07:36:18.917Z",
+    "flagged": false
+  },
+  "unstract": {
+    "reviewedAt": "2026-12-28T07:36:18.963Z",
+    "flagged": false
+  },
+  "deepdoctection": {
+    "reviewedAt": "2026-12-28T07:36:19.014Z",
+    "flagged": false
+  },
+  "pythonrobotics": {
+    "reviewedAt": "2026-12-28T07:36:19.064Z",
+    "flagged": false
+  },
+  "embodied-ai-guide": {
+    "reviewedAt": "2026-12-28T07:36:19.111Z",
+    "flagged": false
+  },
+  "wechaty": {
+    "reviewedAt": "2026-12-28T07:36:19.179Z",
+    "flagged": true
+  },
+  "chattts": {
+    "reviewedAt": "2026-12-28T07:36:19.224Z",
+    "flagged": false
+  },
+  "voxcpm": {
+    "reviewedAt": "2026-12-28T07:36:19.269Z",
+    "flagged": false
+  },
+  "mockingbird": {
+    "reviewedAt": "2026-12-28T07:36:19.313Z",
+    "flagged": false
+  },
+  "index-tts": {
+    "reviewedAt": "2026-12-28T07:36:19.359Z",
+    "flagged": false
+  },
+  "handy": {
+    "reviewedAt": "2026-12-28T07:36:19.406Z",
+    "flagged": false
+  },
+  "meetily": {
+    "reviewedAt": "2026-12-28T07:36:19.462Z",
+    "flagged": false
+  },
+  "mcp-for-beginners": {
+    "reviewedAt": "2026-12-28T07:36:19.519Z",
+    "flagged": false
+  },
+  "unity-mcp": {
+    "reviewedAt": "2026-12-28T07:36:19.578Z",
+    "flagged": false
+  },
+  "prime-agent": {
+    "reviewedAt": "2026-12-28T07:36:19.638Z",
+    "flagged": false
+  },
+  "z-image": {
+    "reviewedAt": "2026-12-28T07:36:19.690Z",
+    "flagged": false
+  },
+  "rf-detr": {
+    "reviewedAt": "2026-12-28T07:36:19.737Z",
+    "flagged": true
+  },
+  "moondream": {
+    "reviewedAt": "2026-12-28T07:36:19.789Z",
+    "flagged": false
+  },
+  "rlinf": {
+    "reviewedAt": "2026-12-28T07:36:19.835Z",
+    "flagged": false
+  },
+  "skyrl": {
+    "reviewedAt": "2026-12-28T07:36:19.881Z",
+    "flagged": false
+  },
+  "git-mcp": {
+    "reviewedAt": "2026-12-28T07:36:19.929Z",
+    "flagged": false
+  },
+  "ii-agent": {
+    "reviewedAt": "2026-12-28T07:36:19.975Z",
+    "flagged": false
+  },
+  "ernie": {
+    "reviewedAt": "2026-12-28T07:36:20.036Z",
+    "flagged": false
+  },
+  "stablelm": {
+    "reviewedAt": "2026-12-28T07:36:20.083Z",
+    "flagged": false
+  },
+  "gpt-neox": {
+    "reviewedAt": "2026-12-28T07:36:20.141Z",
+    "flagged": true
+  },
+  "kimi-vl": {
+    "reviewedAt": "2026-12-28T07:36:20.188Z",
+    "flagged": false
+  },
+  "mistral-rs": {
+    "reviewedAt": "2026-12-28T07:36:20.237Z",
+    "flagged": false
+  },
+  "mnn": {
+    "reviewedAt": "2026-12-28T07:36:20.283Z",
+    "flagged": false
+  },
+  "executorch": {
+    "reviewedAt": "2026-12-28T07:36:20.331Z",
+    "flagged": false
+  },
+  "julep": {
+    "reviewedAt": "2026-12-28T07:36:20.377Z",
+    "flagged": false
+  },
+  "plandex": {
+    "reviewedAt": "2026-12-28T07:36:20.425Z",
+    "flagged": false
+  },
+  "repomix": {
+    "reviewedAt": "2026-12-28T07:36:20.473Z",
+    "flagged": false
+  },
+  "cowagent": {
+    "reviewedAt": "2026-12-28T07:36:20.524Z",
+    "flagged": false
+  },
+  "wrenai": {
+    "reviewedAt": "2026-12-28T07:36:20.572Z",
+    "flagged": false
+  },
+  "qanything": {
+    "reviewedAt": "2026-12-28T07:36:20.618Z",
+    "flagged": false
+  },
+  "maxkb": {
+    "reviewedAt": "2026-12-28T07:36:20.667Z",
+    "flagged": false
+  },
+  "trafilatura": {
+    "reviewedAt": "2026-12-28T07:36:20.713Z",
+    "flagged": true
+  },
+  "spider": {
+    "reviewedAt": "2026-12-28T07:36:20.763Z",
+    "flagged": false
+  },
+  "airflow": {
+    "reviewedAt": "2026-12-28T07:36:20.818Z",
+    "flagged": true
+  },
+  "dagster": {
+    "reviewedAt": "2026-12-28T07:36:20.865Z",
+    "flagged": true
+  },
+  "huginn": {
+    "reviewedAt": "2026-12-28T07:36:20.911Z",
+    "flagged": false
+  },
+  "sd-webui-forge": {
+    "reviewedAt": "2026-12-28T07:36:20.959Z",
+    "flagged": true
+  },
+  "ai-toolkit": {
+    "reviewedAt": "2026-12-28T07:36:21.013Z",
+    "flagged": true
+  },
+  "framepack": {
+    "reviewedAt": "2026-12-28T07:36:21.062Z",
+    "flagged": false
+  },
+  "colmap": {
+    "reviewedAt": "2026-12-28T07:36:21.105Z",
+    "flagged": false
+  },
+  "meshroom": {
+    "reviewedAt": "2026-12-28T07:36:21.152Z",
+    "flagged": false
   }
 }

@@ -1,29 +1,35 @@
 # TypeSafe catalog audit
 
-Last run: 2026-12-21T07:36:25.716Z
+Last run: 2026-12-28T07:36:21.152Z
 Reviewed this run: 50 / 50 requested (batch size 50)
-Catalog coverage: 427 / 1842 tools have been reviewed at least once
+Catalog coverage: 476 / 2003 tools have been reviewed at least once
 
-## 7 tool(s) flagged this run
+## 9 tool(s) flagged this run
 
-### Screenpipe (`screenpipe`)
-- category mismatch: catalog says `browseruse`, model suggests `rag` (confidence 0.84)
+### Kiln (`kiln`)
+- category mismatch: catalog says `finetune`, model suggests `eval` (confidence 0.75)
 
-### nanochat (`nanochat`)
-- tagline may not reflect the description (noul 0.13)
+### Wechaty (`wechaty`)
+- category mismatch: catalog says `assistants`, model suggests `agents` (confidence 0.74)
 
-### Astron Agent (`astron-agent`)
-- possible license conflict (noul 0.57)
+### RF-DETR (`rf-detr`)
+- tagline may not reflect the description (noul 0.46)
 
-### Knowhere (`knowhere`)
-- category mismatch: catalog says `rag`, model suggests `docs` (confidence 0.98)
+### GPT-NeoX (`gpt-neox`)
+- category mismatch: catalog says `models`, model suggests `finetune` (confidence 0.99)
 
-### Nanobot (`nanobot`)
-- category mismatch: catalog says `assistants`, model suggests `agents` (confidence 0.79)
+### Trafilatura (`trafilatura`)
+- tagline may not reflect the description (noul 0.49)
 
-### Swarms (`swarms`)
-- tagline may not reflect the description (noul 0.43)
+### Apache Airflow (`airflow`)
+- category mismatch: catalog says `workflow`, model suggests `mlops` (confidence 0.83)
 
-### Eigent (`eigent`)
-- category mismatch: catalog says `agents`, model suggests `browseruse` (confidence 0.77)
+### Dagster (`dagster`)
+- category mismatch: catalog says `workflow`, model suggests `mlops` (confidence 0.96)
+
+### Stable Diffusion WebUI Forge (`sd-webui-forge`)
+- possible duplicate of **Stable Diffusion WebUI** (`a1111`) — noul 0.80
+
+### AI Toolkit (`ai-toolkit`)
+- category mismatch: catalog says `image`, model suggests `finetune` (confidence 0.77)
 
