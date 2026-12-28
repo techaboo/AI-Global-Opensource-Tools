@@ -401,10 +401,10 @@
   "apify/crawlee-python": {
     "kind": "duplicate",
     "reason": "duplicate of crawlee",
-    "score": 0.66,
-    "stars": 9697,
-    "rejectedAt": "2026-11-28",
-    "retryAfter": "2026-12-28"
+    "score": 0.7,
+    "stars": 9744,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-27"
   },
   "arcboxlabs/arcbox": {
     "kind": "category",
@@ -592,10 +592,10 @@
   "blakeblackshear/frigate-hass-integration": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.48,
-    "stars": 1335,
-    "rejectedAt": "2026-12-14",
-    "retryAfter": "2026-12-28"
+    "score": 0.37,
+    "stars": 1352,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
   },
   "blixvip/html-anime": {
     "kind": "category",
@@ -671,9 +671,9 @@
     "kind": "category",
     "reason": "category confidence below threshold",
     "score": 0.59,
-    "stars": 178,
-    "rejectedAt": "2026-12-13",
-    "retryAfter": "2026-12-27"
+    "stars": 206,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
   },
   "carol-lyh/jeveration": {
     "kind": "category",
@@ -789,10 +789,10 @@
   "clipy-recorder/video-to-markdown": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.39,
-    "stars": 301,
-    "rejectedAt": "2026-12-14",
-    "retryAfter": "2026-12-28"
+    "score": 0.44,
+    "stars": 1067,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
   },
   "cloudflare/vibesdk": {
     "kind": "category",
@@ -877,10 +877,10 @@
   "czlonkowski/n8n-skills": {
     "kind": "duplicate",
     "reason": "duplicate of n8n-mcp",
-    "score": 0.59,
-    "stars": 6726,
-    "rejectedAt": "2026-11-28",
-    "retryAfter": "2026-12-28"
+    "score": 0.6,
+    "stars": 6862,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-27"
   },
   "dagoste/squadra": {
     "kind": "category",
@@ -1387,10 +1387,10 @@
   "giancarloerra/socraticode": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.47,
-    "stars": 3402,
-    "rejectedAt": "2026-12-14",
-    "retryAfter": "2026-12-28"
+    "score": 0.45,
+    "stars": 3403,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
   },
   "gitroomhq/postiz-app": {
     "kind": "category",
@@ -1870,6 +1870,14 @@
     "rejectedAt": "2026-11-29",
     "retryAfter": "2026-12-29"
   },
+  "jzx05/paperharness": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.4,
+    "stars": 362,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
+  },
   "kaito-project/aikit": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -2301,6 +2309,14 @@
     "rejectedAt": "2026-12-18",
     "retryAfter": "2027-01-01"
   },
+  "microsoft/apm": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.59,
+    "stars": 4669,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
+  },
   "microsoft/biodiversity": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -2336,10 +2352,10 @@
   "microsoft/tokeneconomizer": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.48,
-    "stars": 9104,
-    "rejectedAt": "2026-12-14",
-    "retryAfter": "2026-12-28"
+    "score": 0.46,
+    "stars": 9757,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
   },
   "mikutyan4/p-accept": {
     "kind": "category",
@@ -2384,10 +2400,18 @@
   "mirix-ai/mirix": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.52,
-    "stars": 3532,
-    "rejectedAt": "2026-12-14",
-    "retryAfter": "2026-12-28"
+    "score": 0.45,
+    "stars": 3541,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
+  },
+  "mll-lab-nu/ragen": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.59,
+    "stars": 2866,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
   },
   "mll-lab-nu/vagen": {
     "kind": "category",
@@ -2953,6 +2977,14 @@
     "rejectedAt": "2026-12-26",
     "retryAfter": "2027-01-09"
   },
+  "pibotspace/pibot": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.48,
+    "stars": 1071,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
+  },
   "pierridotite/mobile-agent-testers": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -2973,9 +3005,9 @@
     "kind": "category",
     "reason": "category confidence below threshold",
     "score": 0.48,
-    "stars": 142,
-    "rejectedAt": "2026-12-14",
-    "retryAfter": "2026-12-28"
+    "stars": 231,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
   },
   "pixeltable/pixeltable": {
     "kind": "category",
@@ -3016,6 +3048,14 @@
     "stars": 28243,
     "rejectedAt": "2026-10-30",
     "retryAfter": "2026-11-29"
+  },
+  "primorlee/jev-wam": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.23,
+    "stars": 108,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
   },
   "privateinverter/comfyui": {
     "kind": "duplicate",
@@ -3140,10 +3180,10 @@
   "rasahq/rasa": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.44,
-    "stars": 21418,
-    "rejectedAt": "2026-12-14",
-    "retryAfter": "2026-12-28"
+    "score": 0.42,
+    "stars": 21422,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
   },
   "rasbt/reasoning-from-scratch": {
     "kind": "category",
@@ -4121,10 +4161,10 @@
   "vinkydev/vibestart": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.59,
-    "stars": 314,
-    "rejectedAt": "2026-12-13",
-    "retryAfter": "2026-12-27"
+    "score": 0.44,
+    "stars": 315,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
   },
   "vinvcn/mattpocock-skills-zh-cn": {
     "kind": "duplicate",
@@ -4377,10 +4417,10 @@
   "x-plug/mobileagent": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.48,
-    "stars": 9443,
-    "rejectedAt": "2026-12-14",
-    "retryAfter": "2026-12-28"
+    "score": 0.46,
+    "stars": 9471,
+    "rejectedAt": "2026-12-28",
+    "retryAfter": "2027-01-11"
   },
   "xekapw/azurpromilia-autopilot": {
     "kind": "category",
