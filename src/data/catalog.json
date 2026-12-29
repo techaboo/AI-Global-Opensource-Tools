@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-28",
+  "snapshotDate": "2026-12-29",
   "categories": [
     {
       "id": "models",
@@ -37406,27 +37406,6 @@
       "year": 2026
     },
     {
-      "id": "seo-scraping-kit",
-      "name": "seo-scraping-kit",
-      "org": "Astrid896",
-      "cat": "search",
-      "tagline": "Search optimization, browser automation, and growth engineering Agent Skills ...",
-      "desc": "Search optimization, browser automation, and growth engineering Agent Skills for Technical SEO, structured data, web scraping, and cloud sandboxes.",
-      "license": "MIT",
-      "lang": "JavaScript",
-      "stars": 197,
-      "repo": "Astrid896/seo-scraping-kit",
-      "tags": [
-        "agent-skills",
-        "analytics",
-        "browser-automation",
-        "marketing",
-        "seo"
-      ],
-      "status": "archived",
-      "year": 2026
-    },
-    {
       "id": "jarvis-desktop-voice-assistant",
       "name": "Jarvis-Desktop-Voice-Assistant",
       "org": "kishanrajput23",
@@ -37467,27 +37446,6 @@
       ],
       "status": "active",
       "year": 2024
-    },
-    {
-      "id": "get-cheap-claude",
-      "name": "get-cheap-claude",
-      "org": "getcheap-dev",
-      "cat": "mlops",
-      "tagline": "Claude API 中转测评｜AI中转站分组对比",
-      "desc": "Claude API 中转测评｜AI中转站分组对比",
-      "license": "MIT",
-      "lang": "Astro",
-      "stars": 660,
-      "repo": "getcheap-dev/get-cheap-claude",
-      "tags": [
-        "ai-relay",
-        "anthropic",
-        "api-price-comparison",
-        "api-pricing",
-        "api-relay"
-      ],
-      "status": "archived",
-      "year": 2026
     },
     {
       "id": "openmeld",
@@ -41424,6 +41382,636 @@
         "ai-agents",
         "autonomous-agent",
         "background-consciousness"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "claude-real-video",
+      "name": "claude-real-video",
+      "org": "HUANGCHIHHUNGLeo",
+      "cat": "multimodal",
+      "tagline": "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated fr...",
+      "desc": "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 2494,
+      "repo": "HUANGCHIHHUNGLeo/claude-real-video",
+      "tags": [
+        "agent-skills",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "cli"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "openadapt",
+      "name": "OpenAdapt",
+      "org": "OpenAdaptAI",
+      "cat": "browseruse",
+      "tagline": "The open-source computer-use harness for regulated industries. Turns human or...",
+      "desc": "The open-source computer-use harness for regulated industries. Turns human or agent demos into reliable local workflows with zero AI cost on repeat runs, verifies consequential actions, and signs proof receipts for auditability and provenance.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 1960,
+      "repo": "OpenAdaptAI/OpenAdapt",
+      "tags": [
+        "agent-harness",
+        "ai-agents",
+        "browser-automation",
+        "computer-use",
+        "desktop-automation"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "suparagent",
+      "name": "suparagent",
+      "org": "Anil-matcha",
+      "cat": "agents",
+      "tagline": "Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, M...",
+      "desc": "Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval before they act.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 7447,
+      "repo": "Anil-matcha/suparagent",
+      "tags": [
+        "agentic-ai",
+        "ai-agent",
+        "ai-assistant",
+        "ai-coworker",
+        "ai-employees"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "crucible",
+      "name": "crucible",
+      "org": "codepawl",
+      "cat": "threed",
+      "tagline": "An open optimized 3D engine you run in your own pages",
+      "desc": "An open optimized 3D engine you run in your own pages",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 1252,
+      "repo": "codepawl/crucible",
+      "tags": [
+        "3d",
+        "3d-engine",
+        "agentic-ai",
+        "ai-agents",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "nncf",
+      "name": "nncf",
+      "org": "openvinotoolkit",
+      "cat": "frameworks",
+      "tagline": "Neural Network Compression Framework for enhanced OpenVINO™ inference",
+      "desc": "Neural Network Compression Framework for enhanced OpenVINO™ inference",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1228,
+      "repo": "openvinotoolkit/nncf",
+      "tags": [
+        "bert",
+        "classification",
+        "compression",
+        "deep-learning",
+        "genai"
+      ],
+      "status": "active",
+      "year": 2020
+    },
+    {
+      "id": "f-ck-data-brokers",
+      "name": "f-ck_data_brokers",
+      "org": "gary23w",
+      "cat": "guardrails",
+      "tagline": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out ...",
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 14172,
+      "repo": "gary23w/f-ck_data_brokers",
+      "tags": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "html-video",
+      "name": "html-video",
+      "org": "nexu-io",
+      "cat": "video",
+      "tagline": "Programmatic video for coding agents — HTML to video on your laptop. Turn HTM...",
+      "desc": "Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An official project by the Open Design team.",
+      "license": "Apache-2.0",
+      "lang": "HTML",
+      "stars": 5083,
+      "repo": "nexu-io/html-video",
+      "tags": [
+        "ai-agent",
+        "apache-2",
+        "coding-agent",
+        "css",
+        "ffmpeg"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "t3os",
+      "name": "t3os",
+      "org": "pingdotgg",
+      "cat": "agents",
+      "tagline": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 1799,
+      "repo": "pingdotgg/t3os",
+      "tags": [
+        "ai-agents",
+        "autoinstall",
+        "claude-code",
+        "codex",
+        "computer-use"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "motion-skills",
+      "name": "motion-skills",
+      "org": "iart-ai",
+      "cat": "video",
+      "tagline": "56 open-source skills that teach your AI coding agent to make motion graphics...",
+      "desc": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 3879,
+      "repo": "iart-ai/motion-skills",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-animation",
+        "claude-code",
+        "claude-skills"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "lupine",
+      "name": "lupine",
+      "org": "lupinemachines",
+      "cat": "inference",
+      "tagline": "LUPINE is a GPU over IP bridge allowing GPUs on remote machines to be attache...",
+      "desc": "LUPINE is a GPU over IP bridge allowing GPUs on remote machines to be attached to CPU-only machines.",
+      "license": "Apache-2.0",
+      "lang": "C++",
+      "stars": 2489,
+      "repo": "lupinemachines/lupine",
+      "tags": [
+        "cublas",
+        "cuda",
+        "cuda-remoting",
+        "cudnn",
+        "gpu"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "ghost-infer",
+      "name": "ghost-infer",
+      "org": "affifuddin-hazam",
+      "cat": "inference",
+      "tagline": "Fast local LLM inference for the GPU you already have: one Rust binary, GGUF ...",
+      "desc": "Fast local LLM inference for the GPU you already have: one Rust binary, GGUF models, an OpenAI-compatible server and a chat page with a ghost.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 279,
+      "repo": "affifuddin-hazam/ghost-infer",
+      "tags": [
+        "cuda",
+        "desktop-app",
+        "gguf",
+        "llm",
+        "llm-inference"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "secfoo",
+      "name": "secfoo",
+      "org": "secfoo-com",
+      "cat": "coding",
+      "tagline": "The open-source cybersecurity digital worker: an AI security engineer for dev...",
+      "desc": "The open-source cybersecurity digital worker: an AI security engineer for developers, citizen developers and security teams. Design review, threat modeling, SAST, SCA and secret scanning through Claude Code, Copilot, Codex, Cursor, Gemini or your own LLM key. Catches flaws at design time; learns from common mistakes. SARIF for CI.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 1116,
+      "repo": "secfoo-com/secfoo",
+      "tags": [
+        "ai-agents",
+        "ai-security",
+        "appsec",
+        "claude-code",
+        "codex"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "benchauditor",
+      "name": "BenchAuditor",
+      "org": "Benchmarks-Last-Exam",
+      "cat": "eval",
+      "tagline": "Benchmarks test AI. BenchAuditor tests the benchmarks.",
+      "desc": "Benchmarks test AI. BenchAuditor tests the benchmarks.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 137,
+      "repo": "Benchmarks-Last-Exam/BenchAuditor",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-evaluation",
+        "benchmarks",
+        "llm-evaluation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "buadive",
+      "name": "BUADive",
+      "org": "AliSharjeell",
+      "cat": "browseruse",
+      "tagline": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change you...",
+      "desc": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 791,
+      "repo": "AliSharjeell/BUADive",
+      "tags": [
+        "ai-agent",
+        "computer-use",
+        "computer-vision",
+        "desktop-automation",
+        "local-first"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ai-coding-welfare",
+      "name": "ai-coding-welfare",
+      "org": "panxunying",
+      "cat": "mlops",
+      "tagline": "AI Coding 福利站导航：免费白嫖 Claude Code / Codex 的 API 中转站与公益站合集，注册送免费额度、邀请码、每日签到，模型价...",
+      "desc": "AI Coding 福利站导航：免费白嫖 Claude Code / Codex 的 API 中转站与公益站合集，注册送免费额度、邀请码、每日签到，模型价格每 6 小时自动更新，附一键配置脚本 | Free Claude Code & Codex API credits directory",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 1723,
+      "repo": "panxunying/ai-coding-welfare",
+      "tags": [
+        "ai-coding",
+        "anthropic",
+        "api-proxy",
+        "api-relay",
+        "claude-api"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "harfiyen",
+      "name": "harfiyen",
+      "org": "ozcancelik",
+      "cat": "audio",
+      "tagline": "Tarayıcıda çalışan Türkçe konuşma tanıma ve altyazı aracı. Otomatik noktalama...",
+      "desc": "Tarayıcıda çalışan Türkçe konuşma tanıma ve altyazı aracı. Otomatik noktalama, canlı transkript ve altyazılı video dışa aktarma. Tamamen yerel, WebGPU destekli.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 155,
+      "repo": "ozcancelik/harfiyen",
+      "tags": [
+        "local-first",
+        "onnx",
+        "onnxruntime-web",
+        "speech",
+        "speech-recognition"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "codync",
+      "name": "Codync",
+      "org": "leepokai",
+      "cat": "coding",
+      "tagline": "Open source Grok Bot alternative, Bring your own agent and subscription: mess...",
+      "desc": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 2827,
+      "repo": "leepokai/Codync",
+      "tags": [
+        "acp",
+        "agent-client-protocol",
+        "ai-agents",
+        "ai-assistant",
+        "claude"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "evalopt",
+      "name": "EvalOpt",
+      "org": "microsoft",
+      "cat": "eval",
+      "tagline": "EvalOpt evolves evaluators for open-ended tasks from pairwise human preferenc...",
+      "desc": "EvalOpt evolves evaluators for open-ended tasks from pairwise human preferences, with model weights frozen. It learns what to check and how to score, and outputs a reusable evaluator spec. Across 19 domains it raises agreement with held-out human judgments from 61.5% to 69.6%, ahead of GEPA, SkillOpt and Meta-Harness.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 101,
+      "repo": "microsoft/EvalOpt",
+      "tags": [
+        "agentopt",
+        "ai-agents",
+        "human-feedback",
+        "llm-agents",
+        "llm-as-a-judge"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "qwen3-asr-cantonese-hk",
+      "name": "qwen3-asr-cantonese-hk",
+      "org": "koelony",
+      "cat": "audio",
+      "tagline": "Cantonese ASR (speech-to-text) models for Hong Kong Cantonese mixed with Engl...",
+      "desc": "Cantonese ASR (speech-to-text) models for Hong Kong Cantonese mixed with English. Fine-tuned Qwen3-ASR 1.7B and 0.6B, with GGUF, vLLM and ONNX. 香港廣東話語音識別模型",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 150,
+      "repo": "koelony/qwen3-asr-cantonese-hk",
+      "tags": [
+        "asr",
+        "asr-model",
+        "automatic-speech-recognition",
+        "cantonese",
+        "cantonese-asr"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "pretrain-index",
+      "name": "pretrain-index",
+      "org": "Sudhendra",
+      "cat": "rag",
+      "tagline": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edg...",
+      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 1837,
+      "repo": "Sudhendra/pretrain-index",
+      "tags": [
+        "ai-agents",
+        "cloudflare-pages",
+        "foundation-models",
+        "knowledge-base",
+        "llm"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "codex-please-stop-overdefending",
+      "name": "codex-please-stop-overdefending",
+      "org": "kiteretsu903",
+      "cat": "prompts",
+      "tagline": "Stop Codex and Claude Code from writing overly defensive code. A general-purp...",
+      "desc": "Stop Codex and Claude Code from writing overly defensive code. A general-purpose AGENTS.md, benchmarked across 57 real GitHub PRs (Astra 6.3, Sol 6.1, Opus 5.6).",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 279,
+      "repo": "kiteretsu903/codex-please-stop-overdefending",
+      "tags": [
+        "agents-md",
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "coding-agents"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "mimicnow",
+      "name": "MimicNow",
+      "org": "wangyenjen",
+      "cat": "robotics",
+      "tagline": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Mod...",
+      "desc": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 356,
+      "repo": "wangyenjen/MimicNow",
+      "tags": [
+        "humanoid-robotics",
+        "isaaclab",
+        "motion-tracking",
+        "reinforcement-learning",
+        "robot-learning"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "folkbench-mcp",
+      "name": "folkbench-mcp",
+      "org": "realMatthewhsu",
+      "cat": "mcp",
+      "tagline": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API ...",
+      "desc": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 714,
+      "repo": "realMatthewhsu/folkbench-mcp",
+      "tags": [
+        "agent-skills",
+        "ai-api",
+        "api-pricing",
+        "api-relay",
+        "claude-api"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "not-just-x",
+      "name": "not-just-x",
+      "org": "farrashaykar",
+      "cat": "prompts",
+      "tagline": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Ma...",
+      "desc": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 642,
+      "repo": "farrashaykar/not-just-x",
+      "tags": [
+        "agent-skills",
+        "ai-writing",
+        "anti-slop",
+        "chinese",
+        "claude-code-plugin"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "loom",
+      "name": "loom",
+      "org": "ClickHouse",
+      "cat": "rag",
+      "tagline": "The context plane for coding agents: memory, code and docs linked on one self...",
+      "desc": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 409,
+      "repo": "ClickHouse/loom",
+      "tags": [
+        "agent-memory",
+        "agentic-memory",
+        "ai-memory",
+        "claude-code",
+        "claude-code-plugin"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "orbital",
+      "name": "Orbital",
+      "org": "zqiren",
+      "cat": "agents",
+      "tagline": "Context is yours. Agents are replaceable.",
+      "desc": "Context is yours. Agents are replaceable.",
+      "license": "GPL-3.0",
+      "lang": "Python",
+      "stars": 1337,
+      "repo": "zqiren/Orbital",
+      "tags": [
+        "agent",
+        "agent-memory",
+        "agent-orchestration",
+        "ai-agent",
+        "harness"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "halolab-yee",
+      "name": "HaloLab-Yee",
+      "org": "Soulmate-Halo",
+      "cat": "inference",
+      "tagline": "SGLang decode(D) 端 Recall 投机草稿加速模块：token ID 历史召回，输出与不装时逐字相同",
+      "desc": "SGLang decode(D) 端 Recall 投机草稿加速模块：token ID 历史召回，输出与不装时逐字相同",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 268,
+      "repo": "Soulmate-Halo/HaloLab-Yee",
+      "tags": [
+        "decode-acceleration",
+        "llm-inference",
+        "recall",
+        "sglang",
+        "speculative-decoding"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "solidworks-automation-skill",
+      "name": "solidworks-automation-skill",
+      "org": "wzyn20051216",
+      "cat": "browseruse",
+      "tagline": "Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automation.",
+      "desc": "Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automation.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 3715,
+      "repo": "wzyn20051216/solidworks-automation-skill",
+      "tags": [
+        "agent-tools",
+        "ai-agent",
+        "autocad",
+        "cad",
+        "cad-automation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "openless",
+      "name": "openless",
+      "org": "Open-Less",
+      "cat": "audio",
+      "tagline": "Hold a key, speak, release — AI-polished text appears at your cursor in any a...",
+      "desc": "Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS & Windows. (按住快捷键说话，松开即得润色后的文字)",
+      "license": "AGPL-3.0",
+      "lang": "Rust",
+      "stars": 4371,
+      "repo": "Open-Less/openless",
+      "tags": [
+        "ai-prompt",
+        "asr",
+        "dictation",
+        "linux",
+        "llm"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "clipy",
+      "name": "clipy",
+      "org": "clipy-recorder",
+      "cat": "video",
+      "tagline": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linu...",
+      "desc": "Open-source AI screen recorder and Loom alternative for Mac, Windows and Linux. Record your screen and talk: AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 6460,
+      "repo": "clipy-recorder/clipy",
+      "tags": [
+        "ai-agents",
+        "ai-screen-recorder",
+        "claude-code",
+        "claude-code-mod",
+        "claude-code-plugin"
       ],
       "status": "active",
       "year": 2026
