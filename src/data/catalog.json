@@ -20484,7 +20484,7 @@
       "license": "Apache-2.0",
       "lang": "TypeScript",
       "stars": 8490,
-      "repo": "JetBrains/thinkrail",
+      "repo": "thinkrail/thinkrail",
       "tags": [
         "agent",
         "agent-skills",
