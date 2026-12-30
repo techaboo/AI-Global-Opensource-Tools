@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-29",
+  "snapshotDate": "2026-12-30",
   "categories": [
     {
       "id": "models",
@@ -3382,24 +3382,6 @@
         "dialog"
       ],
       "status": "active",
-      "year": 2023
-    },
-    {
-      "id": "guardrails-ai",
-      "name": "Guardrails AI",
-      "org": "Guardrails AI",
-      "cat": "guardrails",
-      "tagline": "Validate LLM outputs against schemas",
-      "desc": "Wrap LLM calls with 70+ Hub validators — PII, toxicity, factuality — with automatic re-asking.",
-      "license": "Apache-2.0",
-      "lang": "Python",
-      "stars": 7642,
-      "repo": "guardrails-ai/guardrails",
-      "tags": [
-        "validation",
-        "schema"
-      ],
-      "status": "archived",
       "year": 2023
     },
     {
@@ -42012,6 +41994,631 @@
         "claude-code",
         "claude-code-mod",
         "claude-code-plugin"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "pixeltable",
+      "name": "pixeltable",
+      "org": "pixeltable",
+      "cat": "mlops",
+      "tagline": "Database and orchestration system for AI applications",
+      "desc": "Database and orchestration system for AI applications",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1685,
+      "repo": "pixeltable/pixeltable",
+      "tags": [
+        "agents",
+        "ai",
+        "backend",
+        "computer-vision",
+        "data-science"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "prompt-gallery",
+      "name": "prompt-gallery",
+      "org": "lukaizj",
+      "cat": "prompts",
+      "tagline": "27,036 AI image prompts with real previews across 14 categories & 100 subcate...",
+      "desc": "27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI 图像提示词在线画廊",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 495,
+      "repo": "lukaizj/prompt-gallery",
+      "tags": [
+        "ai-art",
+        "ai-prompts",
+        "awesome-prompts",
+        "dataset",
+        "flux"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "tessdata",
+      "name": "tessdata",
+      "org": "tesseract-ocr",
+      "cat": "docs",
+      "tagline": "Trained models with fast variant of the \"best\" LSTM models + legacy models",
+      "desc": "Trained models with fast variant of the \"best\" LSTM models + legacy models",
+      "license": "Apache-2.0",
+      "lang": "Unknown",
+      "stars": 7704,
+      "repo": "tesseract-ocr/tessdata",
+      "tags": [
+        "ocr",
+        "tesseract"
+      ],
+      "status": "active",
+      "year": 2015
+    },
+    {
+      "id": "moai-adk",
+      "name": "moai-adk",
+      "org": "modu-ai",
+      "cat": "agents",
+      "tagline": "Agentic development kit for Claude Code — one moai skill runs plan → implemen...",
+      "desc": "Agentic development kit for Claude Code — one moai skill runs plan → implement → verify → independent review → land. NeXT-Flow card ledger, parallel lanes in git worktrees, safety hooks, Claude×GLM. Single Rust binary for macOS, Linux and Windows.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 1285,
+      "repo": "modu-ai/moai-adk",
+      "tags": [
+        "agentic-coding",
+        "agentic-workflow",
+        "ai-agents",
+        "ai-coding",
+        "anthropic"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "kwant",
+      "name": "kwant",
+      "org": "alexsergivan",
+      "cat": "agents",
+      "tagline": "Your own team of AI bots in one self-hosted binary: spaces, every account you...",
+      "desc": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots. Rust + React.",
+      "license": "AGPL-3.0",
+      "lang": "Rust",
+      "stars": 750,
+      "repo": "alexsergivan/kwant",
+      "tags": [
+        "ai-agents",
+        "ai-assistant",
+        "ai-bot",
+        "automation",
+        "bmad"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "physstudio",
+      "name": "PhysStudio",
+      "org": "zju3dv",
+      "cat": "threed",
+      "tagline": "A vibe-coded world simulator for recreating and exploring physics-based anima...",
+      "desc": "A vibe-coded world simulator for recreating and exploring physics-based animation.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 168,
+      "repo": "zju3dv/PhysStudio",
+      "tags": [
+        "3dgs",
+        "computer-graphics",
+        "gaussian-splatting",
+        "nvidia-warp",
+        "physics"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "amazon-sagemaker-examples",
+      "name": "amazon-sagemaker-examples",
+      "org": "aws",
+      "cat": "mlops",
+      "tagline": "Example 📓 Jupyter notebooks that demonstrate how to build, train, and deploy...",
+      "desc": "Example 📓 Jupyter notebooks that demonstrate how to build, train, and deploy machine learning models using 🧠 Amazon SageMaker.",
+      "license": "Apache-2.0",
+      "lang": "Jupyter Notebook",
+      "stars": 11042,
+      "repo": "aws/amazon-sagemaker-examples",
+      "tags": [
+        "aws",
+        "data-science",
+        "deep-learning",
+        "examples",
+        "inference"
+      ],
+      "status": "active",
+      "year": 2017
+    },
+    {
+      "id": "amafloat",
+      "name": "AmaFloat",
+      "org": "AmaLS367",
+      "cat": "inference",
+      "tagline": "Lossless BF16 weight compression and CUDA inference for LLMs in Rust. Bit-exa...",
+      "desc": "Lossless BF16 weight compression and CUDA inference for LLMs in Rust. Bit-exact weights, ~33% less weight memory, and faster decoding.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 196,
+      "repo": "AmaLS367/AmaFloat",
+      "tags": [
+        "bf16",
+        "cuda",
+        "deep-learning",
+        "entropy-coding",
+        "gpu"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "kindi",
+      "name": "kindi",
+      "org": "ahtx",
+      "cat": "inference",
+      "tagline": "Kindi 1.3 is the world's fastest software inference engine for low-cost GPUs....",
+      "desc": "Kindi 1.3 is the world's fastest software inference engine for low-cost GPUs. New: image input, a 4-bit KV cache, an adaptive expert cache and Qwen4-35B-A3B TableFree. Runs Qwen4, Qwen3.6, Qwen3.5, DeepSeek V4.1 Flash, Ternary Bonsai, Inkling 2 Mini, Nemotron 3.5, Llama and Gemma on NVIDIA, AMD and Intel GPUs and CPUs with an OpenAI-compatible API.",
+      "license": "AGPL-3.0",
+      "lang": "Python",
+      "stars": 267,
+      "repo": "ahtx/kindi",
+      "tags": [
+        "amd",
+        "bonsai",
+        "cuda",
+        "deepseek",
+        "image-input"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "stt",
+      "name": "stt",
+      "org": "jianchang512",
+      "cat": "audio",
+      "tagline": "Voice Recognition to Text Tool / 一个离线运行的本地音视频转字幕工具，输出json、srt字幕、纯文字格式",
+      "desc": "Voice Recognition to Text Tool / 一个离线运行的本地音视频转字幕工具，输出json、srt字幕、纯文字格式",
+      "license": "GPL-3.0",
+      "lang": "Python",
+      "stars": 4867,
+      "repo": "jianchang512/stt",
+      "tags": [
+        "speech",
+        "speech-recognition",
+        "speech-to-text",
+        "stt"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "cicatavern",
+      "name": "CicaTavern",
+      "org": "Shikasar7",
+      "cat": "chatui",
+      "tagline": "Agent 式的 SillyTavern 角色卡酒馆：高缓存命中，兼容酒馆角色卡与世界书，自带配图和一键朗读，角色形象固定，引导式创作角色卡。An age...",
+      "desc": "Agent 式的 SillyTavern 角色卡酒馆：高缓存命中，兼容酒馆角色卡与世界书，自带配图和一键朗读，角色形象固定，引导式创作角色卡。An agent-style SillyTavern card player for your own LLM API.",
+      "license": "AGPL-3.0",
+      "lang": "JavaScript",
+      "stars": 176,
+      "repo": "Shikasar7/CicaTavern",
+      "tags": [
+        "ai-roleplay",
+        "android",
+        "character-cards",
+        "character-creator",
+        "chatbot"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "kurocat",
+      "name": "KuroCat",
+      "org": "qianyiai",
+      "cat": "coding",
+      "tagline": "KuroCat (kurocat.org) — Free open-source 3D/2D desktop typing cat & AI coding...",
+      "desc": "KuroCat (kurocat.org) — Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 3920,
+      "repo": "qianyiai/KuroCat",
+      "tags": [
+        "3d",
+        "ai-companion",
+        "android",
+        "bongo-cat",
+        "bongocat"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "videoturko",
+      "name": "VideoTurko",
+      "org": "alexturkey",
+      "cat": "video",
+      "tagline": "MiniMax H3 on a 4 GB GTX 1050 Ti: stable-diffusion.cpp memory patches, up to ...",
+      "desc": "MiniMax H3 on a 4 GB GTX 1050 Ti: stable-diffusion.cpp memory patches, up to 209 frames (8.7 s) in one pass",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 364,
+      "repo": "alexturkey/VideoTurko",
+      "tags": [
+        "gtx-1050-ti",
+        "image-to-video",
+        "local-ai",
+        "low-vram",
+        "minimax-h3"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "skydivelight",
+      "name": "SkydiveLight",
+      "org": "skydivelight",
+      "cat": "browseruse",
+      "tagline": "A fully open-source computer use agent framework with real-time, full-duplex ...",
+      "desc": "A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 298,
+      "repo": "skydivelight/SkydiveLight",
+      "tags": [
+        "computer-use",
+        "computer-use-agents",
+        "deepseek",
+        "desktop-agent",
+        "desktop-automation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "webrouter",
+      "name": "webrouter",
+      "org": "Nimbleway",
+      "cat": "search",
+      "tagline": "The open source web gateway for AI agents. Web search, scraping, browsers and...",
+      "desc": "The open source web gateway for AI agents. Web search, scraping, browsers and 690+ data APIs in one Python library and MCP server.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 385,
+      "repo": "Nimbleway/webrouter",
+      "tags": [
+        "ai-agents",
+        "browser-automation",
+        "gateway",
+        "llm-tools",
+        "mcp"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "waraqa",
+      "name": "waraqa",
+      "org": "ieasybooks",
+      "cat": "docs",
+      "tagline": "Fast, offline Arabic OCR for modern and classical (turath) printed books — 24...",
+      "desc": "Fast, offline Arabic OCR for modern and classical (turath) printed books — 24 MB ONNX on CPU",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 183,
+      "repo": "ieasybooks/waraqa",
+      "tags": [
+        "arabic",
+        "epub",
+        "ocr",
+        "onnx",
+        "pdf"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "cinematic-skills",
+      "name": "cinematic-skills",
+      "org": "AustinZ21",
+      "cat": "video",
+      "tagline": "Agent skills that direct films, not just generate them: camera language, shot...",
+      "desc": "Agent skills that direct films, not just generate them: camera language, shot planning and a still-to-film pipeline for any AI agent.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 524,
+      "repo": "AustinZ21/cinematic-skills",
+      "tags": [
+        "agent-skills",
+        "ai-video",
+        "cinematography",
+        "claude-code",
+        "filmmaking"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "claudus",
+      "name": "claudus",
+      "org": "HHAKOBIAN",
+      "cat": "coding",
+      "tagline": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and L...",
+      "desc": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 312,
+      "repo": "HHAKOBIAN/claudus",
+      "tags": [
+        "ai-agents",
+        "ai-coding",
+        "anthropic",
+        "claude",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "registerhub",
+      "name": "RegisterHub",
+      "org": "waw666waw666",
+      "cat": "browseruse",
+      "tagline": "万能注册机模板 — 注册一切 | Universal account registration automation framework with an ...",
+      "desc": "万能注册机模板 — 注册一切 | Universal account registration automation framework with an AI agent",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 1018,
+      "repo": "waw666waw666/RegisterHub",
+      "tags": [
+        "account-registration",
+        "ai-agent",
+        "anti-bot",
+        "automation",
+        "browser-automation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "kanti-tts",
+      "name": "kanti-tts",
+      "org": "kantiai",
+      "cat": "audio",
+      "tagline": "English text to speech in 254 KB, engine included. Plain C99.",
+      "desc": "English text to speech in 254 KB, engine included. Plain C99.",
+      "license": "Apache-2.0",
+      "lang": "C",
+      "stars": 280,
+      "repo": "kantiai/kanti-tts",
+      "tags": [
+        "c99",
+        "embedded",
+        "esp32-s3",
+        "on-device",
+        "text-to-speech"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "codingdino",
+      "name": "CodingDINO",
+      "org": "Skywalker-yqz",
+      "cat": "vision",
+      "tagline": "We introduce CodingDINO, a unified agentic reinforcement learning (RL) framew...",
+      "desc": "We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction. Inspired by DINO, our approach uses observation-to-render consistency as a general learning principle across 2D and 3D images and videos.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 184,
+      "repo": "Skywalker-yqz/CodingDINO",
+      "tags": [
+        "agentic-rl",
+        "code-generation",
+        "computer-vision",
+        "grpo",
+        "image-to-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ai-secret-guard",
+      "name": "ai-secret-guard",
+      "org": "hilligy262",
+      "cat": "guardrails",
+      "tagline": "🔐 Ultra-fast CLI and Git pre-commit scanner that prevents AI API keys, LLM t...",
+      "desc": "🔐 Ultra-fast CLI and Git pre-commit scanner that prevents AI API keys, LLM tokens, and high-entropy secrets from leaking into repositories and CI/CD pipelines.",
+      "license": "MIT",
+      "lang": "Unknown",
+      "stars": 148,
+      "repo": "hilligy262/ai-secret-guard",
+      "tags": [
+        "ai-security",
+        "devsecops",
+        "llm-security",
+        "secret-detectio"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "nullreader",
+      "name": "NullReader",
+      "org": "ltlkong",
+      "cat": "search",
+      "tagline": "The open-source web data platform. Scrape pages, turn websites into APIs, and...",
+      "desc": "The open-source web data platform. Scrape pages, turn websites into APIs, and watch what changes: by API, in Studio, or from your AI.",
+      "license": "Apache-2.0",
+      "lang": "Rust",
+      "stars": 219,
+      "repo": "ltlkong/NullReader",
+      "tags": [
+        "ai-agents",
+        "crawl4ai",
+        "crawler",
+        "crawling",
+        "distributed-systems"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "agent-home-robot-hub",
+      "name": "agent-home-robot-hub",
+      "org": "ianhequn",
+      "cat": "robotics",
+      "tagline": "Embodied Feedback Harness v0.1 and sensor-onboarding Skill for a ROS 2 embodi...",
+      "desc": "Embodied Feedback Harness v0.1 and sensor-onboarding Skill for a ROS 2 embodied home robot project",
+      "license": "MIT",
+      "lang": "HTML",
+      "stars": 199,
+      "repo": "ianhequn/agent-home-robot-hub",
+      "tags": [
+        "agent-skills",
+        "embodied-ai",
+        "robotics",
+        "ros2",
+        "sensor-validation"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "memkernel",
+      "name": "MemKernel",
+      "org": "flufy3d",
+      "cat": "rag",
+      "tagline": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long...",
+      "desc": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions. Fixed-size memory for AI agents in C++: no database, no PyTorch. 给 AI 的 128 KB 记忆库：输入 Token 少 98.6%，分数一样。",
+      "license": "MIT",
+      "lang": "C++",
+      "stars": 354,
+      "repo": "flufy3d/MemKernel",
+      "tags": [
+        "agent-memory",
+        "ai-agents",
+        "continual-learning",
+        "cpp",
+        "cuda"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "tomc",
+      "name": "TOMC",
+      "org": "ZipengWu365",
+      "cat": "rag",
+      "tagline": "TOMC Memory: CPU context compression and task memory for Codex, Claude Code, ...",
+      "desc": "TOMC Memory: CPU context compression and task memory for Codex, Claude Code, Cursor, TRAE, WorkBuddy and other MCP clients.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 265,
+      "repo": "ZipengWu365/TOMC",
+      "tags": [
+        "agent-memory",
+        "claude-code",
+        "codex",
+        "context-compression",
+        "dsh-plugin"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "council-of-high-intelligence",
+      "name": "council-of-high-intelligence",
+      "org": "0xNyk",
+      "cat": "agents",
+      "tagline": "Structured multi-perspective deliberation for hard decisions. Run full counci...",
+      "desc": "Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, Gemini CLI, and OpenCode.",
+      "license": "MIT",
+      "lang": "Shell",
+      "stars": 5129,
+      "repo": "0xNyk/council-of-high-intelligence",
+      "tags": [
+        "agent-skill",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "decision-making"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "gemini-app2api",
+      "name": "gemini-app2api",
+      "org": "ShawTim",
+      "cat": "mlops",
+      "tagline": "Zero-dependency Gemini App HTTP/2 gateway (OpenAI, Anthropic /v1/messages, Ge...",
+      "desc": "Zero-dependency Gemini App HTTP/2 gateway (OpenAI, Anthropic /v1/messages, Gemini /v1beta & MCP via npx/Docker) + Claude Code, Codex, Gemini CLI, Antigravity, OpenCode/Magpie, Pi & OpenClaw — Gemini 4 Neon/Carbon/Helium, Search, Nano Banana, Lyria 3.5, Veo & PDF/media.",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 620,
+      "repo": "ShawTim/gemini-app2api",
+      "tags": [
+        "ai-gateway",
+        "anthropic-api",
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "kyojin",
+      "name": "kyojin",
+      "org": "Yamz-Labs",
+      "cat": "inference",
+      "tagline": "Kyojin: open-source engine that runs 100 GB-class open models (GLM-5.3, Qwen3...",
+      "desc": "Kyojin: open-source engine that runs 100 GB-class open models (GLM-5.3, Qwen3.8, DeepSeek V4.1) on one desktop machine. AMD Strix Halo, NVIDIA RTX and Apple Mac. OpenAI API, built on ExLlamaV3.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 254,
+      "repo": "Yamz-Labs/kyojin",
+      "tags": [
+        "amd",
+        "apple-silicon",
+        "cuda",
+        "deepseek",
+        "exl3"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "ai-iteration-cockpit",
+      "name": "ai-iteration-cockpit",
+      "org": "tongxuanrui",
+      "cat": "coding",
+      "tagline": "面向迭代需求的开源 AI 研发员工脚手架。编排 AI 编码助手完成开发与验证，支持按提交验收、人工审批和创建待人工合入的 GitHub PR。",
+      "desc": "面向迭代需求的开源 AI 研发员工脚手架。编排 AI 编码助手完成开发与验证，支持按提交验收、人工审批和创建待人工合入的 GitHub PR。",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 277,
+      "repo": "tongxuanrui/ai-iteration-cockpit",
+      "tags": [
+        "ai-agents",
+        "ai-coding",
+        "ai-employee",
+        "ci-cd",
+        "git-automation"
       ],
       "status": "active",
       "year": 2026
