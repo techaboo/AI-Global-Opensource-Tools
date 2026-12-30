@@ -273,10 +273,10 @@
   "allswebtech/hoprig": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.43,
-    "stars": 993,
-    "rejectedAt": "2026-12-16",
-    "retryAfter": "2026-12-30"
+    "score": 0.31,
+    "stars": 1289,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
   },
   "alpcanaydin/tusk": {
     "kind": "category",
@@ -385,10 +385,10 @@
   "anysearch-ai/anysearch-mcp-server": {
     "kind": "duplicate",
     "reason": "duplicate of anysearch-skill",
-    "score": 0.73,
-    "stars": 2070,
-    "rejectedAt": "2026-11-30",
-    "retryAfter": "2026-12-30"
+    "score": 0.77,
+    "stars": 2051,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-29"
   },
   "aossie-org/pictopy": {
     "kind": "category",
@@ -837,10 +837,10 @@
   "codexu/note-gen": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.27,
-    "stars": 13131,
-    "rejectedAt": "2026-12-16",
-    "retryAfter": "2026-12-30"
+    "score": 0.26,
+    "stars": 13184,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
   },
   "conductor-oss/conductor": {
     "kind": "category",
@@ -889,6 +889,14 @@
     "stars": 2788,
     "rejectedAt": "2026-12-17",
     "retryAfter": "2026-12-31"
+  },
+  "cynthia-wlan9509/offline-game-revival": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.23,
+    "stars": 194,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
   },
   "cypress-io/cypress": {
     "kind": "category",
@@ -1464,6 +1472,14 @@
     "rejectedAt": "2026-12-25",
     "retryAfter": "2027-01-08"
   },
+  "google-deepmind/videoprism": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.44,
+    "stars": 404,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
+  },
   "google-gemini/genai-processors": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -1515,10 +1531,10 @@
   "griddynamics/rosetta": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.59,
-    "stars": 385,
-    "rejectedAt": "2026-12-16",
-    "retryAfter": "2026-12-30"
+    "score": 0.5,
+    "stars": 386,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
   },
   "groundingpi/groundanything": {
     "kind": "duplicate",
@@ -1531,10 +1547,10 @@
   "guaardvark/guaardvark": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.31,
-    "stars": 411,
-    "rejectedAt": "2026-12-14",
-    "retryAfter": "2026-12-28"
+    "score": 0.45,
+    "stars": 443,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
   },
   "gunthercox/chatterbot": {
     "kind": "category",
@@ -1607,6 +1623,14 @@
     "stars": 23192,
     "rejectedAt": "2026-11-29",
     "retryAfter": "2026-12-13"
+  },
+  "hebbian-robotics/rua": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.58,
+    "stars": 208,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
   },
   "hellohub1212/dsh-windows-mcp": {
     "kind": "category",
@@ -1977,10 +2001,10 @@
   "kkkkhazix/agent-autoloop": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.39,
-    "stars": 7457,
-    "rejectedAt": "2026-12-16",
-    "retryAfter": "2026-12-30"
+    "score": 0.4,
+    "stars": 7707,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
   },
   "koharu-rs/koharu": {
     "kind": "category",
@@ -1993,10 +2017,10 @@
   "kornia/kornia": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.49,
-    "stars": 12558,
-    "rejectedAt": "2026-12-16",
-    "retryAfter": "2026-12-30"
+    "score": 0.5,
+    "stars": 12596,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
   },
   "ktwu01/benchmark-radar": {
     "kind": "category",
@@ -2296,10 +2320,10 @@
   "met4citizen/talkinghead": {
     "kind": "category",
     "reason": "category confidence below threshold",
-    "score": 0.52,
-    "stars": 1752,
-    "rejectedAt": "2026-12-16",
-    "retryAfter": "2026-12-30"
+    "score": 0.42,
+    "stars": 1785,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
   },
   "mezbaul-h/june": {
     "kind": "category",
@@ -2564,6 +2588,14 @@
     "rejectedAt": "2026-12-13",
     "retryAfter": "2026-12-27"
   },
+  "mukicheung/symhost": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.57,
+    "stars": 325,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
+  },
   "mybigday/whisper.rn": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -2619,6 +2651,14 @@
     "stars": 11353,
     "rejectedAt": "2026-11-20",
     "retryAfter": "2026-12-04"
+  },
+  "nassim-arifette/mobile-runner": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.39,
+    "stars": 1012,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
   },
   "nautechsystems/nautilus_trader": {
     "kind": "category",
@@ -3943,6 +3983,14 @@
     "rejectedAt": "2026-12-09",
     "retryAfter": "2027-01-08"
   },
+  "trailhq/trail-code": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.44,
+    "stars": 11894,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
+  },
   "trapbladesmith/ai--manus2.0": {
     "kind": "duplicate",
     "reason": "duplicate of ai-manus2-0",
@@ -4534,6 +4582,14 @@
     "rejectedAt": "2026-12-26",
     "retryAfter": "2027-01-09"
   },
+  "xxiaer/source-first": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.53,
+    "stars": 225,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
+  },
   "y0usaf/pi-jev": {
     "kind": "category",
     "reason": "category confidence below threshold",
@@ -4629,6 +4685,14 @@
     "stars": 378,
     "rejectedAt": "2026-12-25",
     "retryAfter": "2027-01-08"
+  },
+  "yujian0815/fnmedia-ext": {
+    "kind": "category",
+    "reason": "category confidence below threshold",
+    "score": 0.47,
+    "stars": 777,
+    "rejectedAt": "2026-12-30",
+    "retryAfter": "2027-01-13"
   },
   "yungsnat/reformed-agent": {
     "kind": "duplicate",
