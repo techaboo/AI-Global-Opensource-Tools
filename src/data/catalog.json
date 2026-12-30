@@ -8073,7 +8073,7 @@
       "license": "MIT",
       "lang": "TypeScript",
       "stars": 7654,
-      "repo": "mnfst/llm-gateway",
+      "repo": "mnfst/manifest",
       "tags": [
         "gateway",
         "multi-provider"
