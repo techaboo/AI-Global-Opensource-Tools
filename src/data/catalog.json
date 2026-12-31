@@ -25232,7 +25232,7 @@
       "license": "MIT",
       "lang": "C++",
       "stars": 3747,
-      "repo": "mw00/project-maya",
+      "repo": "mw00/MayaEngine",
       "tags": [
         "anthropic-api",
         "cuda",
