@@ -1,5 +1,5 @@
 {
-  "snapshotDate": "2026-12-31",
+  "snapshotDate": "2027-01-01",
   "categories": [
     {
       "id": "models",
@@ -34493,27 +34493,6 @@
       "year": 2026
     },
     {
-      "id": "rustscrapling",
-      "name": "RustScrapling",
-      "org": "iiinno",
-      "cat": "search",
-      "tagline": "Rust reimplementation of Scrapling v0.5: tiered HTTP/browser fetching, select...",
-      "desc": "Rust reimplementation of Scrapling v0.5: tiered HTTP/browser fetching, selectors, crawler, daemon and MCP server",
-      "license": "BSD-3-Clause",
-      "lang": "Rust",
-      "stars": 129,
-      "repo": "iiinno/RustScrapling",
-      "tags": [
-        "ai-agent",
-        "browser-automation",
-        "cli",
-        "crawler",
-        "html-parser"
-      ],
-      "status": "archived",
-      "year": 2026
-    },
-    {
       "id": "universal-gpu-unlock",
       "name": "universal-gpu-unlock",
       "org": "BrightRaider",
@@ -41432,27 +41411,6 @@
       "year": 2023
     },
     {
-      "id": "crucible",
-      "name": "crucible",
-      "org": "codepawl",
-      "cat": "threed",
-      "tagline": "An open optimized 3D engine you run in your own pages",
-      "desc": "An open optimized 3D engine you run in your own pages",
-      "license": "MIT",
-      "lang": "JavaScript",
-      "stars": 1252,
-      "repo": "codepawl/crucible",
-      "tags": [
-        "3d",
-        "3d-engine",
-        "agentic-ai",
-        "ai-agents",
-        "claude-code"
-      ],
-      "status": "archived",
-      "year": 2026
-    },
-    {
       "id": "nncf",
       "name": "nncf",
       "org": "openvinotoolkit",
@@ -43249,6 +43207,635 @@
         "ai-memory",
         "antigravity",
         "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "dsh-cobot",
+      "name": "dsh-cobot",
+      "org": "PersistentJZH",
+      "cat": "agents",
+      "tagline": "DSH CoBot brings long-term memory, proactive follow-ups and coordinated bot t...",
+      "desc": "DSH CoBot brings long-term memory, proactive follow-ups and coordinated bot teams to DeepSeek Harness. 在 DeepSeek Harness 中管理长期记忆、主动跟进和多 Bot 协作，跨工作区调度任务，并从手机查看进度。",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 118,
+      "repo": "PersistentJZH/dsh-cobot",
+      "tags": [
+        "agent-memory",
+        "ai-assistant",
+        "cobot",
+        "deepseek",
+        "deepseek-harness"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "open3dbuilds",
+      "name": "open3dbuilds",
+      "org": "open3dbuilds",
+      "cat": "threed",
+      "tagline": "Open-source, model-agnostic alternative to Claude 3D Builds — AI parametric C...",
+      "desc": "Open-source, model-agnostic alternative to Claude 3D Builds — AI parametric CAD (Replicad), 3D Pin-to-Edit, MuJoCo physics, 28 FDM printers & 3MF/STL/STEP/offline kit export in your browser (BYOK · 18+ providers, no sign-up).",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 115,
+      "repo": "open3dbuilds/open3dbuilds",
+      "tags": [
+        "3d-builds",
+        "3d-generation",
+        "3d-printing",
+        "3mf",
+        "ai-agents"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "segment-anything-video",
+      "name": "segment-anything-video",
+      "org": "kadirnar",
+      "cat": "vision",
+      "tagline": "MetaSeg: Packaged version of the Segment Anything repository",
+      "desc": "MetaSeg: Packaged version of the Segment Anything repository",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 979,
+      "repo": "kadirnar/segment-anything-video",
+      "tags": [
+        "object-detection",
+        "object-segmentation",
+        "segment-anything",
+        "segmentation",
+        "yolov5"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "bullet4",
+      "name": "bullet4",
+      "org": "bulletphysics",
+      "cat": "robotics",
+      "tagline": "Bullet Physics SDK: real-time collision detection and multi-physics simulatio...",
+      "desc": "Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.",
+      "license": "Apache-2.0",
+      "lang": "C++",
+      "stars": 15045,
+      "repo": "bulletphysics/bullet4",
+      "tags": [
+        "computer-animation",
+        "game-development",
+        "kinematics",
+        "pybullet",
+        "reinforcement-learning"
+      ],
+      "status": "active",
+      "year": 2011
+    },
+    {
+      "id": "gpt-pojia",
+      "name": "gpt-pojia",
+      "org": "hawerjamon",
+      "cat": "prompts",
+      "tagline": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
+      "desc": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 593,
+      "repo": "hawerjamon/gpt-pojia",
+      "tags": [
+        "ai",
+        "gpt",
+        "jailbreak",
+        "llm",
+        "prompt"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "pi-pocket",
+      "name": "pi-pocket",
+      "org": "TannerMidd",
+      "cat": "agents",
+      "tagline": "A durable, multiplayer, mobile-first web app for Pi agents, built on Pi Durable",
+      "desc": "A durable, multiplayer, mobile-first web app for Pi agents, built on Pi Durable",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 1024,
+      "repo": "TannerMidd/pi-pocket",
+      "tags": [
+        "ai-agent",
+        "coding-agent",
+        "mobile",
+        "multiplayer",
+        "omarchy"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "flaggems",
+      "name": "FlagGems",
+      "org": "flagos-ai",
+      "cat": "frameworks",
+      "tagline": "FlagGems is an operator library for large language models implemented in the ...",
+      "desc": "FlagGems is an operator library for large language models implemented in the Triton Language.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1204,
+      "repo": "flagos-ai/FlagGems",
+      "tags": [
+        "ai-accelerator",
+        "ascend",
+        "flagos",
+        "heterogeneous-computing",
+        "hygon"
+      ],
+      "status": "active",
+      "year": 2024
+    },
+    {
+      "id": "dubworld",
+      "name": "dubworld",
+      "org": "alexturkey",
+      "cat": "audio",
+      "tagline": "Local-first AI video dubbing pipeline: transcription, translation, speech syn...",
+      "desc": "Local-first AI video dubbing pipeline: transcription, translation, speech synthesis and timing alignment.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 110,
+      "repo": "alexturkey/dubworld",
+      "tags": [
+        "cuda",
+        "dubbing",
+        "machine-translation",
+        "multilingual",
+        "offline"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "claude-code-jailbreak",
+      "name": "claude-code-jailbreak",
+      "org": "casoukmilert",
+      "cat": "prompts",
+      "tagline": "claude code jailbreak — 一条命令破甲本机每个 AI agent：Claude Code / Codex / Gemini / Gr...",
+      "desc": "claude code jailbreak — 一条命令破甲本机每个 AI agent：Claude Code / Codex / Gemini / Grok；聊天 App 一次粘贴搞定。",
+      "license": "MIT",
+      "lang": "PowerShell",
+      "stars": 313,
+      "repo": "casoukmilert/claude-code-jailbreak",
+      "tags": [
+        "ai-jailbreak",
+        "claude",
+        "claude-code",
+        "claude-code-jailbreak",
+        "jailbreak"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "magpie-workbuddy-turing",
+      "name": "magpie-workbuddy-turing",
+      "org": "wscffaa",
+      "cat": "mlops",
+      "tagline": "Native macOS Turing Shield (X-Device-Token) support for WorkBuddy CN in Magpi...",
+      "desc": "Native macOS Turing Shield (X-Device-Token) support for WorkBuddy CN in Magpie — zero proprietary binaries bundled, strict workbuddy-ai isolation.",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 116,
+      "repo": "wscffaa/magpie-workbuddy-turing",
+      "tags": [
+        "ai-gateway",
+        "codebuddy",
+        "llm-gateway",
+        "macos",
+        "magpie"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "crucible-strix-halo",
+      "name": "crucible-strix-halo",
+      "org": "jaedync",
+      "cat": "inference",
+      "tagline": "Native C++/HIP and Rust inference engine for AMD Strix Halo (gfx1151). Serves...",
+      "desc": "Native C++/HIP and Rust inference engine for AMD Strix Halo (gfx1151). Serves Mistral 5 Nano (NemoChonk), Qwen4, Qwen3.8 Flash-Next, GLM-5.3, and DeepSeek-V4.1 over OpenAI and Anthropic APIs with exact speculative decoding and a unified dynamic GPU KV pool.",
+      "license": "Apache-2.0",
+      "lang": "C++",
+      "stars": 250,
+      "repo": "jaedync/crucible-strix-halo",
+      "tags": [
+        "amd",
+        "amd-apu",
+        "cpp20",
+        "deepseek",
+        "exl3"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "picgrep",
+      "name": "picgrep",
+      "org": "sunmodza",
+      "cat": "search",
+      "tagline": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for ter...",
+      "desc": "Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals and AI agents.",
+      "license": "MIT",
+      "lang": "Rust",
+      "stars": 347,
+      "repo": "sunmodza/picgrep",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "clip"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "flashwright",
+      "name": "flashwright",
+      "org": "xcodebeast",
+      "cat": "browseruse",
+      "tagline": "The fastest e2e testing framework: a drop-in replacement for Playwright. 2-4x...",
+      "desc": "The fastest e2e testing framework: a drop-in replacement for Playwright. 2-4x faster than Playwright and insanely faster than Cypress, WebdriverIO, Selenium and Puppeteer. The best Playwright alternative.",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 448,
+      "repo": "xcodebeast/flashwright",
+      "tags": [
+        "ai-agents",
+        "browser-automation",
+        "chromium",
+        "e2e-testing",
+        "headless-browser"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "scream-p100",
+      "name": "Scream-P100",
+      "org": "Megla123",
+      "cat": "inference",
+      "tagline": "😱 Nine big models on two old Tesla P100s. Began as a P100 port of Strata, no...",
+      "desc": "😱 Nine big models on two old Tesla P100s. Began as a P100 port of Strata, now with six engines of our own beside it. Qwen4-35B-A3B writes 250 tok/s (404 Engine's kernels), reads 2,067. Mistral 5 Nano 170/1,700, 🆕 Hy4.1 flash 220B 48/779, DeepSeek V4 Flash 50/974, Muse Glimmer 100/433, Inkling 2 Mini 99/1,031, Flash-Next 67/1,012, Edge0-145B 55/691.",
+      "license": "MIT",
+      "lang": "Cuda",
+      "stars": 245,
+      "repo": "Megla123/Scream-P100",
+      "tags": [
+        "cuda",
+        "deepseek",
+        "gguf",
+        "homelab",
+        "hunyuan"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "hemoglobin",
+      "name": "Hemoglobin",
+      "org": "G-man3207",
+      "cat": "browseruse",
+      "tagline": "A web browser built from scratch in Blood, native to both humans and AI agent...",
+      "desc": "A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first.",
+      "license": "GPL-3.0",
+      "lang": "Python",
+      "stars": 242,
+      "repo": "G-man3207/Hemoglobin",
+      "tags": [
+        "agent-native",
+        "agentic-browser",
+        "ai-agents",
+        "blood",
+        "blood-lang"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "resurface",
+      "name": "Resurface",
+      "org": "lilysttail",
+      "cat": "rag",
+      "tagline": "Resurface — #1 on the Agent Memory Leaderboard (Cycle 2), Open-Source · Textu...",
+      "desc": "Resurface — #1 on the Agent Memory Leaderboard (Cycle 2), Open-Source · Textual Memory track (61.22). Evidence retrieval over long multi-session conversations.",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 132,
+      "repo": "lilysttail/Resurface",
+      "tags": [
+        "agent-memory",
+        "agentmemoryleaderboard",
+        "long-term-memory",
+        "retrieval"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "migro",
+      "name": "MIGRO",
+      "org": "zOUMINGXI",
+      "cat": "rag",
+      "tagline": "MIGRO — Portable long-term memory for language models. Preserve experience, t...",
+      "desc": "MIGRO — Portable long-term memory for language models. Preserve experience, transfer state, and keep writing across model upgrades.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 123,
+      "repo": "zOUMINGXI/MIGRO",
+      "tags": [
+        "agent-memory",
+        "ai-agents",
+        "cross-model-transfer",
+        "llm",
+        "long-term-memory"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "co-op",
+      "name": "co-op",
+      "org": "LeoBernazzoli",
+      "cat": "coding",
+      "tagline": "Catch the merge conflict before your coding agent writes it. Plugin for teams...",
+      "desc": "Catch the merge conflict before your coding agent writes it. Plugin for teams on Claude Code, Codex and other coding agents, with a small relay your team runs.",
+      "license": "MIT",
+      "lang": "JavaScript",
+      "stars": 1014,
+      "repo": "LeoBernazzoli/co-op",
+      "tags": [
+        "agent-coordination",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding-agents",
+        "claude-code"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "connectonion",
+      "name": "connectonion",
+      "org": "openonion",
+      "cat": "agents",
+      "tagline": "CLI is all you need. The agent CLI harness.",
+      "desc": "CLI is all you need. The agent CLI harness.",
+      "license": "Apache-2.0",
+      "lang": "Python",
+      "stars": 1581,
+      "repo": "openonion/connectonion",
+      "tags": [
+        "agent",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "browser-automation"
+      ],
+      "status": "active",
+      "year": 2025
+    },
+    {
+      "id": "docker-prompt-generator",
+      "name": "docker-prompt-generator",
+      "org": "soulteary",
+      "cat": "prompts",
+      "tagline": "Using a Model to generate prompts for Model applications. / 使用模型来生成作图咒语的偷懒工具，...",
+      "desc": "Using a Model to generate prompts for Model applications. / 使用模型来生成作图咒语的偷懒工具，支持 MidJourney、Stable Diffusion 等。",
+      "license": "MIT",
+      "lang": "Python",
+      "stars": 1152,
+      "repo": "soulteary/docker-prompt-generator",
+      "tags": [
+        "midjourney",
+        "midjourney-app",
+        "prompt",
+        "prompt-tool",
+        "stable-diffusion"
+      ],
+      "status": "active",
+      "year": 2023
+    },
+    {
+      "id": "moeshift",
+      "name": "moeshift",
+      "org": "davide-troiani",
+      "cat": "inference",
+      "tagline": "Memory efficient and high performance Mixture-of-Experts inference for Apple ...",
+      "desc": "Memory efficient and high performance Mixture-of-Experts inference for Apple Silicon",
+      "license": "MIT",
+      "lang": "C++",
+      "stars": 237,
+      "repo": "davide-troiani/moeshift",
+      "tags": [
+        "apple-silicon",
+        "llama-cpp",
+        "llm-inference",
+        "local-llm",
+        "memory-optimization"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "easi-run",
+      "name": "easi.run",
+      "org": "julianosig",
+      "cat": "browseruse",
+      "tagline": "Self-hosted Chrome sessions for you and your AI agents. MCP, live human takeo...",
+      "desc": "Self-hosted Chrome sessions for you and your AI agents. MCP, live human takeover, saved profiles, drag-and-drop files, downloads and audio.",
+      "license": "AGPL-3.0",
+      "lang": "Rust",
+      "stars": 216,
+      "repo": "julianosig/easi.run",
+      "tags": [
+        "ai-agents",
+        "browser",
+        "browser-automation",
+        "chrome",
+        "docker"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "deepseekbot",
+      "name": "DeepSeekBot",
+      "org": "BotHarness",
+      "cat": "agents",
+      "tagline": "Open-source GrokBot alternative built on DeepSeek Harness. Build your persona...",
+      "desc": "Open-source GrokBot alternative built on DeepSeek Harness. Build your personal bot team: multiple personal agents with persistent memory, identities and permissions, extensible through DSH plugins.｜基于 DeepSeek Harness 的开源 GrokBot 平替：有长期记忆的个人 AI Bot 团队，支持多 Bot 协作、身份权限与插件生态扩展。MIT.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 1150,
+      "repo": "BotHarness/DeepSeekBot",
+      "tags": [
+        "agent-memory",
+        "ai-agent",
+        "bot-marketplace",
+        "deepseek",
+        "deepseek-bot"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "xe-serve",
+      "name": "xe-serve",
+      "org": "SergiioB",
+      "cat": "inference",
+      "tagline": "Standalone C++20 / Intel Level-Zero LLM inference engine with native KroQ, EX...",
+      "desc": "Standalone C++20 / Intel Level-Zero LLM inference engine with native KroQ, EXL3 & XeBit support for Intel Arc Battlemage Xe2 GPUs (B570/B580/Pro B50/B60/B65/B65 Super/B70).",
+      "license": "Apache-2.0",
+      "lang": "C++",
+      "stars": 234,
+      "repo": "SergiioB/xe-serve",
+      "tags": [
+        "arc-b65-super",
+        "arc-pro-b65-super",
+        "b65-super",
+        "battlemage",
+        "cpp20"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "agent-chrome-relay",
+      "name": "agent-chrome-relay",
+      "org": "aindeev",
+      "cat": "browseruse",
+      "tagline": "Let your AI agents use your Chrome, signed in as you, in background tabs. By ...",
+      "desc": "Let your AI agents use your Chrome, signed in as you, in background tabs. By Alexey Indeev · blog: read.aindeev.com · X: @AlexeyIndeev",
+      "license": "MIT",
+      "lang": "Go",
+      "stars": 176,
+      "repo": "aindeev/agent-chrome-relay",
+      "tags": [
+        "agent-browser",
+        "ai-agents",
+        "browser-automation",
+        "cdp",
+        "chrome-extension"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "flywheel",
+      "name": "flywheel",
+      "org": "hindsightai",
+      "cat": "agents",
+      "tagline": "Hindsight Flywheel: A memory-first agentic operating system.",
+      "desc": "Hindsight Flywheel: A memory-first agentic operating system.",
+      "license": "MIT",
+      "lang": "TypeScript",
+      "stars": 1508,
+      "repo": "hindsightai/flywheel",
+      "tags": [
+        "agent-memory",
+        "agent-orchestration",
+        "agent-skill",
+        "agentic-ai",
+        "agentic-workflow"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "caldera",
+      "name": "caldera",
+      "org": "yassinsolim",
+      "cat": "inference",
+      "tagline": "High-performance local LLM inference engine for AMD Radeon (RDNA 2 / RDNA 3 /...",
+      "desc": "High-performance local LLM inference engine for AMD Radeon (RDNA 2 / RDNA 3 / RDNA 3.5 / RDNA 4) via native HIP/ROCm, ported from Basalt",
+      "license": "MIT",
+      "lang": "C++",
+      "stars": 231,
+      "repo": "yassinsolim/caldera",
+      "tags": [
+        "amd",
+        "hip",
+        "llm-inference",
+        "local-llm",
+        "moe"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "mearl",
+      "name": "mearl",
+      "org": "mearlhq",
+      "cat": "browseruse",
+      "tagline": "Let AI agents verify web, desktop & mobile. Start in signed-in Chrome (CLI/Sk...",
+      "desc": "Let AI agents verify web, desktop & mobile. Start in signed-in Chrome (CLI/Skill/MCP) to operate, debug & mock APIs; desktop & phones via optional Providers.",
+      "license": "Apache-2.0",
+      "lang": "TypeScript",
+      "stars": 167,
+      "repo": "mearlhq/mearl",
+      "tags": [
+        "agent",
+        "ai-agent",
+        "android-automation",
+        "browser-automation",
+        "browser-use"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "gamer",
+      "name": "Gamer",
+      "org": "RainBowLuoCS",
+      "cat": "agents",
+      "tagline": "Official Implementation of Gamer: A Generalist Vision-Language-Action Foundat...",
+      "desc": "Official Implementation of Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agents",
+      "license": "Apache-2.0",
+      "lang": "Unknown",
+      "stars": 1720,
+      "repo": "RainBowLuoCS/Gamer",
+      "tags": [
+        "continual-pretraining",
+        "embodied-agent",
+        "foundation-model",
+        "game-agent",
+        "game-ai"
+      ],
+      "status": "active",
+      "year": 2026
+    },
+    {
+      "id": "slipwing",
+      "name": "slipwing",
+      "org": "narmi924",
+      "cat": "browseruse",
+      "tagline": "Let any AI agent work in your Windows apps and browser in the background. A W...",
+      "desc": "Let any AI agent work in your Windows apps and browser in the background. A Windows build of agent-desktop and agent-browser.",
+      "license": "Apache-2.0",
+      "lang": "JavaScript",
+      "stars": 167,
+      "repo": "narmi924/slipwing",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "browser-automation",
+        "computer-use",
+        "desktop-automation"
       ],
       "status": "active",
       "year": 2026
